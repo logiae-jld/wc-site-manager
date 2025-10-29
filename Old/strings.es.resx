@@ -1,0 +1,591 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="FirewallEmptyError" xml:space="preserve">
+    <value>Proporcione una dirección para el firewall (o desactive el modo de firewall)</value>
+  </data>
+  <data name="FirewallPortError" xml:space="preserve">
+    <value>El puerto del firewall debe ser un número entero entre 1 y 65535</value>
+  </data>
+  <data name="FirewallUsernameEmpty" xml:space="preserve">
+    <value>Proporcione un nombre de usuario para el firewall (o desactive el modo de firewall)</value>
+  </data>
+  <data name="AddingNewTextExtension" xml:space="preserve">
+    <value>Nueva extensión (sin el ".")</value>
+  </data>
+  <data name="AddingNewTextExtensionTitle" xml:space="preserve">
+    <value>Agregando una nueva extensión de formato de texto</value>
+  </data>
+  <data name="NoItemSelection" xml:space="preserve">
+    <value>Seleccione el elemento que desea quitar</value>
+  </data>
+  <data name="AbortBeforeDisconnect" xml:space="preserve">
+    <value>Anule la operación en curso o espere a que finalice y desconéctese del servidor actual antes de conectarse a otro.</value>
+  </data>
+  <data name="ConnectingTo" xml:space="preserve">
+    <value>Conectando con</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Listo</value>
+  </data>
+  <data name="DriveNotReady" xml:space="preserve">
+    <value>no está listo.</value>
+  </data>
+  <data name="RemovableMedia" xml:space="preserve">
+    <value>Si se trata de una unidad de medios extraíbles, compruebe que haya un medio adentro.</value>
+  </data>
+  <data name="NetworkDrive" xml:space="preserve">
+    <value>Si se trata de una unidad de red, compruebe que el equipo remoto esté disponible.</value>
+  </data>
+  <data name="FtpRemoteListing" xml:space="preserve">
+    <value>Descargando lista de carpetas remotas...</value>
+  </data>
+  <data name="OneOrMoreItemRequired" xml:space="preserve">
+    <value>Seleccione al menos un elemento para ejecutar esta operación.</value>
+  </data>
+  <data name="Uploading" xml:space="preserve">
+    <value>Cargando</value>
+  </data>
+  <data name="SingleItemRequired" xml:space="preserve">
+    <value>Seleccione un único elemento para realizar esta operación</value>
+  </data>
+  <data name="NewName" xml:space="preserve">
+    <value>Nuevo nombre para</value>
+  </data>
+  <data name="RenamingItem" xml:space="preserve">
+    <value>Cambiando nombre del elemento</value>
+  </data>
+  <data name="EnterNewFolderName" xml:space="preserve">
+    <value>Escriba un nombre para la nueva carpeta: </value>
+  </data>
+  <data name="CreatingNewFolder" xml:space="preserve">
+    <value>Creando nueva carpeta</value>
+  </data>
+  <data name="RenamingRemoteItem" xml:space="preserve">
+    <value>Cambiando nombre del elemento remoto</value>
+  </data>
+  <data name="To" xml:space="preserve">
+    <value>a</value>
+  </data>
+  <data name="CreatingRemoteFolder" xml:space="preserve">
+    <value>Creando carpeta remota</value>
+  </data>
+  <data name="Downloading" xml:space="preserve">
+    <value>Descargando</value>
+  </data>
+  <data name="Deleting" xml:space="preserve">
+    <value>Eliminando</value>
+  </data>
+  <data name="FtpOperationInProgess" xml:space="preserve">
+    <value>Ya se está realizando una operación de FTP. Espere a que finalice o anúlela antes de ejecutar comandos adicionales.</value>
+  </data>
+  <data name="AccessDenied" xml:space="preserve">
+    <value>no está disponible.</value>
+  </data>
+  <data name="AccessDeniedEx" xml:space="preserve">
+    <value>Se generará este error si no tiene permiso para acceder a la carpeta solicitada.</value>
+  </data>
+  <data name="ChangingRemoteFolder" xml:space="preserve">
+    <value>Cambiando carpeta remota a</value>
+  </data>
+  <data name="ConfirmDelCon" xml:space="preserve">
+    <value>¿Desea eliminar esta conexión?</value>
+  </data>
+  <data name="AbortConfirm" xml:space="preserve">
+    <value>¿Desea anular la operación de FTP actual?</value>
+  </data>
+  <data name="EmptyEntryName" xml:space="preserve">
+    <value>Proporcione un nombre para esta conexión</value>
+  </data>
+  <data name="EmptyHostName" xml:space="preserve">
+    <value>Proporcione una dirección o un nombre de host para esta conexión</value>
+  </data>
+  <data name="EmptyUsername" xml:space="preserve">
+    <value>Proporcione un nombre de usuario para esta conexión</value>
+  </data>
+  <data name="InvalidPort" xml:space="preserve">
+    <value>El puerto debe ser un número entero entre 1 y 65535. El puerto FTP estándar es el 21.</value>
+  </data>
+  <data name="ConnectionNameExists" xml:space="preserve">
+    <value>Ya existe una conexión con el mismo nombre. Elija un nombre distinto para poder diferenciar las conexiones.</value>
+  </data>
+  <data name="Connect" xml:space="preserve">
+    <value>&amp;Conectar</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>&amp;Desconectar</value>
+  </data>
+  <data name="NotConnected" xml:space="preserve">
+    <value>No conectado</value>
+  </data>
+  <data name="Connected" xml:space="preserve">
+    <value>Conectado con</value>
+  </data>
+  <data name="BigFiles" xml:space="preserve">
+    <value>Al menos uno de los archivos que está por cargar supera el límite (el límite se puede modificar en Herramientas/Opciones). Es posible que haya archivos muy grandes para los visitantes que no poseen una conexión a Internet de alta velocidad. ¿Desea continuar?</value>
+  </data>
+  <data name="DisconnectFailed" xml:space="preserve">
+    <value>Error inesperado: error al intentar desconectarse. Inténtelo de nuevo.</value>
+  </data>
+  <data name="ConnectionFailed" xml:space="preserve">
+    <value>Error de conexión</value>
+  </data>
+  <data name="RemoteListingFailed" xml:space="preserve">
+    <value>Error al intentar descargar la lista de carpetas remotas.</value>
+  </data>
+  <data name="ChrDirFailed" xml:space="preserve">
+    <value>Acceso denegado: la carpeta solicitada no está disponible.</value>
+  </data>
+  <data name="UploadFailed" xml:space="preserve">
+    <value>Error al cargar</value>
+  </data>
+  <data name="DownloadFailed" xml:space="preserve">
+    <value>Error al descargar</value>
+  </data>
+  <data name="MkDirFailed" xml:space="preserve">
+    <value>No se pudo crear una nueva carpeta. Esto ocurrirá si no tiene permiso o si ya existe un archivo o una carpeta con el mismo nombre.</value>
+  </data>
+  <data name="RenameFailed" xml:space="preserve">
+    <value>Error al cambiar nombre. Esto ocurrirá si no tiene permiso o si ya existe un archivo o una carpeta con el mismo nombre.</value>
+  </data>
+  <data name="ConfirmDeleteSingleFile" xml:space="preserve">
+    <value>¿Desea continuar con la eliminación de</value>
+  </data>
+  <data name="ConfirmDeleteMultipleFiles" xml:space="preserve">
+    <value>Está a punto de eliminar varios archivos o carpetas (y su contenido). ¿Desea continuar?</value>
+  </data>
+  <data name="Drive" xml:space="preserve">
+    <value>Unidad</value>
+  </data>
+  <data name="MyComputer" xml:space="preserve">
+    <value>Mi equipo</value>
+  </data>
+  <data name="ConnectionList" xml:space="preserve">
+    <value>Mis servidores FTP</value>
+  </data>
+  <data name="DisconnectNow" xml:space="preserve">
+    <value>Está a punto de desconectarse de este servidor FTP. ¿Desea continuar?</value>
+  </data>
+  <data name="SiteUploadNbFiles" xml:space="preserve">
+    <value>archivos están punto de cargarse. ¿Desea continuar?</value>
+  </data>
+  <data name="SiteUploadNoFiles" xml:space="preserve">
+    <value>No se creó ni modificó ningún archivo desde esa fecha.</value>
+  </data>
+  <data name="NoSourceDir" xml:space="preserve">
+    <value>Especifique una carpeta de origen (la ubicación de su proyecto)</value>
+  </data>
+  <data name="NoConnection" xml:space="preserve">
+    <value>Elija una conexión para el sitio que desea cargar.</value>
+  </data>
+  <data name="Hours" xml:space="preserve">
+    <value>hora(s)</value>
+  </data>
+  <data name="Minutes" xml:space="preserve">
+    <value>minuto(s)</value>
+  </data>
+  <data name="Seconds" xml:space="preserve">
+    <value>segundo(s)</value>
+  </data>
+  <data name="ConnectionLost" xml:space="preserve">
+    <value>Se perdió la conexión con el servidor FTP.</value>
+  </data>
+  <data name="StartPageNotFound1" xml:space="preserve">
+    <value>No se encontró la página de inicio en la carpeta de origen.</value>
+  </data>
+  <data name="StartPageNotFound2" xml:space="preserve">
+    <value>Si falta este archivo en el servidor, es posible que su sitio no esté disponible.</value>
+  </data>
+  <data name="StartPageNotFound3" xml:space="preserve">
+    <value>¿Desea continuar?</value>
+  </data>
+  <data name="TransferComplete" xml:space="preserve">
+    <value>Transferencia completada.</value>
+  </data>
+  <data name="NA" xml:space="preserve">
+    <value>No disponible</value>
+  </data>
+  <data name="KBS" xml:space="preserve">
+    <value>KB/s</value>
+  </data>
+  <data name="RES_BUYNOW" xml:space="preserve">
+    <value>https://www.lmsoft.com/secure/OrderFTPKey_es.asp</value>
+  </data>
+  <data name="RES_TIMEBOMB_EXPIRED" xml:space="preserve">
+    <value>El período de prueba finalizó. Puede solicitar el software por Internet en www.lmsoft.com. Se le otorgará una clave de activación para convertir esta versión de demostración en una de producción.</value>
+  </data>
+  <data name="RES_APPNAME" xml:space="preserve">
+    <value>FTP Site Manager</value>
+  </data>
+  <data name="RES_WARNING" xml:space="preserve">
+    <value>Advertencia</value>
+  </data>
+  <data name="RES_ERT_REGISTER" xml:space="preserve">
+    <value>Error de validación</value>
+  </data>
+  <data name="RES_ERM_REGINVALIDSERIAL" xml:space="preserve">
+    <value>El formato del número de serie no es válido. Asegúrese de haber escrito el número de serie exactamente como aparece en la tarjeta de registro.</value>
+  </data>
+  <data name="RES_ERM_REGINVALIDKEY" xml:space="preserve">
+    <value>El formato de la clave de activación no es válido. Asegúrese de haber escrito la clave de activación exactamente como aparece en la tarjeta de registro.</value>
+  </data>
+  <data name="RES_ERM_REGNONAME" xml:space="preserve">
+    <value>Debe especificar un nombre.</value>
+  </data>
+  <data name="RES_ERM_REGBADKEY" xml:space="preserve">
+    <value>El número de serie y la clave de activación no coinciden. Asegúrese de haberlos escrito exactamente como aparecen en la tarjeta de registro.</value>
+  </data>
+  <data name="RES_ERM_REGENCRYPTERROR" xml:space="preserve">
+    <value>Error al codificar la licencia. Inténtelo de nuevo. Si el problema no se soluciona, póngase en contacto con el servicio de asistencia técnica.</value>
+  </data>
+  <data name="RES_URLREGISTER" xml:space="preserve">
+    <value>http://www.lmsoft.com/registration_es</value>
+  </data>
+  <data name="RES_NOBATCHINFO" xml:space="preserve">
+    <value>No se pudo encontrar el número de lote de esta versión del software. No se puede ejecutar el software.</value>
+  </data>
+  <data name="RES_SERIALKEY" xml:space="preserve">
+    <value>Software\LMSoft\Install\FTP Site Manager\</value>
+  </data>
+  <data name="RES_EXECXUTE" xml:space="preserve">
+    <value>Ejecutar</value>
+  </data>
+  <data name="RES_VIDEOTRON" xml:space="preserve">
+    <value>Videotron</value>
+  </data>
+  <data name="RES_USERNAME" xml:space="preserve">
+    <value>nombre de usuario</value>
+  </data>
+  <data name="Aborting" xml:space="preserve">
+    <value>Anulando...</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Parar</value>
+  </data>
+  <data name="deldirhiddenfile" xml:space="preserve">
+    <value>No se pudo eliminar la carpeta. Puede deberse a la existencia de archivos ocultos o la falta de privilegios.</value>
+  </data>
+  <data name="open" xml:space="preserve">
+    <value>Abrir</value>
+  </data>
+  <data name="print" xml:space="preserve">
+    <value>Imprimir</value>
+  </data>
+  <data name="play" xml:space="preserve">
+    <value>Reproducir</value>
+  </data>
+  <data name="edit" xml:space="preserve">
+    <value>Editar</value>
+  </data>
+  <data name="preview" xml:space="preserve">
+    <value>Vista previa</value>
+  </data>
+  <data name="openwith" xml:space="preserve">
+    <value>Abrir con</value>
+  </data>
+  <data name="FileFolder" xml:space="preserve">
+    <value>Carpeta de archivos</value>
+  </data>
+  <data name="UnknownExtension" xml:space="preserve">
+    <value>Archivo ZZZ</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>Archivo</value>
+  </data>
+  <data name="SystemFolder" xml:space="preserve">
+    <value>Carpeta del sistema</value>
+  </data>
+  <data name="KB" xml:space="preserve">
+    <value>KB</value>
+  </data>
+  <data name="explore" xml:space="preserve">
+    <value>Explorar</value>
+  </data>
+  <data name="gotoPrompt" xml:space="preserve">
+    <value>Escriba el nombre de la carpeta a la que desea ir:</value>
+  </data>
+  <data name="gotoTitle" xml:space="preserve">
+    <value>Ir a la carpeta</value>
+  </data>
+  <data name="branchError" xml:space="preserve">
+    <value>Error al intentar obtener la lista de archivos para</value>
+  </data>
+  <data name="remoteDeleteFailure" xml:space="preserve">
+    <value>Error al intentar eliminar</value>
+  </data>
+  <data name="editnotepad" xml:space="preserve">
+    <value>Abrir (Bloc de notas)</value>
+  </data>
+  <data name="NoDestDir" xml:space="preserve">
+    <value>Proporcione una carpeta de destino para los archivos del sitio.</value>
+  </data>
+  <data name="CDROM" xml:space="preserve">
+    <value>Unidad de CD-ROM</value>
+  </data>
+  <data name="HARDDISK" xml:space="preserve">
+    <value>Disco duro</value>
+  </data>
+  <data name="RAMDRIVE" xml:space="preserve">
+    <value>Unidad de RAM</value>
+  </data>
+  <data name="NETWORKDRIVE2" xml:space="preserve">
+    <value>Unidad de red</value>
+  </data>
+  <data name="UNKNOWN" xml:space="preserve">
+    <value>Tipo de medio desconocido</value>
+  </data>
+  <data name="REMOVABLEDISK" xml:space="preserve">
+    <value>Disco extraíble</value>
+  </data>
+  <data name="HELPFILE" xml:space="preserve">
+    <value>help.hlp</value>
+  </data>
+  <data name="uploadSiteDone" xml:space="preserve">
+    <value>La carga del sitio se realizó correctamente.</value>
+  </data>
+  <data name="fileExists" xml:space="preserve">
+    <value>Ya hay un archivo con este nombre.</value>
+  </data>
+  <data name="NewFolder" xml:space="preserve">
+    <value>Nueva carpeta</value>
+  </data>
+  <data name="OverwriteLocal" xml:space="preserve">
+    <value>Elija una acción para el siguiente archivo:</value>
+  </data>
+  <data name="InvalidSourceDir" xml:space="preserve">
+    <value>No se encontró la carpeta de origen seleccionada en su sistema. Elija una carpeta existente.</value>
+  </data>
+  <data name="RemoteDirMustExist" xml:space="preserve">
+    <value>No se encontró la carpeta remota especificada. Se anuló la operación.</value>
+  </data>
+  <data name="ServerMsg" xml:space="preserve">
+    <value>El servidor FTP devolvió el siguiente mensaje:</value>
+  </data>
+  <data name="ExceptionMsg" xml:space="preserve">
+    <value>Se produjo la siguiente excepción:</value>
+  </data>
+  <data name="Recon" xml:space="preserve">
+    <value>Para reintentar la operación de los elementos con errores, se debe establecer de nuevo la conexión. ¿Desea establecer de nuevo la conexión?</value>
+  </data>
+  <data name="FtpCopyDirWarning" xml:space="preserve">
+    <value>Se encontró la utilidad de FTP de LMSOFT en su equipo y se importó la conexión correspondiente. </value>
+  </data>
+  <data name="FtpCopyDirWarningProxy" xml:space="preserve">
+    <value>La información de la configuración del firewall no es compatible y, por lo tanto, no se importó.</value>
+  </data>
+  <data name="RES_BAD_ACTIVATION_CODE" xml:space="preserve">
+    <value>Error en la activación. El código de activación que proporcionó no es válido.</value>
+  </data>
+  <data name="RES_BAD_ACTIVATION_CODE_TITLE" xml:space="preserve">
+    <value>Código de activación no válido</value>
+  </data>
+  <data name="RES_ACTIVATION_SUCCESS_MSG" xml:space="preserve">
+    <value>Activación correcta. Disfrute su producto de LMSOFT.</value>
+  </data>
+  <data name="RES_SUCCESS" xml:space="preserve">
+    <value>Correcto</value>
+  </data>
+  <data name="RES_ACTIVATION_FAILED" xml:space="preserve">
+    <value>Error en la activación. Excepción no controlada. Inténtelo de nuevo y póngase en contacto con el servicio de asistencia de LMSOFT si el problema continúa.</value>
+  </data>
+  <data name="RES_ACTIVATION_FAILED_TITLE" xml:space="preserve">
+    <value>Código de activación no válido</value>
+  </data>
+  <data name="RES_ACTIVATION1" xml:space="preserve">
+    <value>Activación manual de LMSOFT</value>
+  </data>
+  <data name="RES_ACTIVATION2" xml:space="preserve">
+    <value>Información sobre la activación manual de LMSOFT</value>
+  </data>
+  <data name="RES_ACTIVATION3" xml:space="preserve">
+    <value>Esta página fue generada por LMSOFT XXAPPNAMEXX para activar un producto en un equipo que no tiene conexión a Internet o que presentó un error durante el procedimiento normal. Los vínculos incluidos en la página son específicos del producto y del equipo en donde se generaron y sólo son útiles para el propietario de ese equipo y esa licencia de software.</value>
+  </data>
+  <data name="RES_ACTIVATION4" xml:space="preserve">
+    <value>Haga clic aquí</value>
+  </data>
+  <data name="RES_ACTIVATION5" xml:space="preserve">
+    <value>para comprar una licencia de este software</value>
+  </data>
+  <data name="RES_ACTIVATION6" xml:space="preserve">
+    <value>para realizar el registro en línea y obtener su código de activación</value>
+  </data>
+  <data name="RES_ACTIVATION7" xml:space="preserve">
+    <value>Gracias</value>
+  </data>
+  <data name="RES_ACTIVATION8" xml:space="preserve">
+    <value>La información sobre este producto se guardará en un archivo HTML. Utilice este archivo en un equipo con acceso a Internet y ábralo para completar el registro en línea. En la página de registro, se le proporcionará el código de activación (Use una unidad USB, un CD-ROM, un disquete u otro medio portátil para transferir el archivo y el código entre los equipos)".</value>
+  </data>
+  <data name="RES_ACTIVATION9" xml:space="preserve">
+    <value>Método de activación sin conexión</value>
+  </data>
+  <data name="RES_ACTIVATION10" xml:space="preserve">
+    <value>Guardar página Web de activación manual en...</value>
+  </data>
+  <data name="RES_ACTIVATION11" xml:space="preserve">
+    <value>No se pudo guardar en XXFILENAMEXX. Inténtelo de nuevo.</value>
+  </data>
+  <data name="RES_ACTIVATION12" xml:space="preserve">
+    <value>Se guardó la página Web de activación manual en XXFILENAMEXX</value>
+  </data>
+  <data name="RES_REGFORM" xml:space="preserve">
+    <value>http://www.lmsoft.com/secure/activation/registerformulaire_es.asp</value>
+  </data>
+  <data name="RES_ERROR" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="RES_ERM_MISSING_BASE_INFO" xml:space="preserve">
+    <value>Debe completar todos los campos obligatorios (fondo amarillo) antes de continuar.</value>
+  </data>
+  <data name="RES_REG_LANG" xml:space="preserve">
+    <value>Español</value>
+  </data>
+  <data name="RES_HACK_LOCK" xml:space="preserve">
+    <value>Ha enviado datos no válidos más de tres veces en poco tiempo, espere al menos 30 segundos antes de intentarlo de nuevo.</value>
+  </data>
+  <data name="RES_AR_MISSING_MANDATORY_PARAMS" xml:space="preserve">
+    <value>Los campos amarillos son obligatorios para continuar la activación.</value>
+  </data>
+  <data name="RES_AR_INVALID_KEY" xml:space="preserve">
+    <value>Número de serie o clave de activación no válidos.</value>
+  </data>
+  <data name="RES_AR_ALREADY_EXISTS" xml:space="preserve">
+    <value>El número de serie y la clave de activación proporcionados ya están registrados en otra cuenta. Use la misma dirección de correo electrónico para activar sus productos de LMSOFT. Póngase en contacto a través de www.lmsoft.com/support para recuperar sus datos personales. Proporcione suficiente información para confirmar su identidad.</value>
+  </data>
+  <data name="RES_AR_BANNED_SERIAL" xml:space="preserve">
+    <value>Activación en línea denegada. Póngase en contacto con el servicio de asistencia técnica a través de www.lmsoft.com/support para completar el proceso.</value>
+  </data>
+  <data name="RES_AR_OK" xml:space="preserve">
+    <value>La activación se realizó correctamente.</value>
+  </data>
+  <data name="RES_AR_ERROR" xml:space="preserve">
+    <value>No se puede tener acceso a Internet para completar la activación (esto a menudo sucede por la presencia de firewalls personales). Visite www.lmsoft.com/support para obtener más información.</value>
+  </data>
+  <data name="RES_SERIAL_EMAIL_NOTFOUND" xml:space="preserve">
+    <value>No hay registros que coincidan con la dirección de correo electrónico y el número de serie proporcionados.</value>
+  </data>
+  <data name="RES_ACTIVATION" xml:space="preserve">
+    <value>Activación</value>
+  </data>
+  <data name="RES_PRIVACY_POLICY" xml:space="preserve">
+    <value>La información que proporcione aquí será utilizada exclusivamente por LMSOFT. Se recomienda proporcionar una dirección de correo electrónico válida para poder recuperar la clave en caso de pérdida y tener acceso a los service packs de este software. LMSOFT puede enviarle noticias relacionadas con el producto a la dirección de correo proporcionada.</value>
+  </data>
+  <data name="RES_PRIVACY_POLICY_TITLE" xml:space="preserve">
+    <value>Política de privacidad</value>
+  </data>
+</root>

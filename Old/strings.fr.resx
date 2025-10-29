@@ -1,0 +1,816 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="FirewallEmptyError" xml:space="preserve">
+    <value>Vous devez fournir une addresse pour le pare-feu (ou désactiver celui-ci)</value>
+  </data>
+  <data name="FirewallPortError" xml:space="preserve">
+    <value>Le port du pare-feu doit être un entier de 1 à 65535</value>
+  </data>
+  <data name="FirewallUsernameEmpty" xml:space="preserve">
+    <value>Vous devez fournir un nom d'usager pour accéder au pare-feu (ou désactiver celui-ci)</value>
+  </data>
+  <data name="AddingNewTextExtension" xml:space="preserve">
+    <value>Nouvelle extension (sans le .)</value>
+  </data>
+  <data name="AddingNewTextExtensionTitle" xml:space="preserve">
+    <value>Ajout d'une nouvelle extension de type texte</value>
+  </data>
+  <data name="NoItemSelection" xml:space="preserve">
+    <value>Vous devez choisir l'élément que vous désirez supprimer</value>
+  </data>
+  <data name="AbortBeforeDisconnect" xml:space="preserve">
+    <value>Une opération est présentement en cours. Veuillez attendre qu'elle soit terminée ou arrêtez-la avant de procéder à une reconnexion.</value>
+  </data>
+  <data name="ConnectingTo" xml:space="preserve">
+    <value>Connexion à</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Prêt</value>
+  </data>
+  <data name="DriveNotReady" xml:space="preserve">
+    <value>n'est pas prêt</value>
+  </data>
+  <data name="RemovableMedia" xml:space="preserve">
+    <value>Si ce lecteur requiert un disque, veuillez vous assurer qu'un disque soit présent.</value>
+  </data>
+  <data name="NetworkDrive" xml:space="preserve">
+    <value>Si ce lecteur est un lecteur réseau, veuillez vous assurer que l'ordinateur distant soit accessible.</value>
+  </data>
+  <data name="FtpRemoteListing" xml:space="preserve">
+    <value>Téléchargement de la liste du contenu distant...</value>
+  </data>
+  <data name="OneOrMoreItemRequired" xml:space="preserve">
+    <value>Vous devez sélectionner au moins un item pour exécuter cette opération.</value>
+  </data>
+  <data name="Uploading" xml:space="preserve">
+    <value>Téléchargement en amont de</value>
+  </data>
+  <data name="SingleItemRequired" xml:space="preserve">
+    <value>Vous devez sélectionner un et un seul item pour exécuter cette opération.</value>
+  </data>
+  <data name="NewName" xml:space="preserve">
+    <value>Nouveau nom pour</value>
+  </data>
+  <data name="RenamingItem" xml:space="preserve">
+    <value>Changement de nom</value>
+  </data>
+  <data name="EnterNewFolderName" xml:space="preserve">
+    <value>Entrez un nom pour le nouveau dossier : </value>
+  </data>
+  <data name="CreatingNewFolder" xml:space="preserve">
+    <value>Création d'un nouveau dossier</value>
+  </data>
+  <data name="RenamingRemoteItem" xml:space="preserve">
+    <value>Changement du nom de l'item</value>
+  </data>
+  <data name="To" xml:space="preserve">
+    <value>pour</value>
+  </data>
+  <data name="CreatingRemoteFolder" xml:space="preserve">
+    <value>Création du nouveau dossier distant</value>
+  </data>
+  <data name="Downloading" xml:space="preserve">
+    <value>Téléchargement en aval de</value>
+  </data>
+  <data name="Deleting" xml:space="preserve">
+    <value>Suppression de</value>
+  </data>
+  <data name="FtpOperationInProgress" xml:space="preserve">
+    <value>Une opération FTP est présentement en cours. Veuillez attendre qu'elle se termine ou annulez-la avant de commencer une nouvelle opération.</value>
+  </data>
+  <data name="AccessDenied" xml:space="preserve">
+    <value>n'est pas accessible.</value>
+  </data>
+  <data name="AccessDeniedEx" xml:space="preserve">
+    <value>Cette erreur survient lorsque vous n'avez pas les privilèges nécessaires pour accéder au dossier demandé.</value>
+  </data>
+  <data name="ChangingRemoteFolder" xml:space="preserve">
+    <value>Changement du dossier distant à</value>
+  </data>
+  <data name="ConfirmDelCon" xml:space="preserve">
+    <value>Êtes-vous certain de vouloir supprimer cette connexion ?</value>
+  </data>
+  <data name="AbortConfirm" xml:space="preserve">
+    <value>Êtes-vous certain de vouloir annuler l'opération FTP en cours ?</value>
+  </data>
+  <data name="EmptyEntryName" xml:space="preserve">
+    <value>Vous devez entrer un nom pour cette connexion</value>
+  </data>
+  <data name="EmptyHostName" xml:space="preserve">
+    <value>Vous devez entrer une adresse pour le serveur</value>
+  </data>
+  <data name="EmptyUsername" xml:space="preserve">
+    <value>Vous devez entrer un nom d'usager à utiliser pour cette connexion</value>
+  </data>
+  <data name="InvalidPort" xml:space="preserve">
+    <value>Le port doit être un entier de 1 à 65535. Le port FTP standard est 21.</value>
+  </data>
+  <data name="ConnectionNameExists" xml:space="preserve">
+    <value>Une connexion portant ce nom existe déjà. Veuillez choisir un nom différent de manière à pouvoir différencier vos connexions.</value>
+  </data>
+  <data name="Connect" xml:space="preserve">
+    <value>&amp;Connexion</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>&amp;Déconnexion</value>
+  </data>
+  <data name="NotConnected" xml:space="preserve">
+    <value>Aucune connexion active</value>
+  </data>
+  <data name="Connected" xml:space="preserve">
+    <value>Connecté à</value>
+  </data>
+  <data name="BigFiles" xml:space="preserve">
+    <value>Au moins un des fichiers que vous êtes sur le point de télécharger est plus grand que la limite (celle-ci peut être configurée dans Outils/Options). Attention: ce fichier peut être trop lourd pour les usagers qui accéderont votre site sans utiliser une connexion internet à haute-vitesse. Désirez-vous procéder quand-même ?</value>
+  </data>
+  <data name="DisconnectFailed" xml:space="preserve">
+    <value>Erreur imprévue : la tentative de déconnexion a échouée. Veuillez essayer de nouveau.</value>
+  </data>
+  <data name="ConnectionFailed" xml:space="preserve">
+    <value>La tentative de connexion a échouée</value>
+  </data>
+  <data name="RemoteListingFailed" xml:space="preserve">
+    <value>Une erreur est survenue lors du téléchargement de la liste de fichiers distante.</value>
+  </data>
+  <data name="ChrDirFailed" xml:space="preserve">
+    <value>Accès refusé : le dossier demandé n'est pas disponible.</value>
+  </data>
+  <data name="UploadFailed" xml:space="preserve">
+    <value>Une erreur est survenue lors du téléchargement en amont du fichier</value>
+  </data>
+  <data name="DownloadFailed" xml:space="preserve">
+    <value>Une erreur est survenue lors du téléchargement en aval du fichier</value>
+  </data>
+  <data name="MkDirFailed" xml:space="preserve">
+    <value>La création du nouveau dossier à échouée. Ceci peut arriver si vous n'avez pas les privilèges nécessaires ou si un fichier ou dossier portant le même nom existe déjà.</value>
+  </data>
+  <data name="RenameFailed" xml:space="preserve">
+    <value>La tentative de changement de nom a échouée. Ceci peut arriver si vous n'avez pas les privilèges nécessaires ou si un fichier ou dossier portant le même nom existe déjà.</value>
+  </data>
+  <data name="ConfirmDeleteSingleFile" xml:space="preserve">
+    <value>Êtes-vous certain de vouloir supprimer</value>
+  </data>
+  <data name="ConfirmDeleteMultipleFiles" xml:space="preserve">
+    <value>Vous êtes sur le point de supprimer plusieurs fichiers et/ou dossiers (ainsi que leur contenu). Êtes-vous certain de vouloir continuer ?</value>
+  </data>
+  <data name="Drive" xml:space="preserve">
+    <value>Lecteur</value>
+  </data>
+  <data name="MyComputer" xml:space="preserve">
+    <value>Ordinateur Local</value>
+  </data>
+  <data name="ConnectionList" xml:space="preserve">
+    <value>Mes serveurs FTP</value>
+  </data>
+  <data name="DisconnectNow" xml:space="preserve">
+    <value>Vous êtes sur le point de vous déconnecter de ce serveur FTP. Êtes-vous certain de vouloir continuer ?</value>
+  </data>
+  <data name="SiteUploadNbFiles" xml:space="preserve">
+    <value>fichiers sont sur le point d'être téléchargés. Désirez vous continuer ?</value>
+  </data>
+  <data name="SiteUploadNoFiles" xml:space="preserve">
+    <value>Aucun fichier n'a été modifié ou créé après cette date.</value>
+  </data>
+  <data name="NoSourceDir" xml:space="preserve">
+    <value>Vous devez spécifier le dossier source (l'endroit où se trouve votre projet)</value>
+  </data>
+  <data name="NoConnection" xml:space="preserve">
+    <value>Vous devez choisir une connexion cible où le site doit être envoyé</value>
+  </data>
+  <data name="Hours" xml:space="preserve">
+    <value>heures(s)</value>
+  </data>
+  <data name="Minutes" xml:space="preserve">
+    <value>minute(s)</value>
+  </data>
+  <data name="Seconds" xml:space="preserve">
+    <value>seconde(s)</value>
+  </data>
+  <data name="ConnectionLost" xml:space="preserve">
+    <value>La connexion au serveur FTP a été perdue!</value>
+  </data>
+  <data name="StartPageNotFound1" xml:space="preserve">
+    <value>La page de départ n'a pas été trouvée dans le dossier source.</value>
+  </data>
+  <data name="StartPageNotFound2" xml:space="preserve">
+    <value>Normalement, cette page doit être présente sur votre site pour qu'il soit accessible.</value>
+  </data>
+  <data name="StartPageNotFound3" xml:space="preserve">
+    <value>Désirez-vous continuer quand-même ?</value>
+  </data>
+  <data name="TransferComplete" xml:space="preserve">
+    <value>Transfert complété.</value>
+  </data>
+  <data name="NA" xml:space="preserve">
+    <value>N/D</value>
+  </data>
+  <data name="KBS" xml:space="preserve">
+    <value>Ko/s</value>
+  </data>
+  <data name="RES_BUYNOW" xml:space="preserve">
+    <value>http://www.lmsoft.com/fr/ftp-site-manager</value>
+  </data>
+  <data name="RES_TIMEBOMB_EXPIRED" xml:space="preserve">
+    <value>La période d'essai est terminée.
+Vous pouvez vous procurer le logiciel par Internet à www.lmsoft.com .
+Une clé d'activation vous sera remise pour transformer votre démo en version complète.</value>
+  </data>
+  <data name="RES_APPNAME" xml:space="preserve">
+    <value>FTP Site Manager</value>
+  </data>
+  <data name="RES_WARNING" xml:space="preserve">
+    <value>Attention</value>
+  </data>
+  <data name="RES_ERT_REGISTER" xml:space="preserve">
+    <value>Erreur de validation</value>
+  </data>
+  <data name="RES_ERM_REGINVALIDSERIAL" xml:space="preserve">
+    <value>Le format du numéro de série est invalide.
+Assurez-vous que vous avez entré le numéro de série tel qu'il apparaît sur votre carte d'enregistrement.</value>
+  </data>
+  <data name="RES_ERM_REGINVALIDKEY" xml:space="preserve">
+    <value>Le format de la clé d'activation est invalide.
+Assurez-vous que vous avez entré la clé d'activation telle qu'elle apparaît sur votre carte d'enregistrement.</value>
+  </data>
+  <data name="RES_ERM_REGNONAME" xml:space="preserve">
+    <value>Le nom est obligatoire.</value>
+  </data>
+  <data name="RES_ERM_REGBADKEY" xml:space="preserve">
+    <value>Le numéro de série et la clé d'activation n'ont pas pu être jumelés.
+Assurez-vous que vous les avez entrés tels qu'ils sont inscrits sur votre carte d'enregistrement.</value>
+  </data>
+  <data name="RES_ERM_REGENCRYPTERROR" xml:space="preserve">
+    <value>Une erreur s'est produite lors de l'encryption de la licence. Veuillez essayer de nouveau.
+Si le problème persiste, contactez le support technique.</value>
+  </data>
+  <data name="RES_URLREGISTER" xml:space="preserve">
+    <value>http://www.lmsoft.com/enregistrement</value>
+  </data>
+  <data name="RES_NOBATCHINFO" xml:space="preserve">
+    <value>Le numéro de lot de cette version du logiciel n'a pas été trouvé.
+Impossible d'exécuter le logiciel.</value>
+  </data>
+  <data name="RES_SERIALKEY" xml:space="preserve">
+    <value>Software\LMSoft\Install\FTP Site Manager\</value>
+  </data>
+  <data name="RES_EXECXUTE" xml:space="preserve">
+    <value>Executer</value>
+  </data>
+  <data name="RES_VIDEOTRON" xml:space="preserve">
+    <value>Vidéotron</value>
+  </data>
+  <data name="RES_USERNAME" xml:space="preserve">
+    <value>Nom d'usager</value>
+  </data>
+  <data name="Aborting" xml:space="preserve">
+    <value>Annulation...</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Arrêt</value>
+  </data>
+  <data name="deldirhiddenfile" xml:space="preserve">
+    <value>Impossible de supprimer le dossier. Ceci peut être causé par la présence de fichier cachés ou d'un manque de privilèges.</value>
+  </data>
+  <data name="open" xml:space="preserve">
+    <value>Ouvrir</value>
+  </data>
+  <data name="openwith" xml:space="preserve">
+    <value>Ouvrir Avec ...</value>
+  </data>
+  <data name="edit" xml:space="preserve">
+    <value>Modifier</value>
+  </data>
+  <data name="play" xml:space="preserve">
+    <value>Jouer</value>
+  </data>
+  <data name="print" xml:space="preserve">
+    <value>Imprimer</value>
+  </data>
+  <data name="preview" xml:space="preserve">
+    <value>Aperçu</value>
+  </data>
+  <data name="FileFolder" xml:space="preserve">
+    <value>Dossier</value>
+  </data>
+  <data name="UnknownExtension" xml:space="preserve">
+    <value>Fichier ZZZ</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>Fichier</value>
+  </data>
+  <data name="SystemFolder" xml:space="preserve">
+    <value>Dossier système</value>
+  </data>
+  <data name="KB" xml:space="preserve">
+    <value>Ko</value>
+  </data>
+  <data name="explore" xml:space="preserve">
+    <value>Explorer</value>
+  </data>
+  <data name="gotoPrompt" xml:space="preserve">
+    <value>Entrez le nom du dossier où vous désirez aller :</value>
+  </data>
+  <data name="gotoTitle" xml:space="preserve">
+    <value>Changement de dossier</value>
+  </data>
+  <data name="branchError" xml:space="preserve">
+    <value>Une erreur est survenue lors du téléchargement du contenu du dossier</value>
+  </data>
+  <data name="remoteDeleteFailure" xml:space="preserve">
+    <value>Une erreur est survenue lors de la supression de</value>
+  </data>
+  <data name="editnotepad" xml:space="preserve">
+    <value>Ouvrir (bloc-note)</value>
+  </data>
+  <data name="NoDestDir" xml:space="preserve">
+    <value>Vous devez sélectionner le dossier de destination pour les fichiers du site.</value>
+  </data>
+  <data name="CDROM" xml:space="preserve">
+    <value>Lecteur cédérom</value>
+  </data>
+  <data name="HARDDISK" xml:space="preserve">
+    <value>Disque Rigide</value>
+  </data>
+  <data name="NETWORKDRIVE2" xml:space="preserve">
+    <value>Lecteur réseau</value>
+  </data>
+  <data name="REMOVABLEDISK" xml:space="preserve">
+    <value>Média amovible</value>
+  </data>
+  <data name="UNKNOWN" xml:space="preserve">
+    <value>Type de média inconnu</value>
+  </data>
+  <data name="RAMDRIVE" xml:space="preserve">
+    <value>Lecteur mémoire (Ram Drive)</value>
+  </data>
+  <data name="HELPFILE" xml:space="preserve">
+    <value>aide.hlp</value>
+  </data>
+  <data name="uploadSiteDone" xml:space="preserve">
+    <value>La mise à jour du site a été effectuée avec succès !</value>
+  </data>
+  <data name="fileExists" xml:space="preserve">
+    <value>Un fichier du même nom existe déjà.</value>
+  </data>
+  <data name="NewFolder" xml:space="preserve">
+    <value>Nouveau dossier</value>
+  </data>
+  <data name="OverwriteLocal" xml:space="preserve">
+    <value>Choississez une action pour le fichier suivant :</value>
+  </data>
+  <data name="InvalidSourceDir" xml:space="preserve">
+    <value>Le dossier source spécifié est introuvable sur votre système. Veuillez en choisir un qui existe.</value>
+  </data>
+  <data name="RemoteDirMustExist" xml:space="preserve">
+    <value>Le dossier distant n'a pas été trouvé sur le serveur. L'opération est annulée.</value>
+  </data>
+  <data name="ServerMsg" xml:space="preserve">
+    <value>Le message suivant a été retourné par le serveur :</value>
+  </data>
+  <data name="ExceptionMsg" xml:space="preserve">
+    <value>L'erreur suivante est survenue :</value>
+  </data>
+  <data name="Recon" xml:space="preserve">
+    <value>Pour pouvoir réessayer les items en erreur la connexion au serveur doit être rétablie. Désirez-vous rétablir la connexion ?</value>
+  </data>
+  <data name="FtpCopyDirWarning" xml:space="preserve">
+    <value>L'utilitaire LMSOFT FTP a été détecté sur votre poste de travail et sa connexion a été importée.</value>
+  </data>
+  <data name="FtpCopyDirWarningProxy" xml:space="preserve">
+    <value>Les informations concernant le pare-feu n'ont pas été activées.</value>
+  </data>
+  <data name="XCeedMsg_270336" xml:space="preserve">
+    <value>Code de succès de base pour Xceed FTP Library</value>
+  </data>
+  <data name="XCeedMsg_270337" xml:space="preserve">
+    <value>La tâche en arrière plan a été initiée avec succès.</value>
+  </data>
+  <data name="XCeedMsg_270338" xml:space="preserve">
+    <value>Certains fichiers ont été ignorés à cause d'erreurs.</value>
+  </data>
+  <data name="XCeedMsg_-2147213312" xml:space="preserve">
+    <value>Code d'erreur de base pour Xceed FTP Library</value>
+  </data>
+  <data name="XCeedMsg_-2147213311" xml:space="preserve">
+    <value>L'application n'est pas connecté à un serveur FTP.</value>
+  </data>
+  <data name="XCeedMsg_-2147213310" xml:space="preserve">
+    <value>L'application est déjà connecté à un serveur FTP.</value>
+  </data>
+  <data name="XCeedMsg_-2147213309" xml:space="preserve">
+    <value>L'application est en cours d'opération.</value>
+  </data>
+  <data name="XCeedMsg_-2147213308" xml:space="preserve">
+    <value>Une erreur s'est produite lors de l'envoi d'une commande au serveur FTP.</value>
+  </data>
+  <data name="XCeedMsg_-2147213307" xml:space="preserve">
+    <value>Une erreur s'est produite lors de la reception d'un message du serveur FTP.</value>
+  </data>
+  <data name="XCeedMsg_-2147213306" xml:space="preserve">
+    <value>Le serveur FTP a envoyé un message invalide.</value>
+  </data>
+  <data name="XCeedMsg_-2147213305" xml:space="preserve">
+    <value>Le serveur FTP a retourné un message inattendu à une commande.</value>
+  </data>
+  <data name="XCeedMsg_-2147213304" xml:space="preserve">
+    <value>Le serveur FTP ferme.</value>
+  </data>
+  <data name="XCeedMsg_-2147213303" xml:space="preserve">
+    <value>Un point de connexion TCP n'a pu être créé.</value>
+  </data>
+  <data name="XCeedMsg_-2147213302" xml:space="preserve">
+    <value>La connexion aux données n'a pu être établie.</value>
+  </data>
+  <data name="XCeedMsg_-2147213301" xml:space="preserve">
+    <value>Les données n'ont pu être tranférées à la connexion.</value>
+  </data>
+  <data name="XCeedMsg_-2147213300" xml:space="preserve">
+    <value>Le transfert a été interrompu par le serveur FTP.</value>
+  </data>
+  <data name="XCeedMsg_-2147213299" xml:space="preserve">
+    <value>Le fichier distant n'est pas disponible.</value>
+  </data>
+  <data name="XCeedMsg_-2147213298" xml:space="preserve">
+    <value>Il manque de place sur le serveur pour stocker le fichier.</value>
+  </data>
+  <data name="XCeedMsg_-2147213297" xml:space="preserve">
+    <value>Le serveur FTP n'a pas accepté une commande pour une raison inconnue.</value>
+  </data>
+  <data name="XCeedMsg_-2147213296" xml:space="preserve">
+    <value>Le serveur FTP n'accepte pas une ou des commandes requises pour cette opération.</value>
+  </data>
+  <data name="XCeedMsg_-2147213295" xml:space="preserve">
+    <value>Un compte est requis pour cette opération.</value>
+  </data>
+  <data name="XCeedMsg_-2147213294" xml:space="preserve">
+    <value>Le nom de fichier n'est pas permis sur le serveur FTP.</value>
+  </data>
+  <data name="XCeedMsg_-2147213293" xml:space="preserve">
+    <value>Le fichier distant n'a pu être ouvert par le serveur FTP.</value>
+  </data>
+  <data name="XCeedMsg_-2147213292" xml:space="preserve">
+    <value>L'adressse n'a pas été reconnue comme une adresse IP ou d'hôte valide.</value>
+  </data>
+  <data name="XCeedMsg_-2147213291" xml:space="preserve">
+    <value>Pas de serveur FTP trouvé à l'adresse fournie.</value>
+  </data>
+  <data name="XCeedMsg_-2147213290" xml:space="preserve">
+    <value>Le nom d'usager a été rejeté par le serveur FTP.</value>
+  </data>
+  <data name="XCeedMsg_-2147213289" xml:space="preserve">
+    <value>Le mot de passe a été rejeté par le serveur FTP.</value>
+  </data>
+  <data name="XCeedMsg_-2147213288" xml:space="preserve">
+    <value>La connexion au serveur FTP a été interrompue abruptement.</value>
+  </data>
+  <data name="XCeedMsg_-2147213287" xml:space="preserve">
+    <value>Le fichier distant n'a pu être reçu du serveur FTP.</value>
+  </data>
+  <data name="XCeedMsg_-2147213286" xml:space="preserve">
+    <value>Le fichier a été manuellement exclu de la liste des fichiers pairés.</value>
+  </data>
+  <data name="XCeedMsg_-2147213285" xml:space="preserve">
+    <value>Impossible d'ouvrir le fichier local.</value>
+  </data>
+  <data name="XCeedMsg_-2147213284" xml:space="preserve">
+    <value>Le fichier local n'a pu être envoyé au serveur FTP.</value>
+  </data>
+  <data name="XCeedMsg_-2147213283" xml:space="preserve">
+    <value>L'état actuel empêche l'exécution des commandes.</value>
+  </data>
+  <data name="XCeedMsg_-2147213282" xml:space="preserve">
+    <value>L'opération a été interrompue.</value>
+  </data>
+  <data name="XCeedMsg_-2147213281" xml:space="preserve">
+    <value>Le compte fourni a été rejeté par le serveur FTP.</value>
+  </data>
+  <data name="XCeedMsg_-2147213280" xml:space="preserve">
+    <value>L'adressse locale n'a pas été reconnue comme une adresse IP ou d'hôte valide.</value>
+  </data>
+  <data name="XCeedMsg_-2147213279" xml:space="preserve">
+    <value>L'adressse de pare-feu n'a pas été reconnue comme une adresse IP ou d'hôte valide.</value>
+  </data>
+  <data name="XCeedMsg_-2147213278" xml:space="preserve">
+    <value>La commande de pare-feu n'a pu être envoyée au serveur de pare-feu.</value>
+  </data>
+  <data name="XCeedMsg_-2147213277" xml:space="preserve">
+    <value>La réponse du pre-feu n'a pas été reçue.</value>
+  </data>
+  <data name="XCeedMsg_-2147213276" xml:space="preserve">
+    <value>Le pare-feu a rejeté la demande de connexion.</value>
+  </data>
+  <data name="XCeedMsg_-2147213275" xml:space="preserve">
+    <value>La connexion n'a pu être établie ave le serveur pare-feu.</value>
+  </data>
+  <data name="XCeedMsg_-2147213274" xml:space="preserve">
+    <value>Le pare-feu a rejeté le nom d'usager ou le mot de passe.</value>
+  </data>
+  <data name="XCeedMsg_-2147213273" xml:space="preserve">
+    <value>Le pare-feu a retouré une réponses inattendue à une commande pare-feu.</value>
+  </data>
+  <data name="XCeedMsg_-2147213272" xml:space="preserve">
+    <value>La clé requise pour utiliser Xceed FTP Library n'a pas été trouvée ou est invalide.</value>
+  </data>
+  <data name="XCeedMsg_-2147213271" xml:space="preserve">
+    <value>Erreur interne du pare-feu empêchant l'exécution normale d'une commande.</value>
+  </data>
+  <data name="XCeedMsg_-2147213270" xml:space="preserve">
+    <value>Le pare-feu n'accepte pas une composante d'une commande.</value>
+  </data>
+  <data name="XCeedMsg_-2147213269" xml:space="preserve">
+    <value>Le pare-feu a répondu avec une commande non reconnue.</value>
+  </data>
+  <data name="RES_BAD_ACTIVATION_CODE" xml:space="preserve">
+    <value>Erreur d'activation. Le code d'activation fourni est invalide.</value>
+  </data>
+  <data name="RES_BAD_ACTIVATION_CODE_TITLE" xml:space="preserve">
+    <value>Code d'activation invalide</value>
+  </data>
+  <data name="RES_ACTIVATION_SUCCESS_MSG" xml:space="preserve">
+    <value>L'activation a été effectuée avec succès!</value>
+  </data>
+  <data name="RES_SUCCESS" xml:space="preserve">
+    <value>Succès</value>
+  </data>
+  <data name="RES_ACTIVATION_FAILED" xml:space="preserve">
+    <value>
+      Erreur d'activation. Une exception non gérée a interrompue le processus.
+      Ressayez de nouveau et contacter le support LMSOFT si le problème persiste.
+    </value>
+  </data>
+  <data name="RES_ACTIVATION_FAILED_TITLE" xml:space="preserve">
+    <value>Code d'activation invalide</value>
+  </data>
+  <data name="RES_ACTIVATION1" xml:space="preserve">
+    <value>Activation manuelle LMSOFT</value>
+  </data>
+  <data name="RES_ACTIVATION2" xml:space="preserve">
+    <value>Information sur l'activation manuelle d'un produit LMSOFT</value>
+  </data>
+  <data name="RES_ACTIVATION3" xml:space="preserve">
+    <value>Cette page a été générée par LMSOFT XXAPPNAMEXX pour vous permettre d'activer votre produit sur un ordinateur sans connexion internet ou pour lequel l'activation en ligne a échouée. Les liens inclus dans cette page sont spécifiques au produit et à l'ordinateur utilisé pour la générer et sont donc inutile à quiconque autre que le propriétaire de l'ordinateur et de la licence.</value>
+  </data>
+  <data name="RES_ACTIVATION4" xml:space="preserve">
+    <value>Cliquez ici</value>
+  </data>
+  <data name="RES_ACTIVATION5" xml:space="preserve">
+    <value>pour acheter une licence pour ce produit</value>
+  </data>
+  <data name="RES_ACTIVATION6" xml:space="preserve">
+    <value>pour effectuer l'enregistrement en ligne et obtenir votre code d'activation</value>
+  </data>
+  <data name="RES_ACTIVATION7" xml:space="preserve">
+    <value>Merci,</value>
+  </data>
+  <data name="RES_ACTIVATION8" xml:space="preserve">
+    <value>L'information nécessaire à l'activation de ce produit sera maintenant sauvegardée dans un fichier HTML. Transportez ce fichier vers un ordinateur qui a une connexion internet et ouvrez-le pour compléter l'enregistrement en ligne. Le processus d'enregistrement vous fournira votre code d'activation pour ce produit.
+
+(Utilisez une clé USB, un CD-ROM, une disquette ou autre média amovible pour transférer les données d'un ordinateur à l'autre)</value>
+  </data>
+  <data name="RES_ACTIVATION9" xml:space="preserve">
+    <value>Activation Manuelle</value>
+  </data>
+  <data name="RES_ACTIVATION10" xml:space="preserve">
+    <value>Sauvegarder la page d'activation manuelle LMSOFT sous...</value>
+  </data>
+  <data name="RES_ACTIVATION11" xml:space="preserve">
+    <value>Impossible d'ouvrir le fichier XXFILENAMEXX, veuillez essayer de nouveau</value>
+  </data>
+  <data name="RES_ACTIVATION12" xml:space="preserve">
+    <value>La page d'activation manuelle a été sauvegardée sous XXFILENAMEXX</value>
+  </data>
+  <data name="RES_REGFORM" xml:space="preserve">
+    <value>http://www.lmsoft.com/secure/activation/registerformulaire_f.asp</value>
+  </data>
+  <data name="RES_ERROR" xml:space="preserve">
+    <value>Erreur</value>
+  </data>
+  <data name="RES_ERM_MISSING_BASE_INFO" xml:space="preserve">
+    <value>Tous les champs indiqués en jaune doivent être remplis correctement pour effectuer l'activation.</value>
+  </data>
+  <data name="RES_REG_LANG" xml:space="preserve">
+    <value>Français</value>
+  </data>
+  <data name="RES_HACK_LOCK" xml:space="preserve">
+    <value>Vous avez soumis des informations invalides plus de 3 fois en une courte période de temps. Veuillez attendre un peu avant de soumettre à nouveau.</value>
+  </data>
+  <data name="RES_AR_MISSING_MANDATORY_PARAMS" xml:space="preserve">
+    <value>Vous devez remplir tous les champs obligatoires (en jaune) pour continuer l'activation.</value>
+  </data>
+  <data name="RES_AR_INVALID_KEY" xml:space="preserve">
+    <value>Le numéro de série et/ou la clé d'activation que vous avez fournis ne sont pas valides.</value>
+  </data>
+  <data name="RES_AR_ALREADY_EXISTS" xml:space="preserve">
+    <value>Le numéro de série ainsi que la clé d'activation sont déjà associés à un compte existant. Vous devez réutiliser la même adresse de courriel pour réactiver ce produit. Contactez le support (www.lmsoft.com/sav) si vous avez besoin d'aide pour retrouver votre compte. Fournissez assez de détails pour que nous puissions vous reconnaitre.</value>
+  </data>
+  <data name="RES_AR_BANNED_SERIAL" xml:space="preserve">
+    <value>Activation en ligne refusée. Veuillez contacter le support (www.lmsoft.com/sav) pour compléter le processus.</value>
+  </data>
+  <data name="RES_AR_OK" xml:space="preserve">
+    <value>L'activation a été effectuée avec succès.</value>
+  </data>
+  <data name="RES_AR_ERROR" xml:space="preserve">
+    <value>Impossible d'accéder l'Internet pour compléter l'activation (les pare-feu personnels en sont souvent la cause). Consultez www.lmsoft.com/sav pour plus d'informations.</value>
+  </data>
+  <data name="RES_SERIAL_EMAIL_NOTFOUND" xml:space="preserve">
+    <value>Il n'y a pas de compte correspondant à l'adresse de courriel et au numéro de série fournis.</value>
+  </data>
+  <data name="RES_ACTIVATION" xml:space="preserve">
+    <value>Activation</value>
+  </data>
+  <data name="RES_PRIVACY_POLICY" xml:space="preserve">
+    <value>Les informations de ce formulaires sont à l'usage exclusif de LMSOFT. Un courriel valide est fortement conseillé car celui-ci pourra être utilisé pour retrouver votre clé en cas de perte et pour accéder aux mises-à-jour du logiciel. Il est possible que LMSOFT vous contacte en utilisant ce courriel pour des nouvelles concernant le produit.</value>
+  </data>
+  <data name="RES_PRIVACY_POLICY_TITLE" xml:space="preserve">
+    <value>Politique de confidentialité</value>
+  </data>
+  <data name="NoFiles" xml:space="preserve">
+    <value>Il n'y a aucun fichier à transférer.</value>
+  </data>
+  <data name="RES_DOMAIN_ERROR_UNSPECIFIED" xml:space="preserve">
+    <value>Une erreur non-spécifiée est survenue lors de la demande du sous-domaine. Essayez de nouveau.</value>
+  </data>
+  <data name="LMSOFTHOSTINGURL" xml:space="preserve">
+    <value>http://www.lmsoft.com/hebergement</value>
+  </data>
+  <data name="RES_DOMAIN_ERROR" xml:space="preserve">
+    <value>Une erreur est survenue lors de la demande. Le code d'erreur retourné par le serveur est:</value>
+  </data>
+  <data name="RES_DOMAIN_SUCCESS" xml:space="preserve">
+    <value>Votre demande de sous-domaine a bien été reçue. Vérifiez votre courriel pour le code de confirmation.</value>
+  </data>
+  <data name="RES_MUSTBUYWEBSOL" xml:space="preserve">
+    <value>Vous devez acheter une Web Solution pour créer ce type de connexion</value>
+  </data>
+  <data name="RES_MUSTENTERCODE" xml:space="preserve">
+    <value>Vous devez entrer un code pour continuer</value>
+  </data>
+  <data name="RES_REFRESHWEBSOL" xml:space="preserve">
+    <value>Un problème est survenu lors du rafraìchissement de cette Web Solution</value>
+  </data>
+  <data name="WEBSOLUTIONURL" xml:space="preserve">
+    <value>http://www.lmsoft.com/WebSolution/fr.asp</value>
+  </data>
+  <data name="Items" xml:space="preserve">
+    <value>Items Sélectionnés</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>Ajouter</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="DeleteOlder" xml:space="preserve">
+    <value>Supprimer fichiers antérieurs à...</value>
+  </data>
+  <data name="Download" xml:space="preserve">
+    <value>Télécharger</value>
+  </data>
+  <data name="OpenFile" xml:space="preserve">
+    <value>Ouvrir fichier</value>
+  </data>
+  <data name="Properties" xml:space="preserve">
+    <value>Propriétés</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Rafraîchir</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="Rename" xml:space="preserve">
+    <value>Renommer</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>Sélectionner tout</value>
+  </data>
+  <data name="tConnect" xml:space="preserve">
+    <value>Connexion</value>
+  </data>
+  <data name="Upload" xml:space="preserve">
+    <value>Télécharger au serveur</value>
+  </data>
+  <data name="HelpLink" xml:space="preserve">
+    <value>https://doc-fr.lmsoft.com/index.php?title=FTP_SiteManager_3</value>
+  </data>
+  <data name="noProjectFTP" xml:space="preserve">
+    <value>Ce projet n'a pas de connexion FTP configurée</value>
+  </data>
+</root>

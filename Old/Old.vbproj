@@ -1,0 +1,878 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectType>Local</ProjectType>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{050E8FB3-8506-4523-BCB1-D09C19259FCA}</ProjectGuid>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ApplicationIcon>ftp48.ICO</ApplicationIcon>
+    <AssemblyKeyContainerName>
+    </AssemblyKeyContainerName>
+    <AssemblyName>FTPSiteManager3</AssemblyName>
+    <AssemblyOriginatorKeyFile>
+    </AssemblyOriginatorKeyFile>
+    <AssemblyOriginatorKeyMode>None</AssemblyOriginatorKeyMode>
+    <DefaultClientScript>JScript</DefaultClientScript>
+    <DefaultHTMLPageLayout>Grid</DefaultHTMLPageLayout>
+    <DefaultTargetSchema>IE50</DefaultTargetSchema>
+    <DelaySign>false</DelaySign>
+    <OutputType>WinExe</OutputType>
+    <OptionCompare>Binary</OptionCompare>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>Off</OptionStrict>
+    <RootNamespace>FTPSiteManager3</RootNamespace>
+    <StartupObject>FTPSiteManager3.My.MyApplication</StartupObject>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <MyType>WindowsForms</MyType>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <TargetFrameworkProfile />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>FTPSiteManager3.xml</DocumentationFile>
+    <BaseAddress>285212672</BaseAddress>
+    <ConfigurationOverrideFile>
+    </ConfigurationOverrideFile>
+    <DefineConstants>
+    </DefineConstants>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DebugSymbols>true</DebugSymbols>
+    <Optimize>false</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>42016,42017,42018,42019,42032,42353,42354,42355</NoWarn>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>FTPSiteManager3.xml</DocumentationFile>
+    <BaseAddress>285212672</BaseAddress>
+    <ConfigurationOverrideFile>
+    </ConfigurationOverrideFile>
+    <DefineConstants>
+    </DefineConstants>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DebugSymbols>false</DebugSymbols>
+    <Optimize>true</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>42016,42017,42018,42019,42032,42353,42354,42355</NoWarn>
+    <DebugType>none</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>debug\</OutputPath>
+    <BaseAddress>285212672</BaseAddress>
+    <DocumentationFile>FTPSiteManager3.xml</DocumentationFile>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>42016,42017,42018,42019,42032,42353,42354,42355</NoWarn>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>release\</OutputPath>
+    <BaseAddress>285212672</BaseAddress>
+    <DocumentationFile>FTPSiteManager3.xml</DocumentationFile>
+    <Optimize>true</Optimize>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>42016,42017,42018,42019,42032,42353,42354,42355</NoWarn>
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Elegant.Ui.Common, Version=4.5.0.0, Culture=neutral, PublicKeyToken=e7c2d1dbad6925e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>ExternalBinaries\Elegant.Ui.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Elegant.Ui.Common.Theme.Office2010Blue, Version=4.5.0.0, Culture=neutral, PublicKeyToken=e7c2d1dbad6925e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>ExternalBinaries\Elegant.Ui.Common.Theme.Office2010Blue.dll</HintPath>
+    </Reference>
+    <Reference Include="Elegant.Ui.Common.Theme.Office2010Silver, Version=4.5.0.0, Culture=neutral, PublicKeyToken=e7c2d1dbad6925e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>ExternalBinaries\Elegant.Ui.Common.Theme.Office2010Silver.dll</HintPath>
+    </Reference>
+    <Reference Include="Elegant.Ui.Common.Theme.Office2013GreenWhite, Version=4.5.0.0, Culture=neutral, PublicKeyToken=e7c2d1dbad6925e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>ExternalBinaries\Elegant.Ui.Common.Theme.Office2013GreenWhite.dll</HintPath>
+    </Reference>
+    <Reference Include="Elegant.Ui.Common.Theme.Office2013OrangeWhite, Version=4.5.0.0, Culture=neutral, PublicKeyToken=e7c2d1dbad6925e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>ExternalBinaries\Elegant.Ui.Common.Theme.Office2013OrangeWhite.dll</HintPath>
+    </Reference>
+    <Reference Include="Elegant.Ui.NavigationBar, Version=4.5.0.0, Culture=neutral, PublicKeyToken=e7c2d1dbad6925e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>ExternalBinaries\Elegant.Ui.NavigationBar.dll</HintPath>
+    </Reference>
+    <Reference Include="Elegant.Ui.NavigationBar.Theme.Office2010Blue, Version=4.5.0.0, Culture=neutral, PublicKeyToken=e7c2d1dbad6925e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>ExternalBinaries\Elegant.Ui.NavigationBar.Theme.Office2010Blue.dll</HintPath>
+    </Reference>
+    <Reference Include="Elegant.Ui.NavigationBar.Theme.Office2010Silver, Version=4.5.0.0, Culture=neutral, PublicKeyToken=e7c2d1dbad6925e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>ExternalBinaries\Elegant.Ui.NavigationBar.Theme.Office2010Silver.dll</HintPath>
+    </Reference>
+    <Reference Include="Elegant.Ui.NavigationBar.Theme.Office2013GreenWhite, Version=4.5.0.0, Culture=neutral, PublicKeyToken=e7c2d1dbad6925e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>ExternalBinaries\Elegant.Ui.NavigationBar.Theme.Office2013GreenWhite.dll</HintPath>
+    </Reference>
+    <Reference Include="Elegant.Ui.NavigationBar.Theme.Office2013OrangeWhite, Version=4.5.0.0, Culture=neutral, PublicKeyToken=e7c2d1dbad6925e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>ExternalBinaries\Elegant.Ui.NavigationBar.Theme.Office2013OrangeWhite.dll</HintPath>
+    </Reference>
+    <Reference Include="Elegant.Ui.Ribbon, Version=4.5.0.0, Culture=neutral, PublicKeyToken=e7c2d1dbad6925e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>ExternalBinaries\Elegant.Ui.Ribbon.dll</HintPath>
+    </Reference>
+    <Reference Include="Elegant.Ui.Ribbon.Theme.Office2010Blue, Version=4.5.0.0, Culture=neutral, PublicKeyToken=e7c2d1dbad6925e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>ExternalBinaries\Elegant.Ui.Ribbon.Theme.Office2010Blue.dll</HintPath>
+    </Reference>
+    <Reference Include="Elegant.Ui.Ribbon.Theme.Office2010Silver, Version=4.5.0.0, Culture=neutral, PublicKeyToken=e7c2d1dbad6925e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>ExternalBinaries\Elegant.Ui.Ribbon.Theme.Office2010Silver.dll</HintPath>
+    </Reference>
+    <Reference Include="Elegant.Ui.Ribbon.Theme.Office2013GreenWhite, Version=4.5.0.0, Culture=neutral, PublicKeyToken=e7c2d1dbad6925e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>ExternalBinaries\Elegant.Ui.Ribbon.Theme.Office2013GreenWhite.dll</HintPath>
+    </Reference>
+    <Reference Include="Elegant.Ui.Ribbon.Theme.Office2013OrangeWhite, Version=4.5.0.0, Culture=neutral, PublicKeyToken=e7c2d1dbad6925e1, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>ExternalBinaries\Elegant.Ui.Ribbon.Theme.Office2013OrangeWhite.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <Name>System</Name>
+    </Reference>
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data">
+      <Name>System.Data</Name>
+    </Reference>
+    <Reference Include="System.Design">
+      <Name>System.Design</Name>
+    </Reference>
+    <Reference Include="System.DirectoryServices">
+      <Name>system.directoryservices</Name>
+    </Reference>
+    <Reference Include="System.Drawing">
+      <Name>System.Drawing</Name>
+    </Reference>
+    <Reference Include="System.Windows.Forms">
+      <Name>System.Windows.Forms</Name>
+    </Reference>
+    <Reference Include="System.Xml">
+      <Name>System.XML</Name>
+    </Reference>
+    <COMReference Include="LMFTPUtilWRP">
+      <Guid>{C0051901-1A53-4F6A-8F8B-C28BC27B2B1E}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="stdole">
+      <Guid>{00020430-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+    </COMReference>
+    <Reference Include="Xceed.FileSystem">
+      <HintPath>ExternalBinaries\Xceed.FileSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="Xceed.Ftp">
+      <HintPath>ExternalBinaries\Xceed.Ftp.dll</HintPath>
+    </Reference>
+    <Reference Include="Xceed.SSH.Client">
+      <HintPath>ExternalBinaries\Xceed.SSH.Client.dll</HintPath>
+    </Reference>
+    <Reference Include="Xceed.SSH.Core">
+      <HintPath>ExternalBinaries\Xceed.SSH.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Xceed.SSH.Protocols">
+      <HintPath>ExternalBinaries\Xceed.SSH.Protocols.dll</HintPath>
+    </Reference>
+    <Reference Include="Xceed.SSH.SFtp">
+      <HintPath>ExternalBinaries\Xceed.SSH.SFtp.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ApplicationCommands.vb" />
+    <Compile Include="ApplicationEvents.vb" />
+    <Compile Include="AssemblyInfo.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Crypto.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="DirEntryComparer.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="FolderDialog.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="FormAbout.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormConfig.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormConnection.designer.vb">
+      <DependentUpon>FormConnection.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormConnection.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDeleteProgress.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormFileAlreadyExists.Designer.vb">
+      <DependentUpon>FormFileAlreadyExists.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormFileAlreadyExists.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormImportedConnections.Designer.vb">
+      <DependentUpon>FormImportedConnections.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormImportedConnections.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormLoad.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormMain.Designer.vb">
+      <DependentUpon>FormMain.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormMain.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormOlderThan.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormProgress.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormRegLogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormSubDomain.designer.vb">
+      <DependentUpon>FormSubDomain.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormSubDomain.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormTextPopup.Designer.vb">
+      <DependentUpon>FormTextPopup.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormTextPopup.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormTransferLog.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormUnhandledException.designer.vb">
+      <DependentUpon>FormUnhandledException.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormUnhandledException.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormUploadSite.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormWait.designer.vb">
+      <DependentUpon>FormWait.vb</DependentUpon>
+    </Compile>
+    <Compile Include="FormWait.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FtpConfig.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="FtpOp.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Globals.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="XceedClients\IMultiXceedFtp.vb" />
+    <Compile Include="LMButtonXP.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="LMSOFTHosting.vb" />
+    <Compile Include="LMSOFTHostingServer.vb" />
+    <Compile Include="LMSystemCombo.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="XceedClients\LMRemoteFile.vb" />
+    <Compile Include="XceedClients\multiXceedSFTP.vb" />
+    <Compile Include="XceedClients\multiXceedFTP.vb" />
+    <Compile Include="nListView.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\FormMain.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RecentWCProjects.vb" />
+    <Compile Include="register.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>register.resx</DependentUpon>
+    </Compile>
+    <Compile Include="StringArray.vb" />
+    <Compile Include="strings.ca.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>strings.ca.resx</DependentUpon>
+    </Compile>
+    <Compile Include="strings.de.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>strings.de.resx</DependentUpon>
+    </Compile>
+    <Compile Include="strings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>strings.resx</DependentUpon>
+    </Compile>
+    <Compile Include="strings.es.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>strings.es.resx</DependentUpon>
+    </Compile>
+    <Compile Include="strings.fr.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>strings.fr.resx</DependentUpon>
+    </Compile>
+    <Compile Include="strings.nl.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>strings.nl.resx</DependentUpon>
+    </Compile>
+    <Compile Include="strings.vi.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>strings.vi.resx</DependentUpon>
+    </Compile>
+    <Compile Include="UCExplorerBrowser.Designer.vb">
+      <DependentUpon>UCExplorerBrowser.vb</DependentUpon>
+    </Compile>
+    <Compile Include="UCExplorerBrowser.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Content Include="ftp48.ICO" />
+    <None Include="version.txt" />
+    <None Include="Icones\FTPSM_allicons\16x16\arrowleft_16x16.png" />
+    <None Include="Icones\FTPSM_allicons\32x32\about_32x32.png" />
+    <EmbeddedResource Include="FormConnection.en.resx">
+      <DependentUpon>FormConnection.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormConnection.fr.resx">
+      <DependentUpon>FormConnection.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormConnection.resx">
+      <DependentUpon>FormConnection.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormFileAlreadyExists.fr.resx">
+      <DependentUpon>FormFileAlreadyExists.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormImportedConnections.fr.resx">
+      <DependentUpon>FormImportedConnections.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormImportedConnections.resx">
+      <DependentUpon>FormImportedConnections.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMain.fr.resx">
+      <DependentUpon>FormMain.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormSubDomain.fr.resx">
+      <DependentUpon>FormSubDomain.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormSubDomain.resx">
+      <DependentUpon>FormSubDomain.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTextPopup.fr.resx">
+      <DependentUpon>FormTextPopup.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormWait.fr.resx">
+      <DependentUpon>FormWait.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormWait.resx">
+      <DependentUpon>FormWait.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UCExplorerBrowser.resx">
+      <DependentUpon>UCExplorerBrowser.vb</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Icones\FTPSM_allicons\32x32\server_refresh_32x32.png" />
+    <None Include="Icones\FTPSM_allicons\32x32\file_refresh_32x32.png" />
+    <None Include="Icones\FTPSM_icons\FTPSM_icon_16x16\propertiesconnexion_16x16.png" />
+    <None Include="Icones\FTPSM_icons\FTPSM_icon_16x16\about_16x16.png" />
+    <None Include="Icones\FTPSM_icons\FTPSM_icon_16x16\help_16x16.png" />
+    <None Include="Icones\FTPSM_icons\FTPSM_icon_32x32\deleteconnexion_32x32.png" />
+    <None Include="Icones\FTPSM_icons\FTPSM_icon_32x32\updatelocalerfile_32x32.png" />
+    <None Include="Icones\FTPSM_icons\FTPSM_icon_32x32\serverdelete_32x32.png" />
+    <None Include="Icones\FTPSM_icons\FTPSM_icon_32x32\serverrename_32x32.png" />
+    <None Include="Icones\FTPSM_icons\FTPSM_icon_32x32\updateserverfile_32x32.png" />
+    <None Include="Icones\FTPSM_icons\FTPSM_icon_32x32\serverdownload_32x32.png" />
+    <None Include="Icones\FTPSM_icons\FTPSM_icon_32x32\serverexecute_32x32.png" />
+    <None Include="Icones\FTPSM_icons\FTPSM_icon_32x32\serverfolder_32x32.png" />
+    <None Include="Icones\FTPSM_icons\FTPSM_icon_32x32\fileexecute_32x32.png" />
+    <None Include="Icones\FTPSM_icons\FTPSM_icon_32x32\fileupload_32x32.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_16x16\options_16x16.png" />
+    <None Include="FTPSM_Splashscreen\ftpintro_480x240.jpg" />
+    <None Include="FTPSM_Splashscreen\ftpinstall_120x260.jpg" />
+    <None Include="FTPSM_icons\FTPSM_icon_32x32\updateserverfile_32x32.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_32x32\updatelocalerfile_32x32.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_16x16\updatelocalerfile_16x16.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_16x16\quit_16x16.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_16x16\back_16x16.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_32x32\back_32x32.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_32x32\about_32x32.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_32x32\help_32x32.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_32x32\options_32x32.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_32x32\backupsite_32x32.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_32x32\cleansite_32x32.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_32x32\uploadsite_32x32.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_16x16\serverrename_16x16.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_16x16\serverdelete_16x16.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_16x16\serverdownload_16x16.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_16x16\serverexecute_16x16.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_16x16\serverfolder_16x16.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_16x16\refresh_16x16.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_16x16\filedelete_16x16.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_16x16\filerename_16x16.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_16x16\fileupload_16x16.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_16x16\fileexecute_16x16.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_16x16\filefolder_16x16.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_16x16\disconnect_16x16.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_16x16\connect_16x16.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_32x32\connect_32x32.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_32x32\disconnect_32x32.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_32x32\propertiesconnexion_32x32.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_32x32\deleteconnexion_32x32.png" />
+    <None Include="FTPSM_icons\FTPSM_icon_32x32\addconnexion_32x32.png" />
+    <None Include="Icones\up.bmp" />
+    <None Include="Icones\download.bmp" />
+    <None Include="Icones\delete connexion.gif" />
+    <None Include="Icones\mkdir.bmp" />
+    <None Include="Icones\delete file.bmp" />
+    <None Include="Icones\folder.bmp" />
+    <None Include="Icones\refresh.gif" />
+    <None Include="Icones\connect.bmp" />
+    <None Include="Icones\viewXP.bmp" />
+    <None Include="Icones\view.bmp" />
+    <None Include="app.config" />
+    <None Include="Icones\abort.bmp" />
+    <EmbeddedResource Include="FormAbout.ca.resx">
+      <DependentUpon>FormAbout.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormAbout.de.resx">
+      <DependentUpon>FormAbout.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormAbout.es.resx">
+      <DependentUpon>FormAbout.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormAbout.fr.resx">
+      <DependentUpon>FormAbout.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormAbout.nl.resx">
+      <DependentUpon>FormAbout.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormAbout.resx">
+      <DependentUpon>FormAbout.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormAbout.vi.resx">
+      <DependentUpon>FormAbout.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormConfig.ca.resx">
+      <DependentUpon>FormConfig.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormConfig.de.resx">
+      <DependentUpon>FormConfig.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormConfig.es.resx">
+      <DependentUpon>FormConfig.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormConfig.fr.resx">
+      <DependentUpon>FormConfig.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormConfig.nl.resx">
+      <DependentUpon>FormConfig.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormConfig.resx">
+      <DependentUpon>FormConfig.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormConfig.vi.resx">
+      <DependentUpon>FormConfig.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDeleteProgress.ca.resx">
+      <DependentUpon>FormDeleteProgress.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDeleteProgress.de.resx">
+      <DependentUpon>FormDeleteProgress.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDeleteProgress.es.resx">
+      <DependentUpon>FormDeleteProgress.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDeleteProgress.fr.resx">
+      <DependentUpon>FormDeleteProgress.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDeleteProgress.nl.resx">
+      <DependentUpon>FormDeleteProgress.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDeleteProgress.resx">
+      <DependentUpon>FormDeleteProgress.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDeleteProgress.vi.resx">
+      <DependentUpon>FormDeleteProgress.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormFileAlreadyExists.resx">
+      <DependentUpon>FormFileAlreadyExists.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormLoad.fr.resx">
+      <DependentUpon>FormLoad.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormLoad.nl.resx">
+      <DependentUpon>FormLoad.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormLoad.resx">
+      <DependentUpon>FormLoad.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMain.en-CA.resx">
+      <DependentUpon>FormMain.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMain.resx">
+      <DependentUpon>FormMain.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormOlderThan.ca.resx">
+      <DependentUpon>FormOlderThan.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormOlderThan.de.resx">
+      <DependentUpon>FormOlderThan.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormOlderThan.es.resx">
+      <DependentUpon>FormOlderThan.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormOlderThan.fr.resx">
+      <DependentUpon>FormOlderThan.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormOlderThan.nl.resx">
+      <DependentUpon>FormOlderThan.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormOlderThan.resx">
+      <DependentUpon>FormOlderThan.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormOlderThan.vi.resx">
+      <DependentUpon>FormOlderThan.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgress.ca.resx">
+      <DependentUpon>FormProgress.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgress.de.resx">
+      <DependentUpon>FormProgress.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgress.es.resx">
+      <DependentUpon>FormProgress.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgress.fr.resx">
+      <DependentUpon>FormProgress.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgress.nl.resx">
+      <DependentUpon>FormProgress.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgress.resx">
+      <DependentUpon>FormProgress.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormProgress.vi.resx">
+      <DependentUpon>FormProgress.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormRegLogin.ca.resx">
+      <DependentUpon>FormRegLogin.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormRegLogin.de.resx">
+      <DependentUpon>FormRegLogin.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormRegLogin.es.resx">
+      <DependentUpon>FormRegLogin.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormRegLogin.fr.resx">
+      <DependentUpon>FormRegLogin.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormRegLogin.nl.resx">
+      <DependentUpon>FormRegLogin.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormRegLogin.resx">
+      <DependentUpon>FormRegLogin.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormRegLogin.zh-CHT.resx">
+      <DependentUpon>FormRegLogin.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTextPopup.resx">
+      <DependentUpon>FormTextPopup.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTransferLog.ca.resx">
+      <DependentUpon>FormTransferLog.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTransferLog.de.resx">
+      <DependentUpon>FormTransferLog.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTransferLog.es.resx">
+      <DependentUpon>FormTransferLog.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTransferLog.fr.resx">
+      <DependentUpon>FormTransferLog.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTransferLog.nl.resx">
+      <DependentUpon>FormTransferLog.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTransferLog.resx">
+      <DependentUpon>FormTransferLog.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormTransferLog.vi.resx">
+      <DependentUpon>FormTransferLog.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormUnhandledException.fr.resx">
+      <DependentUpon>FormUnhandledException.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormUnhandledException.resx">
+      <DependentUpon>FormUnhandledException.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormUploadSite.ca.resx">
+      <DependentUpon>FormUploadSite.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormUploadSite.de.resx">
+      <DependentUpon>FormUploadSite.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormUploadSite.en-CA.resx">
+      <DependentUpon>FormUploadSite.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormUploadSite.es.resx">
+      <DependentUpon>FormUploadSite.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormUploadSite.fr.resx">
+      <DependentUpon>FormUploadSite.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormUploadSite.nl.resx">
+      <DependentUpon>FormUploadSite.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormUploadSite.resx">
+      <DependentUpon>FormUploadSite.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormUploadSite.vi.resx">
+      <DependentUpon>FormUploadSite.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LMButtonXP.resx">
+      <DependentUpon>LMButtonXP.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LMSystemCombo.resx">
+      <DependentUpon>LMSystemCombo.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="register.resx">
+      <SubType>Designer</SubType>
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>register.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="strings.ca.resx">
+      <SubType>Designer</SubType>
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>strings.ca.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="strings.de.resx">
+      <SubType>Designer</SubType>
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>strings.de.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="strings.es.resx">
+      <SubType>Designer</SubType>
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>strings.es.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="strings.fr.resx">
+      <SubType>Designer</SubType>
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>strings.fr.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="strings.nl.resx">
+      <SubType>Designer</SubType>
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>strings.nl.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="strings.resx">
+      <SubType>Designer</SubType>
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>strings.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="strings.vi.resx">
+      <SubType>Designer</SubType>
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>strings.vi.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="My Project\app.manifest" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.2.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 2.0 %28x86%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.VisualBasic.targets" />
+  <PropertyGroup>
+    <PreBuildEvent>
+    </PreBuildEvent>
+    <PostBuildEvent>
+    </PostBuildEvent>
+  </PropertyGroup>
+</Project>

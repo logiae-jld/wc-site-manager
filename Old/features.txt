@@ -1,0 +1,9 @@
+New FTP Site Manager features:
+-new design (ribbon looks like WebCreator 6)
+-search in the directories: search for a file or folder in the current directory (server and local)
+-compare files (local and server): files highlighted green = the files are identical, files highlighted yellow = files are different, files not highlighted = files exist only localy or on the server
+-synchronized browsing: browse in one directory, the second directory will be synced
+-Backup files and projects: it will create a zip file of the projects and upload it to the server in a BackUP folder, and it will save it locally
+-Simultaneous transfert (1 to 10): you can choose up to 10 simultaneous transfert, the FTP client will upload or download simultaneously
+-Update Local/Server Files: you can update with one click the selected directory, it will check which files are missing and transfer it
+-Manage files that already exist during transfer: skip the file transfer, rename the file, overwrite existing file

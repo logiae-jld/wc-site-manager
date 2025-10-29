@@ -1,0 +1,585 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="ButIgnore.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="ButIgnore.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 3</value>
+  </data>
+  <data name="ButIgnore.Size" type="System.Drawing.Size, System.Drawing">
+    <value>72, 23</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="ButIgnore.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="ButIgnore.Text" xml:space="preserve">
+    <value>Ignore</value>
+  </data>
+  <data name="&gt;&gt;ButIgnore.Name" xml:space="preserve">
+    <value>ButIgnore</value>
+  </data>
+  <data name="&gt;&gt;ButIgnore.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ButIgnore.Parent" xml:space="preserve">
+    <value>Panel2</value>
+  </data>
+  <data name="&gt;&gt;ButIgnore.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="ButTerminate.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="ButTerminate.Location" type="System.Drawing.Point, System.Drawing">
+    <value>81, 3</value>
+  </data>
+  <data name="ButTerminate.Size" type="System.Drawing.Size, System.Drawing">
+    <value>72, 23</value>
+  </data>
+  <data name="ButTerminate.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="ButTerminate.Text" xml:space="preserve">
+    <value>Terminate</value>
+  </data>
+  <data name="&gt;&gt;ButTerminate.Name" xml:space="preserve">
+    <value>ButTerminate</value>
+  </data>
+  <data name="&gt;&gt;ButTerminate.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ButTerminate.Parent" xml:space="preserve">
+    <value>Panel2</value>
+  </data>
+  <data name="&gt;&gt;ButTerminate.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="Panel2.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="Panel2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>289, 0</value>
+  </data>
+  <data name="Panel2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>161, 32</value>
+  </data>
+  <data name="Panel2.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;Panel2.Name" xml:space="preserve">
+    <value>Panel2</value>
+  </data>
+  <data name="&gt;&gt;Panel2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Panel2.Parent" xml:space="preserve">
+    <value>Panel1</value>
+  </data>
+  <data name="&gt;&gt;Panel2.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="Panel1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Bottom</value>
+  </data>
+  <data name="Panel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 226</value>
+  </data>
+  <data name="Panel1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>450, 32</value>
+  </data>
+  <data name="Panel1.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;Panel1.Name" xml:space="preserve">
+    <value>Panel1</value>
+  </data>
+  <data name="&gt;&gt;Panel1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Panel1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Panel1.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="TextBoxStack.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="TextBoxStack.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 60</value>
+  </data>
+  <data name="TextBoxStack.Multiline" type="System.Boolean, mscorlib">
+    <value>True</value>
+  </data>
+  <data name="TextBoxStack.ScrollBars" type="System.Windows.Forms.ScrollBars, System.Windows.Forms">
+    <value>Both</value>
+  </data>
+  <data name="TextBoxStack.Size" type="System.Drawing.Size, System.Drawing">
+    <value>430, 156</value>
+  </data>
+  <data name="TextBoxStack.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TextBoxStack.WordWrap" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;TextBoxStack.Name" xml:space="preserve">
+    <value>TextBoxStack</value>
+  </data>
+  <data name="&gt;&gt;TextBoxStack.Type" xml:space="preserve">
+    <value>System.Windows.Forms.TextBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;TextBoxStack.Parent" xml:space="preserve">
+    <value>Panel3</value>
+  </data>
+  <data name="&gt;&gt;TextBoxStack.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="Label1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="Label1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>40, 0</value>
+  </data>
+  <data name="Label1.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 0, 0, 0</value>
+  </data>
+  <data name="Label1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>390, 40</value>
+  </data>
+  <data name="Label1.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="Label1.Text" xml:space="preserve">
+    <value>An Unhandled Exception occured. Please report this error to LMSOFT, including information on how it can be reproduced.</value>
+  </data>
+  <data name="&gt;&gt;Label1.Name" xml:space="preserve">
+    <value>Label1</value>
+  </data>
+  <data name="&gt;&gt;Label1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Label1.Parent" xml:space="preserve">
+    <value>Panel4</value>
+  </data>
+  <data name="&gt;&gt;Label1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="PanelHand.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Left</value>
+  </data>
+  <data name="PanelHand.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="PanelHand.Size" type="System.Drawing.Size, System.Drawing">
+    <value>40, 40</value>
+  </data>
+  <data name="PanelHand.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;PanelHand.Name" xml:space="preserve">
+    <value>PanelHand</value>
+  </data>
+  <data name="&gt;&gt;PanelHand.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;PanelHand.Parent" xml:space="preserve">
+    <value>Panel4</value>
+  </data>
+  <data name="&gt;&gt;PanelHand.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="Panel4.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Top</value>
+  </data>
+  <data name="Panel4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 10</value>
+  </data>
+  <data name="Panel4.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 0, 0, 10</value>
+  </data>
+  <data name="Panel4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>430, 50</value>
+  </data>
+  <data name="Panel4.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;Panel4.Name" xml:space="preserve">
+    <value>Panel4</value>
+  </data>
+  <data name="&gt;&gt;Panel4.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Panel4.Parent" xml:space="preserve">
+    <value>Panel3</value>
+  </data>
+  <data name="&gt;&gt;Panel4.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="Panel3.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="Panel3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="Panel3.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 10, 10, 10</value>
+  </data>
+  <data name="Panel3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>450, 226</value>
+  </data>
+  <data name="Panel3.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;Panel3.Name" xml:space="preserve">
+    <value>Panel3</value>
+  </data>
+  <data name="&gt;&gt;Panel3.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Panel3.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Panel3.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="ImageList1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <data name="ImageList1.ImageStream" mimetype="application/x-microsoft.net.object.binary.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFdTeXN0ZW0uV2luZG93cy5Gb3JtcywgVmVyc2lvbj00LjAuMC4w
+        LCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODkFAQAAACZTeXN0
+        ZW0uV2luZG93cy5Gb3Jtcy5JbWFnZUxpc3RTdHJlYW1lcgEAAAAERGF0YQcCAgAAAAkDAAAADwMAAABc
+        FAAAAk1TRnQBSQFMAwEBAAEgAQABIAEAASMBAAEjAQAE/wEhAQAI/wFCAU0BNgcAATYDAAEoAwABjAMA
+        ASMDAAEBAQABIAUAAZABTP8A/wD/AP8AogAB/wEGAv8B8wEkAfYB/wHWATkB2gH/AasBPQGvAf8BggE1
+        AYYB/wFsAS8BbwH/AV8BKQFiAf8BXgEpAWEB/wFiASoBZQH/AWwBLwFvAf8BggE1AYYB/wGrAT0BsAH/
+        AdQBOQHZAf8B8gElAfUB/wH+AQgC//8A8QAB9gEdAfkB/wHEAT0ByQH/ATsBPwFUAf8BDQEOAVEB/wIF
+        AWEB/wIFAXAB/wIEAXgB/wIEAXkB/wIEAXAB/wIFAWIB/wIFAUkB/wIEASQB/wEOAg8B/wEgASIBIwH/
+        AUkBTgFPAf8ByQE8Ac4B/wH1ASAB9wH//wDpAAHbATcB3wH/AWkBLAGMAf8CBQF5Af8CBQGGAf8CBQGJ
+        Af8CBAGFAf8CBAGCAf8CBAGBAf8CBAGBAf8CBAGBAf8CBAGBAf8CBAGDAf8CBAGCAf8CBQFyAf8CBQFD
+        Af8BBwEIAQ4B/wEeASABIQH/AZIBOgGWAf8B4AE0AeUB/wH+AQkB/gH//wDZAAH/AQYC/wGsATwBwQH/
+        AQ4BBQGBAf8CBQGRAf8CBAGKAf8CBAGFAf8CBAGFAf8CBAGFAf8CBAGFAf8CBAGGAf8CBAGGAf8CBAGE
+        Af8CBAGBAf8CBAGBAf8CBAGBAf8CBAGBAf8CBAGFAf8CBQF2Af8CBAE0Af8BDAINAf8BNwE7ATwB/wHR
+        AToB1gH/Af0BDAH+Af//ANUAAY4BOAG2Af8CBQGTAf8CBQGOAf8CBAGJAf8CBAGJAf8CBAGMAf8CBAGM
+        Af8CBAGPAf8CBAGQAf8CBAGQAf8CBAGQAf8CBAGPAf8CBAGLAf8CBAGKAf8CBAGGAf8CBAGCAf8CBAGB
+        Af8CBAGBAf8CBQGCAf8CBAFTAf8DBwH/ATACNAH/AdMBOgHYAf8B/gEJAf4B//8AzQABiQE2AbkB/wEP
+        AQYBoQH/AgUBjgH/AgQBjAH/AgQBjwH/AgQBkgH/AgQBlQH/AgQBmAH/AgQBmQH/AgQBmAH/AgQBmwH/
+        AgQBmgH/AgQBmAH/AgQBlwH/AgQBlAH/AgQBjwH/AgQBiwH/AgQBhwH/AgQBggH/AgQBgQH/AgUBiAH/
+        AgQBXwH/AwcB/wE2AToBOwH/AdwBNgHhAf//AMkAAbEBPQHSAf8BDwEGAacB/wIFAZEB/wIEAZAB/wIE
+        AZUB/wIEAZMB/wIEAZYB/wIEAZ0B/wIEAaIB/wIEAaIB/wIEAaIB/wIEAaMB/wIEAaIB/wIEAaEB/wIE
+        AZ8B/wIEAZsB/wIEAZcB/wIEAY0B/wIEAYsB/wIEAYoB/wIEAYQB/wIEAYEB/wIFAYsB/wIEAVgB/wMM
+        Af8BhAE2AYkB/wHwAScB8wH//wDBAAHoAS8B8gH/AQ8BBgGpAf8CBgGUAf8CBAGUAf8CBAGaAf8CBAGY
+        Af8CTQG/Af8CVwHEAf8CBAGdAf8CBAGnAf8CBAGpAf8CBQGqAf8CBQGqAf8CBQGpAf8CBQGoAf8CBAGl
+        Af8CBAGiAf8CBAGaAf8CYwHFAf8CPgGzAf8CBAGKAf8CBAGLAf8CBAGGAf8CBQGDAf8CBQGLAf8CBAE7
+        Af8BGgIcAf8BvQE9AcEB/wH9AQwB/gH//wC9AAFPASIBvAH/AgcBngH/AgQBmgH/AgQBoAH/AgQBoQH/
+        Ai0BqwP/AfoF/wJOAcgB/wIEAaUB/wIEAa8B/wIEAa8B/wIFAa4B/wIFAbAB/wIEAa8B/wIEAawB/wIE
+        AaUB/wJMAbYJ/wIoAa4B/wIEAY8B/wIEAZAB/wIEAYkB/wIFAYsB/wIFAYEB/wIEARAB/wE+AUIBQwH/
+        AewBLAHvAf//ALkAAdYBOQHnAf8BEgEHAbUB/wIGAZ4B/wIEAaQB/wIEAaoB/wIzAakB/wLMAcAD/wH0
+        Cf8CRQHKAf8CBAGsAf8CBAGzAf8CBAGzAf8CBAGzAf8CBAGyAf8CBAGtAf8CRwG1Af8C7QHZDf8CNgGv
+        Af8CBAGVAf8CBAGSAf8CBQGLAf8CBgGTAf8CBQFZAf8BGgIcAf8BxgE8AcsB//8AuQABUgEkAb8B/wIH
+        AaIB/wIGAaUB/wIEAawB/wIEAbIB/wJ8AY0B/wLLAaUD/wH8Df8CUwHOAf8CBAGuAf8CBAG1Af8CBAG2
+        Af8CBAGyAf8CTwG9Af8C8gHZA/8B+An/AvgB1AH/AoIBrgH/AgQBogH/AgQBnQH/AgUBlAH/AgYBkQH/
+        AgYBjAH/AgYBFQH/AZUBOgGZAf8B+QEYAfsB//8AsQAB9wEcAfwB/wETAQgBpwH/AggBpwH/AgYBrQH/
+        AgUBswH/AgQBvAH/AgQBsAH/AmQBdwH/AsQBqRH/AkQBzwH/AgQBsQH/AgQBswH/AlIByAH/AvYB3wP/
+        AfYJ/wLnAcsB/wJ3AZMB/wIEAakB/wIEAasB/wIEAaQB/wIFAZsB/wIGAZIB/wIGAZsB/wIFAT0B/wE4
+        AjwB/wHtASsB8AH//wCxAAHIATwB7wH/AgkBpwH/AggBrgH/AgcBtgH/AgcBuwH/AgUBwQH/AgQBzQH/
+        AgQBuQH/AloBcgH/AsABpRH/Aj8BzwH/AlQB1wP/AfoD/wH1Cf8C4AHIAf8CcQGPAf8CBAGyAf8CBAG4
+        Af8CBAGxAf8CBQGrAf8CBQGjAf8CBQGaAf8CBgGeAf8CBgFzAf8BIgIkAf8B4AE0AeUB//8AsQABmAE5
+        AeEB/wILAa0B/wIKAbUB/wIIAbsB/wIJAcIB/wIJAcgB/wIHAcsB/wIEAdIB/wIEAboB/wJlAXsB/wLG
+        Aash/wLpAc0B/wJ4AZUB/wIEAbcB/wIEAcIB/wIFAb0B/wIGAbgB/wIGAbIB/wIFAaoB/wIGAZ8B/wIH
+        AZ4B/wIGAYkB/wEZARsBHgH/AdoBNwHfAf//ALEAAWYBKwHSAf8CDAG1Af8CCgG7Af8CCgHEAf8CCgHJ
+        Af8CCgHNAf8CCgHQAf8CBgHPAf8CBAHUAf8CBAG9Af8CcgGGAf8C2gG9Gf8C9QHaAf8CgQGkAf8CBAG8
+        Af8CBAHFAf8CBAHEAf8CBwHBAf8CBwG+Af8CBgG4Af8CBgGwAf8CBgGmAf8CBwGhAf8CBwGfAf8BFAEV
+        ASEB/wHYATgB3AH//wCxAAFCAR0ByQH/Ag0BugH/AgwBwgH/AgwBygH/AgwB0AH/Ag0B1AH/AgsB1AH/
+        AgcB0gH/AgQB0AH/AgQB1AH/AgQBwgH/AooBrgH/AvcB6gX/A/4B/wP+B/8B+QH/ApMByAH/AgQBwwH/
+        AgQByAH/AgQBxgH/AgUBxgH/AggBxgH/AgkBxQH/AgcBvgH/AgYBtgH/AgYBrAH/AgcBowH/AgoBrgH/
+        ARMBFAEmAf8B1wE4AdwB//8AsQABKgESAcUB/wIQAcIB/wIPAckB/wIPAdAB/wIPAdgB/wIRAdwB/wIM
+        AdkB/wIHAdUB/wIEAdIB/wIEAdIB/wIEAdQB/wFKAUwBxQH/AvkB5hP/AfYB/wI+Ac4B/wIEAcYB/wIE
+        AcsB/wIEAckB/wIHAcoB/wIJAcoB/wIJAcoB/wIJAcQB/wIIAb4B/wIIAbIB/wIJAakB/wIJAbkB/wEV
+        ARYBKgH/AdkBOAHdAf//ALEAAUMBHQHQAf8CFAHJAf8CEgHQAf8CEgHaAf8CEwHhAf8CEwHiAf8CDwHg
+        Af8CBwHaAf8CBAHWAf8CBAHUAf8CRgHLAf8C6QHVA/8B+xP/Af4D/wH5Af8CTQHeAf8CBAHGAf8CBAHM
+        Af8CBQHNAf8CCgHPAf8CCwHPAf8CCgHJAf8CCQHDAf8CCQG3Af8CCgGtAf8CCwG4Af8BHQEeAS8B/wHf
+        ATUB4wH//wCxAAFqASwB3QH/AhcBzwH/AhYB1wH/AhcB4QH/AhcB6QH/AhcB7AH/AhAB5wH/AgQB4AH/
+        AgQB3AH/AkMBzQH/AuoB0gP/AfYL/wH1A/8B8xH/AkcB3AH/AgQBygH/AgQB0gH/AgoB1AH/Ag4B0wH/
+        AgwBzgH/AgwBxgH/AgsBuwH/AgwBtAH/AgoBswH/ASgBKwE3Af8B5wEwAesB//8AsQABlwE5AesB/wIZ
+        AdQB/wIbAeAB/wIcAekB/wIeAfIB/wIeAfUB/wISAfMB/wIEAesB/wJMAdIB/wLsAdAD/wH1Cf8C7gHW
+        Af8ChQG7Af8ChwGtAf8C3QHFA/8B/g3/AlIB4gH/AgQB0gH/AgkB2wH/AhAB2QH/Ag8B0wH/Ag4BygH/
+        Ag4BvgH/Ag8BvAH/AgoBpQH/AUYBSwFOAf8B9wEeAfkB//8AsQABxAE8AfQB/wIdAdYB/wIgAeYB/wIi
+        AfIB/wIlAfwB/wIiAv8CCgL/AlEB4AH/AuYBywP/AfQJ/wLqAcoB/wKBAaMB/wIEAdkB/wIEAdQB/wJ3
+        AYkB/wLLAasR/wJTAe4B/wIEAeQB/wIPAeEB/wIRAdoB/wIQAc4B/wIQAcIB/wITAccB/wIKAZAB/wGx
+        AT0BtgH/Af4BCAL//wCxAAH2AR0B/AH/ATgBGAHgAf8CJgHpAf8CKgH5Af8CKwL/AigC/wJiAdYB/wLf
+        AcAD/wH1Cf8C3wHCAf8CdgGbAf8CBAHdAf8CBAHoAf8CBAHpAf8CBAHRAf8BZAFjAYAB/wLCAaQP/wH6
+        Af8CWgHfAf8CCgHoAf8CFAHgAf8CFQHUAf8CEwHHAf8CEgHOAf8BHgEfAWgB/wHjATMB5wH//wC5AAFh
+        ASkB6gH/AigB7AH/AjEC/wI1Av8CMwL/AoEBnwH/AtgBsgn/AuEBwAH/Am0BlgH/AgQB4AH/AgQB6QH/
+        AgQB5gH/AgQB5AH/AgQB7AH/AgQB1AH/Al0BdQH/Ar4BnQf/Af0B/wLWAaYB/wJ2Ab8B/wIUAfYB/wIa
+        AeQB/wIZAdYB/wIXAc8B/wIRAcUB/wGTATgBpAH/AfsBEgH9Af//ALkAAdcBOAH4Af8BSQEgAfAB/wI0
+        Av8CQAL/AkIC/wI/AfgB/wJ1AZoB/wLYAb0B/wLZAboB/wJwAZkB/wIEAfEB/wIEAfYB/wIEAekB/wIE
+        AeYB/wIEAecB/wIEAegB/wIEAfUB/wIEAd4B/wJaAXgB/wK7AZgB/wLBAZsB/wJjAagB/wIbAv8CHQH6
+        Af8CIAHnAf8CHQHZAf8CGQHbAf8BEwEUAZAB/wHmATEB6gH//wDBAAFrAS0B8gH/AjIB/QH/AkQC/wJP
+        Av8CUwL/AlAB+wH/Am0BgQH/Am8BgQH/AikB+wH/AhYC/wIRAv8CCwH6Af8CCAHzAf8CCQHyAf8CCgH1
+        Af8CDgH8Af8CEAL/Ah4B9AH/AmQBawH/Al8BjwH/AicC/wIqAv8CKwH7Af8CJgHpAf8CIQHgAf8CFAHS
+        Af8BrwE9Ab0B/wH+AQkB/gH//wDBAAHtASsB+wH/ATwBIAH5Af8CPwL/AlEC/wJgAv8CagL/AmgB/AH/
+        AmMB9wH/AlkC/wJHAv8CNQL/AiUC/wIdAv8CHAL/AiAC/wIpAv8CNQL/AjsC/wJBAfYB/wI9Af4B/wI5
+        Av8CNwL/AjAB+gH/AikB6gH/Ah4B6AH/AXMBLwG1Af8B+gEVAfwB//8AyQABxwE9AfgB/wFLASkB/gH/
+        AkoC/wJhAv8CcgL/AoEC/wKBAv8CgQL/AnkC/wJrAv8CWQL/Ak0C/wJKAv8CTAL/AlIC/wJYAv8CWwL/
+        AlQC/wJNAv8CRAL/AjwC/wIxAfYB/wIkAfYB/wFMASEByQH/AfYBHwH4Af//ANEAAawBPgH3Af8BUAEs
+        Av8CUQL/AmoC/wKBAv8CiwL/ApQC/wKWAv8CkQL/AooC/wKBAv8CfAL/AncC/wJ1Av8CcAL/AmgC/wJf
+        Av8CVAL/AkcC/wI6Av8CKgL/AVABIwHYAf8B9AEiAfcB//8A2QABvwFAAfgB/wFLASkB/QH/AlIC/wJs
+        Av8CgQL/ApIC/wKgAv8CpQL/AqcC/wKiAv8CmQL/Ao4C/wKCAv8CeQL/AmwC/wJdAv8CTwL/Aj4C/wFD
+        AScC/wFzAS8B4AH/AfsBFAH8Af//AOEAAecBMQH7Af8BaAEyAfoB/wF1ATkC/wJmAv8CfQL/AowC/wKb
+        Av8CpAL/AqMC/wKbAv8CjgL/AoEC/wJwAv8CYQL/Ak8C/wI8Av8BQwEfAfEB/wG7AT0B6QH//wDxAAHJ
+        AT4B+QH/AWsBMwH8Af8BdwE5Af4B/wJoAv8CeAL/AoEC/wKEAv8CgQL/AncC/wJnAv8CVwL/AkMB/gH/
+        AU8BKAH6Af8BpwE7AfIB/wH4ARsB+wH//wD9AAHvASoB/AH/Ab0BQAH5Af8BngE+AfgB/wGNAT0B+gH/
+        AYMBPQH+Af8BgQE8Af4B/wGDATsB/AH/AZQBPQH5Af8BtAFAAfgB/wHjATQB+gH/Af4BCQL//wD/AP8A
+        /wAIAAFCAU0BPgcAAT4DAAEoAwABjAMAASMDAAEBAQABAQUAAbwBAhYAA/8BAAT/AeAPAAT/AeAPAAH/
+        AeABAAE/AeAPAAH/AcABAAEfAeAPAAH/AYABAAEHAeAPAAH+AgABAwHgDwAB/gIAAQEB4A8AAfwCAAEB
+        AeAPAAH4AwAB4A8AAfADAAFgDwAB8AMAAWAPAAHgAwABYA8AAeADAAEgDwABwAMAASAPAAHAAwABIA8A
+        AcADAAEgDwABwAMAASAPAAHAAwABIA8AAcADAAEgDwABwAMAASAPAAHAAwABIA8AAcADAAEgDwABwAMA
+        ASAPAAHAAwABYA8AAeADAAFgDwAB4AMAAeAPAAHwAwAB4A8AAfACAAEBAeAPAAH4AgABAwHgDwAB/AIA
+        AQcB4A8AAf4CAAEPAeAPAAH/AgABPwHgDwAB/wHAAQABfwHgDwAB/wHwAQEB/wHgDwAE/wHgDwAL
+</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="$this.AutoScaleDimensions" type="System.Drawing.SizeF, System.Drawing">
+    <value>6, 13</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>450, 258</value>
+  </data>
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAABAAIAEBAAAAAAIABoBAAAJgAAACAgAAAAACAAqBAAAI4EAAAoAAAAEAAAACAAAAABACAAAAAAAEAE
+        AAAAAAAAAAAAAAAAAAAAAAAA////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8BAAAAAwAAAA8AAAAhAAAALwAAADcAAAA7AAAAOwAA
+        ADcAAAAtAAAAHwAAAA0AAAAD////Af///wH///8B////AQAAAAUAAAAVLhwNPYpSKLWpZTDts2sz/7Nr
+        M/+pZTDtilIotTAcDj0AAAATAAAAA////wH///8B////Af///wExgPJ/OX/o75ZyZ//Rr5X/wopd/7dw
+        Nv+uazX/flU0/19FMv9EODHvLyws5yknJ2X///8B////Af///wEzfvJJMIfy/4pvZP/NoHr/3t3c/+Dc
+        2f/FjV7/mWU5/0A+Pv8/PDz/ODU1/y4sLPskIiIp////Af///wE6ePMFNnnz106Ht/+kaDX/z7+y/+Df
+        3v/Xzsf/1K+N/717Pv9gVk7/QT4+/z47O/80MjL/JiQk5xwbGyX///8BOnjzXzh48/83mOH/poJg/7aZ
+        gv/DrJn/snpF/8WFQ/+pbDT/hGJF/zo4OP81MzP/OTc3/y4sLP8dGxvLFBMTBTx68384fvP/M4Ly/1eK
+        xf+0knb/l3Va/6ltNf/GiEb/uXw//6uGaP88OTj/Qzs2/y0sLP8zMTH/IyIi/xAQEFE8fvNZPIXz/zOI
+        8/8zgfL/WXG6/zyB4/+jdET/vYNE/8uRTf+2knL/oYl3/7ibhf9YUEn/Liws/ygmJv8REBB/PYLzBT2I
+        9Nc6kvP/L5Tz/zCM8/8wkfP/d4uO/7WASv/ZqGv/wJNk/8q1pf+8n4j/tJmF/0lEQP8mJCT/CgoKZ///
+        /wFAifQtP5P08zug8/8uofP/KqPz/0Wa2//brG3/3a5v/9awgf/s4NL/07if/7iScP92Y1T/Gxsb2wcH
+        Bwn///8B////AUOP9D1CnvT7P670/zSw8/8wmPP/sqaY/+G0cv/n0LL/9PLu//Ls5P+VcE7/Kyoq/yEg
+        H1X///8B////Af///wFFlvRZRZ70/02i6fNzqtb/ocn1/+Ti4P/mxJD/7NWy/+3eyf+beVf/HRkX+wIC
+        ApP///8B////Af///wH///8B////Af///wG+gVIRwYZVi8+aYt/VqXr/06Jt/8+aYt/BhlWLvoFSEf//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////AQAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA
+        //8AAP//AAD//wAA//8AAP//AAD//wAA//8oAAAAIAAAAEAAAAABACAAAAAAAIAQAAAAAAAAAAAAAAAA
+        AAAAAAAA////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////AQAAAAUAAAAHAAAACwAA
+        AA8AAAATAAAAFQAAABcAAAAZAAAAGQAAABkAAAAZAAAAGQAAABkAAAAXAAAAEwAAABMAAAANAAAACwAA
+        AAcAAAAD////Af///wH///8B////Af///wH///8B////Af///wH///8B////AQAAAAMAAAAJAAAAEQAA
+        AB0AAAAvAAAAPQAAAEcAAABPAAAAVQAAAFkAAABdAAAAXQAAAF0AAABdAAAAWQAAAFUAAABNAAAARQAA
+        ADsAAAAtAAAAHQAAAA8AAAAHAAAAA////wH///8B////Af///wH///8B////Af///wH///8BAAAAAwAA
+        AAkAAAAXAAAAJwAAADsAAABNAAAAWWA5HJWPVirHqGUx7bNrNP+zazT/s2s0/7NrNP+oZTHtj1Yqx2E6
+        HJUAAABZAAAASwAAADkAAAAlAAAAFQAAAAkAAAAD////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8BAAAABQAAAAkAAAAPAAAAF4RPJlevaDPls2s0/7RsNP+0bDP/tGwz/7RsM/+0bDP/tGwz/7Rs
+        M/+0bDT/s2s0/69oM+WFUCdXAAAAFwAAAA0AAAAJAAAAA////wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wEze/JhNHnyvzV38v9NdM7/pG1M/7VuNf/NoH3/uXVA/7ZuNf+2bjX/tm41/7Zu
+        Nf+2bjX/tm41/7ZuNf+WXzT/fFMz/3JNMf8vLS2/LisrvywpKd8qKCjvKScnIf///wH///8B////Af//
+        /wH///8B////Af///wH///8BMYPynzKB8v8xiPP/SYbP/61wQf+7eEL/4M7A/+Tj4v/k1sz/tm82/7hy
+        N/+4cjf/uHI3/5ZhNf9aRjf/NTIy/zUyMv81MjL/NTIy/zYzM/80MTH/Lisr/ygmJoH///8B////Af//
+        /wH///8B////Af///wH///8B////ATOC8kEvivH/MoXz/0Z/zv+scEH/u3U5/9zBq//f3dz/3dzb/+Df
+        3v/k1sz/w4pb/7p1Of+6dTn/Ykcz/z48PP9BPj7/PTo6/zo3N/85Njb/NzQ0/zQxMf8oJibv////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8BNH7y3y2T8f81ffP/imVR/6xrM/+7djr/5NbL/9/e
+        3f/f3t3/397d/9/e3f/bwKr/vHc7/714O/+OYz3/QkBA/0A+Pv9DQED/Qj8//zw5Of82MzP/MzEx/yso
+        KP8kIiKf////Af///wH///8B////Af///wH///8B////ATd283E0gPP/Kpzx/2pqj/+iYy//o2Uw/9K6
+        p//j4uH/4ODf/+Dg3//b1tP/4ODf/+fm5v/IkV//v3w+/7h5P/9kXVn/Ozk5/0NAQP9CPz//QD09/zw6
+        Ov80MjL/MS8v/yclJf8gHh6f////Af///wH///8B////Af///wE6ePMROHfz7zd28/8po/L/e3Nq/6Rn
+        Mf+qdEf/uJuF/9HFvP/i4eD/39za/7uijv/o49//3cGl/8SHS//Bf0D/vHs9/5V4Xf9OS0v/Pzw8/0E+
+        Pv8/PDz/PTw8/zs5Of8yLy//Liws/yMhIf8cGxuP////Af///wH///8B////ATp48485d/P/N3fz/yyc
+        8/9WmKv/pmky/7WObv+2mYL/tpmC/9LHvv/Mu67/sYVf/8GFSv/Eg0L/xINC/6dqM/+maTL/oGo6/1pY
+        V/85Njb/Pz09/zw6Ov88Ojr/Ozk5/zk2Nv8vLCz/Kigo/x0bG/8YFxdR////Af///wH///8BO3nz7zp5
+        8/82evP/NH/z/yav8/+He2P/uZh+/7aag/+2moP/uZyG/7eTdf+nazT/snU6/8aHRP/Gh0T/snU6/6dr
+        NP+nazT/cV5P/zY0NP88Ojr/Kykp/zQyMv86ODj/ODY2/zY0NP8rKSn/JiQk/xYVFd8UExMR////Af//
+        /wE8efP/O33z/zZ98/81fvP/MIry/zqW2f+ohmr/uJuF/7qeiP+wgFX/qGw1/6hsNf+qbjb/yIpH/8iK
+        R//ChEP/qGw1/6hwQf+ZhXb/PDo7/zAuLv8ZGBj/HBsb/y4sLP83NTX/NTMz/zIvL/8nJSX/HBsb/xIS
+        EnH///8B////ATx78/87gPP/N4Hz/zSC8/81f/P/MoPy/0uK3/+xlYH/rntL/5NxWf90eYj/qW42/6lu
+        Nv++gUL/y41J/8uNSf+xdjv/tYtm/7ibhf9HQ0P/Pjk2/5uEcv8+ODP/JCMj/y0sLP80MjL/MjAw/yoo
+        KP8iICD/EA8Pz////wH///8BPH7z3zyD8/87hvP/M4Xz/zKI8/80gPP/NnPy/0xxz/+jcEP/THjQ/z+H
+        2v+qcDf/qnA3/7N4PP/NkUv/zZFL/8CEQ/+ziWX/uZyG/3prYf+Vf2//uZyG/7GWgP9KRD//LSwr/ywq
+        Kv8xLy//Liws/yMhIf8SERH/////Af///wE9gPOBPYTz/zyK9P83i/T/MYvz/zCO8/80g/P/N3Hy/z5y
+        5/81fvP/MYfy/4x9av+sczv/rHM7/8qRT//RmFT/0ZhU/7SFV/+7noj/up6H/7ueiP+7noj/u56I/6OM
+        ef9HREL/Li0s/y0sLP8uLCz/IyEh/xEQEP////8B////AT2C8xE+hPTvPY30/zyR9P80j/P/MJHz/y+U
+        8/8zhvP/NXvz/y6Y8/80gvP/W5Kx/7B7Rv+we0b/v4tT/9inav/Yp2r/v4tT/7qWdv+8n4n/vJ+J/7yf
+        if+8n4n/vJ+J/5qFdv9MSkn/JSQk/y0rK/8lJCT/DAwM/////wH///8B////AT+F9HE+ifT/PZT0/zyX
+        9P8ylfP/Lpfz/y2a8/8ulvP/LKHz/zKL8/8qoPL/qIBS/7F8R/+0f0r/2qps/9qqbP/SoWX/tYpk/9XF
+        uf/e08v/vqGL/72dg/+9oYr/v6KM/3NkVv9BQD//KCYm/x8eHv8ICAif////Af///wH///8B////AUCJ
+        9J9Aj/T/Ppv0/z2e9P8ynPP/LZ3z/yyg8/8rpPP/LZvz/y+V8/92paf/1KRn/9ytbv/crW7/3K1u/9yt
+        bv/BoYT/6+DT/+bKqP/JnXX/soJT/7mVeP+6lHL/mHBP/3RxcP8eHR3/FBMT7wcHByH///8B////Af//
+        /wH///8BQYv0EUGM9M9Al/T/PqH0/z+l9P82pPT/K6Pz/yqm8/8pqfP/Monz/z+l4f/esHD/3rBw/96w
+        cP/esHD/3rBw/9/Cov/29vb/6+DX//Pv7P/g08n/v6KM/7B9Tf9aPCX/c3Bv/yYlJf8TExOB////Af//
+        /wH///8B////Af///wH///8BQo70EUSP9M9DmPT/QKj0/0Cr9P88rfT/L6vz/yis8/8tmvP/MIzy/56k
+        of/gs3L/4LNy/+Czcv/hxKT/8Obb//b29f/29vX/9vb1//Hq4//KpoH/jV03/xoZGf9QTk3/JSQj3xIS
+        EhH///8B////Af///wH///8B////Af///wH///8BRJH0EUWT9O9Bp/T/Qa70/0Gy9P9BtfT/O7b0/zKz
+        9P8yh/P/a4/Z/9+zd//itnP/4rZz/+jKnP/lzK7/8Ofb//b29v/29vb/7t3F/76KWP9BNCv/ISAg/yQj
+        I/8cGxth////Af///wH///8B////Af///wH///8B////Af///wFFlfRhRJ30/0Gu9P9CrvT/Q630/0aq
+        9P9IpfT/TJ71/2Kl9f+7y+X/7eDS/9+2f//kuXX/5Ll1//Pv7P/z7+z/9/f3/+nPq//BjVv/UUM7/yIh
+        If8EBAT/AwMDv////wH///8B////Af///wH///8B////Af///wH///8BRZf0EUWX9O9HmPT/SJj0/0mZ
+        9M9nk8z/jpys/7C9xv/h6/b/9/f3//Hkz//6+vr/8ujX/+a8eP/mvHj/9vPv//Dgxv/ds33/n3BH/yQY
+        D/8AAAD/AAAA7wAAAIEAAAAR////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Ab6BUkG+gVLfxYxZ/9emav/itXT/6siQ/+7at//ry5j/5715/+K1dP/Xpmr/xYxZ/76B
+        Ut++gVJB////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wG+gVJRvoFSn76BUt++gVL/voFS/76BUv++gVL/voFS376B
+        Up++gVJR////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+</value>
+  </data>
+  <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
+    <value>CenterScreen</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Unhandled Exception</value>
+  </data>
+  <data name="&gt;&gt;ImageList1.Name" xml:space="preserve">
+    <value>ImageList1</value>
+  </data>
+  <data name="&gt;&gt;ImageList1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ImageList, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>FormUnhandledException</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+</root>

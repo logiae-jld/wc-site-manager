@@ -1,0 +1,11 @@
+debug/
+release/
+obj/
+Backup/
+LMFTPUtil/Debug/
+LMFTPUtilWRP/Debug/
+*.sdf
+.vs
+/Build/InstallationSource
+ExternalBinaries/
+Old/Build/

@@ -1,0 +1,3446 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="SplitContainer2.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="SplitContainer2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="UcExplorerBrowser1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="UcExplorerBrowser1.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 8.25pt</value>
+  </data>
+  <data name="UcExplorerBrowser1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="UcExplorerBrowser1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>21, 15, 21, 15</value>
+  </data>
+  <data name="UcExplorerBrowser1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>344, 947</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="UcExplorerBrowser1.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;UcExplorerBrowser1.Name" xml:space="preserve">
+    <value>UcExplorerBrowser1</value>
+  </data>
+  <data name="&gt;&gt;UcExplorerBrowser1.Type" xml:space="preserve">
+    <value>FTPSiteManager2.UCExplorerBrowser, FTPSiteManager2, Version=2.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;UcExplorerBrowser1.Parent" xml:space="preserve">
+    <value>SplitContainer2.Panel1</value>
+  </data>
+  <data name="&gt;&gt;UcExplorerBrowser1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer2.Panel1.Name" xml:space="preserve">
+    <value>SplitContainer2.Panel1</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer2.Panel1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SplitterPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer2.Panel1.Parent" xml:space="preserve">
+    <value>SplitContainer2</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer2.Panel1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="ListView1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="ListView1.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 8.25pt</value>
+  </data>
+  <metadata name="ImageListBrowse.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+  <data name="ImageListBrowse.ImageSize" type="System.Drawing.Size, System.Drawing">
+    <value>255, 255</value>
+  </data>
+  <data name="ListView1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="ListView1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1158, 947</value>
+  </data>
+  <data name="ListView1.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;ListView1.Name" xml:space="preserve">
+    <value>ListView1</value>
+  </data>
+  <data name="&gt;&gt;ListView1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ListView1.Parent" xml:space="preserve">
+    <value>SplitContainer2.Panel2</value>
+  </data>
+  <data name="&gt;&gt;ListView1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer2.Panel2.Name" xml:space="preserve">
+    <value>SplitContainer2.Panel2</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer2.Panel2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SplitterPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer2.Panel2.Parent" xml:space="preserve">
+    <value>SplitContainer2</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer2.Panel2.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="SplitContainer2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1510, 947</value>
+  </data>
+  <data name="SplitContainer2.SplitterDistance" type="System.Int32, mscorlib">
+    <value>344</value>
+  </data>
+  <data name="SplitContainer2.SplitterWidth" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="SplitContainer2.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer2.Name" xml:space="preserve">
+    <value>SplitContainer2</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SplitContainer, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer2.Parent" xml:space="preserve">
+    <value>TabPage2</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer2.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="SplitContainer1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="SplitContainer1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 0</value>
+  </data>
+  <data name="ColumnLocalFile.Text" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="ColumnLocalFile.Width" type="System.Int32, mscorlib">
+    <value>200</value>
+  </data>
+  <data name="ColumnLocalSize.Text" xml:space="preserve">
+    <value>Size</value>
+  </data>
+  <data name="ColumnLocalSize.Width" type="System.Int32, mscorlib">
+    <value>50</value>
+  </data>
+  <data name="ColumnLocalType.Text" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="ColumnLocalType.Width" type="System.Int32, mscorlib">
+    <value>120</value>
+  </data>
+  <data name="ColumnLocalDate.Text" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="ColumnLocalDate.Width" type="System.Int32, mscorlib">
+    <value>130</value>
+  </data>
+  <data name="listLocal.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="listLocal.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="listLocal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 30</value>
+  </data>
+  <data name="listLocal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>797, 939</value>
+  </data>
+  <data name="listLocal.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;listLocal.Name" xml:space="preserve">
+    <value>listLocal</value>
+  </data>
+  <data name="&gt;&gt;listLocal.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;listLocal.Parent" xml:space="preserve">
+    <value>Panel8</value>
+  </data>
+  <data name="&gt;&gt;listLocal.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="LmSystemCombo1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="LmSystemCombo1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 3</value>
+  </data>
+  <data name="LmSystemCombo1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>627, 22</value>
+  </data>
+  <data name="LmSystemCombo1.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="&gt;&gt;LmSystemCombo1.Name" xml:space="preserve">
+    <value>LmSystemCombo1</value>
+  </data>
+  <data name="&gt;&gt;LmSystemCombo1.Type" xml:space="preserve">
+    <value>FTPSiteManager2.LMSystemCombo, FTPSiteManager2, Version=2.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;LmSystemCombo1.Parent" xml:space="preserve">
+    <value>Panel6</value>
+  </data>
+  <data name="&gt;&gt;LmSystemCombo1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="Panel6.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="Panel6.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="Panel6.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 3, 0, 0</value>
+  </data>
+  <data name="Panel6.Size" type="System.Drawing.Size, System.Drawing">
+    <value>630, 30</value>
+  </data>
+  <data name="Panel6.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;Panel6.Name" xml:space="preserve">
+    <value>Panel6</value>
+  </data>
+  <data name="&gt;&gt;Panel6.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Panel6.Parent" xml:space="preserve">
+    <value>Panel1</value>
+  </data>
+  <data name="&gt;&gt;Panel6.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="localViewStyle.Items" xml:space="preserve">
+    <value>Large Icons</value>
+  </data>
+  <data name="localViewStyle.Items1" xml:space="preserve">
+    <value>Small Icons</value>
+  </data>
+  <data name="localViewStyle.Items2" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="localViewStyle.Items3" xml:space="preserve">
+    <value>List</value>
+  </data>
+  <data name="localViewStyle.Location" type="System.Drawing.Point, System.Drawing">
+    <value>40, 5</value>
+  </data>
+  <metadata name="ScreenTip1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>914, 17</value>
+  </metadata>
+  <data name="resource.Caption" xml:space="preserve">
+    <value>View layout</value>
+  </data>
+  <data name="resource.Text" xml:space="preserve">
+    <value>Choose view layout</value>
+  </data>
+  <data name="localViewStyle.Size" type="System.Drawing.Size, System.Drawing">
+    <value>123, 21</value>
+  </data>
+  <data name="localViewStyle.TabIndex" type="System.Int32, mscorlib">
+    <value>17</value>
+  </data>
+  <data name="&gt;&gt;localViewStyle.Name" xml:space="preserve">
+    <value>localViewStyle</value>
+  </data>
+  <data name="&gt;&gt;localViewStyle.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;localViewStyle.Parent" xml:space="preserve">
+    <value>Panel4</value>
+  </data>
+  <data name="&gt;&gt;localViewStyle.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="butUpDirXP1.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Popup</value>
+  </data>
+  <data name="butUpDirXP1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="butUpDirXP1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>7, 2</value>
+  </data>
+  <data name="resource.Caption1" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="resource.Text1" xml:space="preserve">
+    <value>Click to go back in directory</value>
+  </data>
+  <data name="butUpDirXP1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>26, 26</value>
+  </data>
+  <data name="butUpDirXP1.TabIndex" type="System.Int32, mscorlib">
+    <value>18</value>
+  </data>
+  <data name="&gt;&gt;butUpDirXP1.Name" xml:space="preserve">
+    <value>butUpDirXP1</value>
+  </data>
+  <data name="&gt;&gt;butUpDirXP1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;butUpDirXP1.Parent" xml:space="preserve">
+    <value>Panel4</value>
+  </data>
+  <data name="&gt;&gt;butUpDirXP1.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="Panel4.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="Panel4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>630, 0</value>
+  </data>
+  <data name="Panel4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>167, 30</value>
+  </data>
+  <data name="Panel4.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;Panel4.Name" xml:space="preserve">
+    <value>Panel4</value>
+  </data>
+  <data name="&gt;&gt;Panel4.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Panel4.Parent" xml:space="preserve">
+    <value>Panel1</value>
+  </data>
+  <data name="&gt;&gt;Panel4.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="Panel1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Top</value>
+  </data>
+  <data name="Panel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="Panel1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>797, 30</value>
+  </data>
+  <data name="Panel1.TabIndex" type="System.Int32, mscorlib">
+    <value>27</value>
+  </data>
+  <data name="&gt;&gt;Panel1.Name" xml:space="preserve">
+    <value>Panel1</value>
+  </data>
+  <data name="&gt;&gt;Panel1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Panel1.Parent" xml:space="preserve">
+    <value>Panel8</value>
+  </data>
+  <data name="&gt;&gt;Panel1.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="LabelLocal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 5</value>
+  </data>
+  <data name="LabelLocal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 13</value>
+  </data>
+  <data name="LabelLocal.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="LabelLocal.Text" xml:space="preserve">
+    <value>localStatus</value>
+  </data>
+  <data name="&gt;&gt;LabelLocal.Name" xml:space="preserve">
+    <value>LabelLocal</value>
+  </data>
+  <data name="&gt;&gt;LabelLocal.Type" xml:space="preserve">
+    <value>Elegant.Ui.Label, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;LabelLocal.Parent" xml:space="preserve">
+    <value>StatusBarPane2</value>
+  </data>
+  <data name="&gt;&gt;LabelLocal.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="StatusBarPane2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="StatusBarPane2.MaximumSize" type="System.Drawing.Size, System.Drawing">
+    <value>0, 22</value>
+  </data>
+  <data name="StatusBarPane2.MinimumSize" type="System.Drawing.Size, System.Drawing">
+    <value>0, 22</value>
+  </data>
+  <data name="StatusBarPane2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>92, 22</value>
+  </data>
+  <data name="StatusBarPane2.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;StatusBarPane2.Name" xml:space="preserve">
+    <value>StatusBarPane2</value>
+  </data>
+  <data name="&gt;&gt;StatusBarPane2.Type" xml:space="preserve">
+    <value>Elegant.Ui.StatusBarPane, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;StatusBarPane2.Parent" xml:space="preserve">
+    <value>StatusBarNotificationsArea1</value>
+  </data>
+  <data name="&gt;&gt;StatusBarPane2.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="StatusBarNotificationsArea1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="StatusBarNotificationsArea1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="StatusBarNotificationsArea1.MaximumSize" type="System.Drawing.Size, System.Drawing">
+    <value>0, 22</value>
+  </data>
+  <data name="StatusBarNotificationsArea1.MinimumSize" type="System.Drawing.Size, System.Drawing">
+    <value>0, 22</value>
+  </data>
+  <data name="StatusBarNotificationsArea1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>661, 22</value>
+  </data>
+  <data name="StatusBarNotificationsArea1.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;StatusBarNotificationsArea1.Name" xml:space="preserve">
+    <value>StatusBarNotificationsArea1</value>
+  </data>
+  <data name="&gt;&gt;StatusBarNotificationsArea1.Type" xml:space="preserve">
+    <value>Elegant.Ui.StatusBarNotificationsArea, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;StatusBarNotificationsArea1.Parent" xml:space="preserve">
+    <value>StatusBar1</value>
+  </data>
+  <data name="&gt;&gt;StatusBarNotificationsArea1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="LabelNumberLocal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 5</value>
+  </data>
+  <data name="LabelNumberLocal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>50, 13</value>
+  </data>
+  <data name="LabelNumberLocal.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="LabelNumberLocal.Text" xml:space="preserve">
+    <value>localCount</value>
+  </data>
+  <data name="&gt;&gt;LabelNumberLocal.Name" xml:space="preserve">
+    <value>LabelNumberLocal</value>
+  </data>
+  <data name="&gt;&gt;LabelNumberLocal.Type" xml:space="preserve">
+    <value>Elegant.Ui.Label, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;LabelNumberLocal.Parent" xml:space="preserve">
+    <value>StatusBarPane1</value>
+  </data>
+  <data name="&gt;&gt;LabelNumberLocal.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="StatusBarPane1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="StatusBarPane1.MaximumSize" type="System.Drawing.Size, System.Drawing">
+    <value>0, 22</value>
+  </data>
+  <data name="StatusBarPane1.MinimumSize" type="System.Drawing.Size, System.Drawing">
+    <value>0, 22</value>
+  </data>
+  <data name="StatusBarPane1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>84, 22</value>
+  </data>
+  <data name="StatusBarPane1.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;StatusBarPane1.Name" xml:space="preserve">
+    <value>StatusBarPane1</value>
+  </data>
+  <data name="&gt;&gt;StatusBarPane1.Type" xml:space="preserve">
+    <value>Elegant.Ui.StatusBarPane, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;StatusBarPane1.Parent" xml:space="preserve">
+    <value>StatusBarControlsArea1</value>
+  </data>
+  <data name="&gt;&gt;StatusBarPane1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="StatusBarControlsArea1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="StatusBarControlsArea1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>661, 0</value>
+  </data>
+  <data name="StatusBarControlsArea1.MaximumSize" type="System.Drawing.Size, System.Drawing">
+    <value>0, 22</value>
+  </data>
+  <data name="StatusBarControlsArea1.MinimumSize" type="System.Drawing.Size, System.Drawing">
+    <value>0, 22</value>
+  </data>
+  <data name="StatusBarControlsArea1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>136, 22</value>
+  </data>
+  <data name="StatusBarControlsArea1.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;StatusBarControlsArea1.Name" xml:space="preserve">
+    <value>StatusBarControlsArea1</value>
+  </data>
+  <data name="&gt;&gt;StatusBarControlsArea1.Type" xml:space="preserve">
+    <value>Elegant.Ui.StatusBarControlsArea, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;StatusBarControlsArea1.Parent" xml:space="preserve">
+    <value>StatusBar1</value>
+  </data>
+  <data name="&gt;&gt;StatusBarControlsArea1.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="StatusBar1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Bottom</value>
+  </data>
+  <data name="StatusBar1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 969</value>
+  </data>
+  <data name="StatusBar1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>797, 22</value>
+  </data>
+  <data name="StatusBar1.TabIndex" type="System.Int32, mscorlib">
+    <value>26</value>
+  </data>
+  <data name="StatusBar1.Text" xml:space="preserve">
+    <value>StatusBar1</value>
+  </data>
+  <data name="&gt;&gt;StatusBar1.Name" xml:space="preserve">
+    <value>StatusBar1</value>
+  </data>
+  <data name="&gt;&gt;StatusBar1.Type" xml:space="preserve">
+    <value>Elegant.Ui.StatusBar, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;StatusBar1.Parent" xml:space="preserve">
+    <value>Panel8</value>
+  </data>
+  <data name="&gt;&gt;StatusBar1.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="Panel8.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="Panel8.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="Panel8.Size" type="System.Drawing.Size, System.Drawing">
+    <value>799, 993</value>
+  </data>
+  <data name="Panel8.TabIndex" type="System.Int32, mscorlib">
+    <value>26</value>
+  </data>
+  <data name="&gt;&gt;Panel8.Name" xml:space="preserve">
+    <value>Panel8</value>
+  </data>
+  <data name="&gt;&gt;Panel8.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Panel8.Parent" xml:space="preserve">
+    <value>SplitContainer1.Panel1</value>
+  </data>
+  <data name="&gt;&gt;Panel8.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer1.Panel1.Name" xml:space="preserve">
+    <value>SplitContainer1.Panel1</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer1.Panel1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SplitterPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer1.Panel1.Parent" xml:space="preserve">
+    <value>SplitContainer1</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer1.Panel1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="SplitContainer3.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="SplitContainer3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <metadata name="imgToolbars.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>158, 56</value>
+  </metadata>
+  <data name="imgToolbars.ImageStream" mimetype="application/x-microsoft.net.object.binary.base64">
+    <value>
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFdTeXN0ZW0uV2luZG93cy5Gb3JtcywgVmVyc2lvbj00LjAuMC4w
+        LCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODkFAQAAACZTeXN0
+        ZW0uV2luZG93cy5Gb3Jtcy5JbWFnZUxpc3RTdHJlYW1lcgEAAAAERGF0YQcCAgAAAAkDAAAADwMAAACi
+        BgAAAk1TRnQBSQFMAgEBAgEAARQBAQEUAQEBEAEAARABAAT/ASEBAAj/AUIBTQE2BwABNgMAASgDAAFA
+        AwABEAMAAQEBAAEgBgABEP8A/wA3AAH/AwAB/zMAAf8DAAH/wwAB/wHYAa8BmgH/AwgB/ysAAf8BxgGK
+        ATwB/wMAAf+rAAH/AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AdgBrgGaAf8B3AG3AaQB/wMkAf8jAAH/
+        AcYBigE8Af8B1QGpAZMB/wMAAf8DAAH/AwAB/wMPAf8DMgH/AzoB/wNNAf+PAAH/AcYBigE8Af8BxgGK
+        ATwB/wHGAYoBPAH/AcYBigE8Af8BxgGKATwB/wHGAYoBPAH/AcYBigE8Af8B2AGvAZoB/wHcAbcBpQH/
+        AeEBwQGxAf8DQAH/GwAB/wHGAYoBPAH/AdUBqQGTAf8B1QGpAZMB/wHGAYoBPAH/AckBkAFEAf8BzAGX
+        AU4B/wHRAaABWgH/AdYBqgGKAf8B2gG0AZcB/wHnAc8BwgH/A4EB/4sAAf8BxgGKATwB/wHVAakBkwH/
+        AdUBqQGTAf8B1QGpAZMB/wHVAakBkwH/AdUBqQGTAf8B1QGpAZMB/wHYAa8BmgH/AdwBtwGlAf8B4QHB
+        AbEB/wHlAcoBvQH/A1kB/xMAAf8BxgGKATwB/wHVAakBkwH/AdUBqQGTAf8B1QGpAZMB/wHVAakBkwH/
+        AdcBrQGYAf8B2gGyAZ8B/wHdAbkBpwH/AeEBwQGxAf8B5AHIAboB/wH5AeQBvwH/A4AB/4sAAf8BxgGK
+        ATwB/wHVAakBkwH/AdUBqQGTAf8B1QGpAZMB/wHVAakBkwH/AdUBqQGTAf8B1QGpAZMB/wHYAa8BmgH/
+        AdwBtwGkAf8B4QHBAbEB/wHlAcoBvQH/AfkB5gHEAf8DjAH/CwAB/wHGAYoBPAH/AdUBqQGTAf8B1QGp
+        AZMB/wHVAakBkwH/AdUBqQGTAf8B1QGpAZMB/wHXAa0BmAH/AdoBsgGfAf8B3QG6AagB/wHhAcEBsQH/
+        AeQByAG6Af8B+QHkAb8B/wOAAf+LAAH/AcYBigE8Af8B1QGpAZMB/wHVAakBkwH/AdUBqQGTAf8B1QGp
+        AZMB/wHVAakBkwH/AdUBqQGTAf8B2AGvAZoB/wHcAbcBpQH/AeEBwQGxAf8B5QHKAb0B/wH5AeYBxAH/
+        A4wB/wsAAf8BxgGKATwB/wHVAakBkwH/AdUBqQGTAf8B1QGpAZMB/wHVAakBkwH/AdUBqQGTAf8B1wGt
+        AZgB/wHaAbIBnwH/Ad0BuQGnAf8B4QHBAbEB/wHkAcgBugH/AfkB5AG/Af8DgAH/iwAB/wHGAYoBPAH/
+        AdUBqQGTAf8B1QGpAZMB/wHVAakBkwH/AdUBqQGTAf8B1QGpAZMB/wHVAakBkwH/AdgBrgGaAf8B3AG3
+        AaQB/wHhAcEBsQH/AfgB4QG5Af8DWQH/EwAB/wHVAakBkwH/AdUBqQGTAf8B1QGpAZMB/wHVAakBkwH/
+        AdUBqQGTAf8B1wGtAZgB/wHaAbMBnwH/Ad0BugGoAf8B4QHBAbEB/wHkAcgBugH/AfkB5AG/Af8DgAH/
+        iwAB/wHVAakBkwH/AfQBzwGNAf8B9AHPAY0B/wH0Ac8BjQH/AfQBzwGNAf8B9AHPAY0B/wH0Ac8BjQH/
+        AdgBrgGaAf8B3AG3AaUB/wH3AdwBrAH/A0AB/xsAAf8B1QGpAZMB/wHVAakBkwH/AdUBqQGTAf8B9AHP
+        AY0B/wH1AdEBkgH/AfUB1AGaAf8B9gHYAaIB/wH3AdwBrAH/AfgB4AG2Af8B+QHkAb8B/wOAAf+PAAH/
+        AwAB/wMAAf8DAAH/AwAB/wMAAf8DAAH/AdgBrwGaAf8B9gHXAaAB/wMkAf8jAAH/AdUBqQGTAf8B1QGp
+        AZMB/wMAAf8DAAH/AwAB/wMPAf8DMgH/AzoB/wNNAf+rAAH/AfUB0gGVAf8DBwH/KwAB/wHVAakBkwH/
+        AwAB/8MAAf8DAAH/MwAB/wMAAf//AP8AogABQgFNAT4HAAE+AwABKAMAAUADAAEQAwABAQEAAQEFAAGA
+        FwAD/wEABP8EAAT/BAAB/wE/AfwB/wQAAf8BHwH4Af8EAAHAAQ8B8AEDBAABgAEHAeABAQQAAYABAwHA
+        AQEEAAGAAQEBgAEBBAABgAEBAYABAQQAAYABAwHAAQEEAAGAAQcB4AEBBAABwAEPAfABAwQAAf8BHwH4
+        Af8EAAH/AT8B/AH/BAAE/wQABP8EAAs=
+</value>
+  </data>
+  <data name="butDownloadXP.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="butDownloadXP.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 31</value>
+  </data>
+  <data name="butDownloadXP.Size" type="System.Drawing.Size, System.Drawing">
+    <value>24, 30</value>
+  </data>
+  <data name="butDownloadXP.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;butDownloadXP.Name" xml:space="preserve">
+    <value>butDownloadXP</value>
+  </data>
+  <data name="&gt;&gt;butDownloadXP.Type" xml:space="preserve">
+    <value>FTPSiteManager2.LMButtonXP, FTPSiteManager2, Version=2.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;butDownloadXP.Parent" xml:space="preserve">
+    <value>panelBtnsActionsXP</value>
+  </data>
+  <data name="&gt;&gt;butDownloadXP.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="butUploadXP.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="butUploadXP.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 0</value>
+  </data>
+  <data name="butUploadXP.Size" type="System.Drawing.Size, System.Drawing">
+    <value>24, 30</value>
+  </data>
+  <data name="butUploadXP.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;butUploadXP.Name" xml:space="preserve">
+    <value>butUploadXP</value>
+  </data>
+  <data name="&gt;&gt;butUploadXP.Type" xml:space="preserve">
+    <value>FTPSiteManager2.LMButtonXP, FTPSiteManager2, Version=2.0.0.0, Culture=neutral, PublicKeyToken=null</value>
+  </data>
+  <data name="&gt;&gt;butUploadXP.Parent" xml:space="preserve">
+    <value>panelBtnsActionsXP</value>
+  </data>
+  <data name="&gt;&gt;butUploadXP.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="panelBtnsActionsXP.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 341</value>
+  </data>
+  <data name="panelBtnsActionsXP.Size" type="System.Drawing.Size, System.Drawing">
+    <value>29, 64</value>
+  </data>
+  <data name="panelBtnsActionsXP.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;panelBtnsActionsXP.Name" xml:space="preserve">
+    <value>panelBtnsActionsXP</value>
+  </data>
+  <data name="&gt;&gt;panelBtnsActionsXP.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;panelBtnsActionsXP.Parent" xml:space="preserve">
+    <value>SplitContainer3.Panel1</value>
+  </data>
+  <data name="&gt;&gt;panelBtnsActionsXP.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer3.Panel1.Name" xml:space="preserve">
+    <value>SplitContainer3.Panel1</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer3.Panel1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SplitterPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer3.Panel1.Parent" xml:space="preserve">
+    <value>SplitContainer3</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer3.Panel1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="SplitContainer3.Panel1MinSize" type="System.Int32, mscorlib">
+    <value>35</value>
+  </data>
+  <data name="ColumnServerFile.Text" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="ColumnServerFile.Width" type="System.Int32, mscorlib">
+    <value>200</value>
+  </data>
+  <data name="ColumnServerSize.Text" xml:space="preserve">
+    <value>Size</value>
+  </data>
+  <data name="ColumnServerSize.Width" type="System.Int32, mscorlib">
+    <value>50</value>
+  </data>
+  <data name="ColumnServerType.Text" xml:space="preserve">
+    <value>Type</value>
+  </data>
+  <data name="ColumnServerType.Width" type="System.Int32, mscorlib">
+    <value>120</value>
+  </data>
+  <data name="ColumnServerDate.Text" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="ColumnServerDate.Width" type="System.Int32, mscorlib">
+    <value>130</value>
+  </data>
+  <data name="listServer.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="listServer.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 9pt</value>
+  </data>
+  <data name="listServer.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 30</value>
+  </data>
+  <data name="listServer.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1008, 939</value>
+  </data>
+  <data name="listServer.TabIndex" type="System.Int32, mscorlib">
+    <value>28</value>
+  </data>
+  <data name="&gt;&gt;listServer.Name" xml:space="preserve">
+    <value>listServer</value>
+  </data>
+  <data name="&gt;&gt;listServer.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;listServer.Parent" xml:space="preserve">
+    <value>Panel9</value>
+  </data>
+  <data name="&gt;&gt;listServer.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="LabelServer.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 5</value>
+  </data>
+  <data name="LabelServer.Size" type="System.Drawing.Size, System.Drawing">
+    <value>59, 13</value>
+  </data>
+  <data name="LabelServer.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="LabelServer.Text" xml:space="preserve">
+    <value>serverStatus</value>
+  </data>
+  <data name="&gt;&gt;LabelServer.Name" xml:space="preserve">
+    <value>LabelServer</value>
+  </data>
+  <data name="&gt;&gt;LabelServer.Type" xml:space="preserve">
+    <value>Elegant.Ui.Label, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;LabelServer.Parent" xml:space="preserve">
+    <value>StatusBarPane4</value>
+  </data>
+  <data name="&gt;&gt;LabelServer.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="StatusBarPane4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="StatusBarPane4.MaximumSize" type="System.Drawing.Size, System.Drawing">
+    <value>0, 22</value>
+  </data>
+  <data name="StatusBarPane4.MinimumSize" type="System.Drawing.Size, System.Drawing">
+    <value>0, 22</value>
+  </data>
+  <data name="StatusBarPane4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>99, 22</value>
+  </data>
+  <data name="StatusBarPane4.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;StatusBarPane4.Name" xml:space="preserve">
+    <value>StatusBarPane4</value>
+  </data>
+  <data name="&gt;&gt;StatusBarPane4.Type" xml:space="preserve">
+    <value>Elegant.Ui.StatusBarPane, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;StatusBarPane4.Parent" xml:space="preserve">
+    <value>StatusBarNotificationsArea2</value>
+  </data>
+  <data name="&gt;&gt;StatusBarPane4.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="StatusBarNotificationsArea2.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="StatusBarNotificationsArea2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="StatusBarNotificationsArea2.MaximumSize" type="System.Drawing.Size, System.Drawing">
+    <value>0, 22</value>
+  </data>
+  <data name="StatusBarNotificationsArea2.MinimumSize" type="System.Drawing.Size, System.Drawing">
+    <value>0, 22</value>
+  </data>
+  <data name="StatusBarNotificationsArea2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>865, 22</value>
+  </data>
+  <data name="StatusBarNotificationsArea2.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;StatusBarNotificationsArea2.Name" xml:space="preserve">
+    <value>StatusBarNotificationsArea2</value>
+  </data>
+  <data name="&gt;&gt;StatusBarNotificationsArea2.Type" xml:space="preserve">
+    <value>Elegant.Ui.StatusBarNotificationsArea, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;StatusBarNotificationsArea2.Parent" xml:space="preserve">
+    <value>StatusBar2</value>
+  </data>
+  <data name="&gt;&gt;StatusBarNotificationsArea2.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="LabelNumberServer.Location" type="System.Drawing.Point, System.Drawing">
+    <value>5, 5</value>
+  </data>
+  <data name="LabelNumberServer.Size" type="System.Drawing.Size, System.Drawing">
+    <value>57, 13</value>
+  </data>
+  <data name="LabelNumberServer.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="LabelNumberServer.Text" xml:space="preserve">
+    <value>serverCount</value>
+  </data>
+  <data name="&gt;&gt;LabelNumberServer.Name" xml:space="preserve">
+    <value>LabelNumberServer</value>
+  </data>
+  <data name="&gt;&gt;LabelNumberServer.Type" xml:space="preserve">
+    <value>Elegant.Ui.Label, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;LabelNumberServer.Parent" xml:space="preserve">
+    <value>StatusBarPane3</value>
+  </data>
+  <data name="&gt;&gt;LabelNumberServer.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="StatusBarPane3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="StatusBarPane3.MaximumSize" type="System.Drawing.Size, System.Drawing">
+    <value>0, 22</value>
+  </data>
+  <data name="StatusBarPane3.MinimumSize" type="System.Drawing.Size, System.Drawing">
+    <value>0, 22</value>
+  </data>
+  <data name="StatusBarPane3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>91, 22</value>
+  </data>
+  <data name="StatusBarPane3.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;StatusBarPane3.Name" xml:space="preserve">
+    <value>StatusBarPane3</value>
+  </data>
+  <data name="&gt;&gt;StatusBarPane3.Type" xml:space="preserve">
+    <value>Elegant.Ui.StatusBarPane, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;StatusBarPane3.Parent" xml:space="preserve">
+    <value>StatusBarControlsArea2</value>
+  </data>
+  <data name="&gt;&gt;StatusBarPane3.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="StatusBarControlsArea2.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="StatusBarControlsArea2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>865, 0</value>
+  </data>
+  <data name="StatusBarControlsArea2.MaximumSize" type="System.Drawing.Size, System.Drawing">
+    <value>0, 22</value>
+  </data>
+  <data name="StatusBarControlsArea2.MinimumSize" type="System.Drawing.Size, System.Drawing">
+    <value>0, 22</value>
+  </data>
+  <data name="StatusBarControlsArea2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>143, 22</value>
+  </data>
+  <data name="StatusBarControlsArea2.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;StatusBarControlsArea2.Name" xml:space="preserve">
+    <value>StatusBarControlsArea2</value>
+  </data>
+  <data name="&gt;&gt;StatusBarControlsArea2.Type" xml:space="preserve">
+    <value>Elegant.Ui.StatusBarControlsArea, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;StatusBarControlsArea2.Parent" xml:space="preserve">
+    <value>StatusBar2</value>
+  </data>
+  <data name="&gt;&gt;StatusBarControlsArea2.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="StatusBar2.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Bottom</value>
+  </data>
+  <data name="StatusBar2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 969</value>
+  </data>
+  <data name="StatusBar2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1008, 22</value>
+  </data>
+  <data name="StatusBar2.TabIndex" type="System.Int32, mscorlib">
+    <value>29</value>
+  </data>
+  <data name="StatusBar2.Text" xml:space="preserve">
+    <value>StatusBar2</value>
+  </data>
+  <data name="&gt;&gt;StatusBar2.Name" xml:space="preserve">
+    <value>StatusBar2</value>
+  </data>
+  <data name="&gt;&gt;StatusBar2.Type" xml:space="preserve">
+    <value>Elegant.Ui.StatusBar, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;StatusBar2.Parent" xml:space="preserve">
+    <value>Panel9</value>
+  </data>
+  <data name="&gt;&gt;StatusBar2.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="cboRemoteDir.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="cboRemoteDir.Items" xml:space="preserve">
+    <value>MY FTP Servers</value>
+  </data>
+  <data name="cboRemoteDir.Location" type="System.Drawing.Point, System.Drawing">
+    <value>3, 5</value>
+  </data>
+  <data name="cboRemoteDir.Size" type="System.Drawing.Size, System.Drawing">
+    <value>857, 21</value>
+  </data>
+  <data name="cboRemoteDir.TabIndex" type="System.Int32, mscorlib">
+    <value>11</value>
+  </data>
+  <data name="&gt;&gt;cboRemoteDir.Name" xml:space="preserve">
+    <value>cboRemoteDir</value>
+  </data>
+  <data name="&gt;&gt;cboRemoteDir.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;cboRemoteDir.Parent" xml:space="preserve">
+    <value>Panel7</value>
+  </data>
+  <data name="&gt;&gt;cboRemoteDir.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="Panel7.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="Panel7.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="Panel7.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 5, 0, 0</value>
+  </data>
+  <data name="Panel7.Size" type="System.Drawing.Size, System.Drawing">
+    <value>860, 30</value>
+  </data>
+  <data name="Panel7.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;Panel7.Name" xml:space="preserve">
+    <value>Panel7</value>
+  </data>
+  <data name="&gt;&gt;Panel7.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Panel7.Parent" xml:space="preserve">
+    <value>Panel3</value>
+  </data>
+  <data name="&gt;&gt;Panel7.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="serverViewStyle.Items" xml:space="preserve">
+    <value>Large Icons</value>
+  </data>
+  <data name="serverViewStyle.Items1" xml:space="preserve">
+    <value>Small Icons</value>
+  </data>
+  <data name="serverViewStyle.Items2" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="serverViewStyle.Items3" xml:space="preserve">
+    <value>List</value>
+  </data>
+  <data name="serverViewStyle.Location" type="System.Drawing.Point, System.Drawing">
+    <value>40, 5</value>
+  </data>
+  <data name="resource.Caption2" xml:space="preserve">
+    <value>View layout</value>
+  </data>
+  <data name="resource.Text2" xml:space="preserve">
+    <value>Choose view layout</value>
+  </data>
+  <data name="serverViewStyle.Size" type="System.Drawing.Size, System.Drawing">
+    <value>103, 21</value>
+  </data>
+  <data name="serverViewStyle.TabIndex" type="System.Int32, mscorlib">
+    <value>22</value>
+  </data>
+  <data name="&gt;&gt;serverViewStyle.Name" xml:space="preserve">
+    <value>serverViewStyle</value>
+  </data>
+  <data name="&gt;&gt;serverViewStyle.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;serverViewStyle.Parent" xml:space="preserve">
+    <value>Panel5</value>
+  </data>
+  <data name="&gt;&gt;serverViewStyle.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="butUpDirRemoteXP1.FlatStyle" type="System.Windows.Forms.FlatStyle, System.Windows.Forms">
+    <value>Popup</value>
+  </data>
+  <data name="butUpDirRemoteXP1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="butUpDirRemoteXP1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>7, 2</value>
+  </data>
+  <data name="resource.Caption3" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="resource.Text3" xml:space="preserve">
+    <value>Click to go back in directory</value>
+  </data>
+  <data name="butUpDirRemoteXP1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>26, 26</value>
+  </data>
+  <data name="butUpDirRemoteXP1.TabIndex" type="System.Int32, mscorlib">
+    <value>18</value>
+  </data>
+  <data name="&gt;&gt;butUpDirRemoteXP1.Name" xml:space="preserve">
+    <value>butUpDirRemoteXP1</value>
+  </data>
+  <data name="&gt;&gt;butUpDirRemoteXP1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;butUpDirRemoteXP1.Parent" xml:space="preserve">
+    <value>Panel5</value>
+  </data>
+  <data name="&gt;&gt;butUpDirRemoteXP1.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="Panel5.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="Panel5.Location" type="System.Drawing.Point, System.Drawing">
+    <value>860, 0</value>
+  </data>
+  <data name="Panel5.Size" type="System.Drawing.Size, System.Drawing">
+    <value>148, 30</value>
+  </data>
+  <data name="Panel5.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;Panel5.Name" xml:space="preserve">
+    <value>Panel5</value>
+  </data>
+  <data name="&gt;&gt;Panel5.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Panel5.Parent" xml:space="preserve">
+    <value>Panel3</value>
+  </data>
+  <data name="&gt;&gt;Panel5.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="Panel3.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Top</value>
+  </data>
+  <data name="Panel3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="Panel3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1008, 30</value>
+  </data>
+  <data name="Panel3.TabIndex" type="System.Int32, mscorlib">
+    <value>27</value>
+  </data>
+  <data name="&gt;&gt;Panel3.Name" xml:space="preserve">
+    <value>Panel3</value>
+  </data>
+  <data name="&gt;&gt;Panel3.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Panel3.Parent" xml:space="preserve">
+    <value>Panel9</value>
+  </data>
+  <data name="&gt;&gt;Panel3.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="Panel9.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="Panel9.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="Panel9.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1010, 993</value>
+  </data>
+  <data name="Panel9.TabIndex" type="System.Int32, mscorlib">
+    <value>27</value>
+  </data>
+  <data name="&gt;&gt;Panel9.Name" xml:space="preserve">
+    <value>Panel9</value>
+  </data>
+  <data name="&gt;&gt;Panel9.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Panel9.Parent" xml:space="preserve">
+    <value>SplitContainer3.Panel2</value>
+  </data>
+  <data name="&gt;&gt;Panel9.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer3.Panel2.Name" xml:space="preserve">
+    <value>SplitContainer3.Panel2</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer3.Panel2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SplitterPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer3.Panel2.Parent" xml:space="preserve">
+    <value>SplitContainer3</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer3.Panel2.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="SplitContainer3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1049, 993</value>
+  </data>
+  <data name="SplitContainer3.SplitterDistance" type="System.Int32, mscorlib">
+    <value>35</value>
+  </data>
+  <data name="SplitContainer3.TabIndex" type="System.Int32, mscorlib">
+    <value>28</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer3.Name" xml:space="preserve">
+    <value>SplitContainer3</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer3.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SplitContainer, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer3.Parent" xml:space="preserve">
+    <value>SplitContainer1.Panel2</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer3.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer1.Panel2.Name" xml:space="preserve">
+    <value>SplitContainer1.Panel2</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer1.Panel2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SplitterPanel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer1.Panel2.Parent" xml:space="preserve">
+    <value>SplitContainer1</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer1.Panel2.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="SplitContainer1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1854, 993</value>
+  </data>
+  <data name="SplitContainer1.SplitterDistance" type="System.Int32, mscorlib">
+    <value>799</value>
+  </data>
+  <data name="SplitContainer1.SplitterWidth" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="SplitContainer1.TabIndex" type="System.Int32, mscorlib">
+    <value>18</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer1.Name" xml:space="preserve">
+    <value>SplitContainer1</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.SplitContainer, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer1.Parent" xml:space="preserve">
+    <value>Panel10</value>
+  </data>
+  <data name="&gt;&gt;SplitContainer1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="boutonConnect.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Stretch</value>
+  </data>
+  <data name="boutonConnect.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Segoe UI, 9pt</value>
+  </data>
+  <data name="boutonConnect.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 2</value>
+  </data>
+  <data name="boutonConnect.ScreenTip.Caption" xml:space="preserve">
+    <value>Connect</value>
+  </data>
+  <data name="boutonConnect.ScreenTip.Text" xml:space="preserve">
+    <value>Click to connect</value>
+  </data>
+  <data name="boutonConnect.Size" type="System.Drawing.Size, System.Drawing">
+    <value>49, 72</value>
+  </data>
+  <data name="boutonConnect.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="boutonConnect.Text" xml:space="preserve">
+    <value>Connect</value>
+  </data>
+  <metadata name="ToolTip1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>815, 17</value>
+  </metadata>
+  <data name="boutonConnect.ToolTip" xml:space="preserve">
+    <value>Connect</value>
+  </data>
+  <data name="&gt;&gt;boutonConnect.Name" xml:space="preserve">
+    <value>boutonConnect</value>
+  </data>
+  <data name="&gt;&gt;boutonConnect.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;boutonConnect.Parent" xml:space="preserve">
+    <value>RibbonGroup1</value>
+  </data>
+  <data name="&gt;&gt;boutonConnect.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="Separator3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>56, 6</value>
+  </data>
+  <data name="Separator3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>3, 61</value>
+  </data>
+  <data name="Separator3.TabIndex" type="System.Int32, mscorlib">
+    <value>13</value>
+  </data>
+  <data name="Separator3.Text" xml:space="preserve">
+    <value>Separator3</value>
+  </data>
+  <data name="&gt;&gt;Separator3.Name" xml:space="preserve">
+    <value>Separator3</value>
+  </data>
+  <data name="&gt;&gt;Separator3.Type" xml:space="preserve">
+    <value>Elegant.Ui.Separator, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;Separator3.Parent" xml:space="preserve">
+    <value>RibbonGroup1</value>
+  </data>
+  <data name="&gt;&gt;Separator3.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="boutonDisconnect.Location" type="System.Drawing.Point, System.Drawing">
+    <value>62, 2</value>
+  </data>
+  <data name="boutonDisconnect.ScreenTip.Caption" xml:space="preserve">
+    <value>Disconnect</value>
+  </data>
+  <data name="boutonDisconnect.ScreenTip.Text" xml:space="preserve">
+    <value>Click to disconnect</value>
+  </data>
+  <data name="boutonDisconnect.Size" type="System.Drawing.Size, System.Drawing">
+    <value>63, 72</value>
+  </data>
+  <data name="boutonDisconnect.TabIndex" type="System.Int32, mscorlib">
+    <value>12</value>
+  </data>
+  <data name="boutonDisconnect.Text" xml:space="preserve">
+    <value>Disconnect</value>
+  </data>
+  <data name="&gt;&gt;boutonDisconnect.Name" xml:space="preserve">
+    <value>boutonDisconnect</value>
+  </data>
+  <data name="&gt;&gt;boutonDisconnect.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;boutonDisconnect.Parent" xml:space="preserve">
+    <value>RibbonGroup1</value>
+  </data>
+  <data name="&gt;&gt;boutonDisconnect.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="Separator1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>128, 6</value>
+  </data>
+  <data name="Separator1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>3, 61</value>
+  </data>
+  <data name="Separator1.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="Separator1.Text" xml:space="preserve">
+    <value>Separator1</value>
+  </data>
+  <data name="&gt;&gt;Separator1.Name" xml:space="preserve">
+    <value>Separator1</value>
+  </data>
+  <data name="&gt;&gt;Separator1.Type" xml:space="preserve">
+    <value>Elegant.Ui.Separator, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;Separator1.Parent" xml:space="preserve">
+    <value>RibbonGroup1</value>
+  </data>
+  <data name="&gt;&gt;Separator1.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="boutonRemove.Location" type="System.Drawing.Point, System.Drawing">
+    <value>134, 2</value>
+  </data>
+  <data name="boutonRemove.ScreenTip.Caption" xml:space="preserve">
+    <value>Remove</value>
+  </data>
+  <data name="boutonRemove.ScreenTip.Text" xml:space="preserve">
+    <value>Click to remove connection</value>
+  </data>
+  <data name="boutonRemove.Size" type="System.Drawing.Size, System.Drawing">
+    <value>42, 72</value>
+  </data>
+  <data name="boutonRemove.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="boutonRemove.Text" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="&gt;&gt;boutonRemove.Name" xml:space="preserve">
+    <value>boutonRemove</value>
+  </data>
+  <data name="&gt;&gt;boutonRemove.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;boutonRemove.Parent" xml:space="preserve">
+    <value>RibbonGroup1</value>
+  </data>
+  <data name="&gt;&gt;boutonRemove.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="Separator2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>179, 6</value>
+  </data>
+  <data name="Separator2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>3, 61</value>
+  </data>
+  <data name="Separator2.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="Separator2.Text" xml:space="preserve">
+    <value>Separator2</value>
+  </data>
+  <data name="&gt;&gt;Separator2.Name" xml:space="preserve">
+    <value>Separator2</value>
+  </data>
+  <data name="&gt;&gt;Separator2.Type" xml:space="preserve">
+    <value>Elegant.Ui.Separator, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;Separator2.Parent" xml:space="preserve">
+    <value>RibbonGroup1</value>
+  </data>
+  <data name="&gt;&gt;Separator2.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="boutonProperties.Location" type="System.Drawing.Point, System.Drawing">
+    <value>185, 2</value>
+  </data>
+  <data name="boutonProperties.ScreenTip.Caption" xml:space="preserve">
+    <value>Properties</value>
+  </data>
+  <data name="boutonProperties.ScreenTip.Text" xml:space="preserve">
+    <value>Click to edit connection settings</value>
+  </data>
+  <data name="boutonProperties.Size" type="System.Drawing.Size, System.Drawing">
+    <value>57, 72</value>
+  </data>
+  <data name="boutonProperties.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="boutonProperties.Text" xml:space="preserve">
+    <value>Properties</value>
+  </data>
+  <data name="&gt;&gt;boutonProperties.Name" xml:space="preserve">
+    <value>boutonProperties</value>
+  </data>
+  <data name="&gt;&gt;boutonProperties.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;boutonProperties.Parent" xml:space="preserve">
+    <value>RibbonGroup1</value>
+  </data>
+  <data name="&gt;&gt;boutonProperties.ZOrder" xml:space="preserve">
+    <value>6</value>
+  </data>
+  <data name="RibbonGroup1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1, 1</value>
+  </data>
+  <data name="RibbonGroup1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>247, 94</value>
+  </data>
+  <data name="RibbonGroup1.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="RibbonGroup1.Text" xml:space="preserve">
+    <value>Selected Connection</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup1.Name" xml:space="preserve">
+    <value>RibbonGroup1</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup1.Type" xml:space="preserve">
+    <value>Elegant.Ui.RibbonGroup, Elegant.Ui.Ribbon, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup1.Parent" xml:space="preserve">
+    <value>RibbonTabConnection</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="boutonAdd.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Center</value>
+  </data>
+  <data name="boutonAdd.LargeImages.Images" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAABl0RVh0U29m
+        dHdhcmUAQWRvYmUgSW1hZ2VSZWFkeXHJZTwAAASGSURBVFhH7ZZdTFt1FMDZZKAuMT7ogy9mWeKT8UEB
+        L2OjTMM+dAMUGLjog5nZFuYw0Sdwm7uTbQzdwhgwaeUjpUD5sqXlcwx629JSKIV+sg1QmNvUzTFaaKFl
+        YI7nT7ko89pdYpq92OSXtM3pOb9z/h+9IQAQ8iR5osVJ4/8LhPB9fdNB0QVdMXBZLYBiRgBFSKFKAJe6
+        /Zzv3AafSSLhw6LXJ5D3+OblHZeHAtX98dA9krKKLvxMaDQnsAJEguGdmG/guXaKruqLh64bqZw0DiVA
+        pn8CwRHIbfMLdKIAFw1EoDKIAmdbKVqCAh3X93FCBI4GU+AMETAQgTRO6geDLHC6haIrUaDtWhonROBT
+        cRCXIGdZoGU4HbioW6MAe/2vHAI85wwBdzuDG445i+DYGeycweLM183UhLg3HpQowEXtYCJ8IX0TjuAU
+        jkqinFk/UAwXeEoqkE1cAtBmeweU1j1LKCx7oAmRW/aCzOyn1ZEECkc6J0pHKkhNiVCzTPVAEhCqEMky
+        OS2x7DHF+v4/wZUXdo4XTDLIsUAwaMK8ue1x/y6AY8cbLRlkGBgMSFMBBXDN4eoNvFLtHwQFGeYNKIAb
+        Dm+4FGjAwEeptaVAtSUBJOZ3QTy0EyoG316h0rx76Xup9X2ot6dx/p7kI40FFMDdDldQoM62H2pt6Zg0
+        EcoHd4BoQAAi4zbelJregkrcsCQHycXSYN8fWACPGl4wCVh0FwiNAijBov8Vkqvaug+kKFKPBJwAnnMQ
+        6yOgQuenrCcSSrWR8D0iQoSaKJAaI+FyfywnlQPRUMhQcAkpUBGi4SKSjxRpdkCxZhecVG5d+bf8xzE8
+        paRoGjmpoOivmij6BHJcTtHHkC9lFJ2NF8t3KFHUF8uJqDcaMqui4IAoAg6WRUzwfdDl+zgQgrcaTQQK
+        +/BJiAMiQG5B9nmAjwDv4iSQFSgwCIAL4SMCa0rOJ5gVyEcBLoT61RPgk3NNMazAhd444EKo37JqCdaU
+        nE8wK/AtCnBREgyBxcXFdV6fL3Rmxh1+XB57mmzCPP12Tv4u8FFxhMbt9oT75uefIjke26DX6w1zulzP
+        /3b33ss3f7712ujYj3F2x3CKadB8SKfvy+5SqS9cVGQMEYEKUwyUI2XLlJq2QukAYvhrD2SU7J5slDVJ
+        2zuu5qu1uux+o+mg1eZIHBkdi751+84r9+9PvuDxeMIfPlxYF+LzzT87NeXcfOeXX7dgQLLFasvoNfTT
+        3Sp1SXNrh6y+Ua4TS2pG82oyPLgMEIhMccwfx0SHnWWS8tG6Bple0dymvNLZXaHR6s4bB0xZNvvwJ9hc
+        EtaippyuzT6fb+PSdObmvBucrunn7t77/aXbaPjT+MQbKLPdMXx9r8VqT8dJHMAujqDY5zq9IUvboz+h
+        1vScYtTaMypGk9ut0pxDclVqbU6P3kA6zhwyWz+2O66ljoyM7RwfvxmDnb+KE940+eDBizNu90YsHvrY
+        pWEDFhYW1uOkQufm5jbg6MKmp2fCXa7ppwlTTucz7HuyV2ZnZ8NwSUNxvOv5FPgTrKaTeLh4YJIAAAAA
+        SUVORK5CYII=
+</value>
+  </data>
+  <data name="boutonAdd.Location" type="System.Drawing.Point, System.Drawing">
+    <value>4, 2</value>
+  </data>
+  <data name="boutonAdd.ScreenTip.Caption" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="boutonAdd.ScreenTip.Text" xml:space="preserve">
+    <value>Click to add a connection</value>
+  </data>
+  <data name="boutonAdd.Size" type="System.Drawing.Size, System.Drawing">
+    <value>65, 72</value>
+  </data>
+  <data name="boutonAdd.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="boutonAdd.Text" xml:space="preserve">
+    <value>Create New</value>
+  </data>
+  <data name="&gt;&gt;boutonAdd.Name" xml:space="preserve">
+    <value>boutonAdd</value>
+  </data>
+  <data name="&gt;&gt;boutonAdd.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;boutonAdd.Parent" xml:space="preserve">
+    <value>RibbonGroup12</value>
+  </data>
+  <data name="&gt;&gt;boutonAdd.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="RibbonGroup12.Location" type="System.Drawing.Point, System.Drawing">
+    <value>248, 1</value>
+  </data>
+  <data name="RibbonGroup12.Size" type="System.Drawing.Size, System.Drawing">
+    <value>74, 94</value>
+  </data>
+  <data name="RibbonGroup12.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="RibbonGroup12.Text" xml:space="preserve">
+    <value>Servers</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup12.Name" xml:space="preserve">
+    <value>RibbonGroup12</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup12.Type" xml:space="preserve">
+    <value>Elegant.Ui.RibbonGroup, Elegant.Ui.Ribbon, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup12.Parent" xml:space="preserve">
+    <value>RibbonTabConnection</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup12.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="RibbonTabConnection.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="RibbonTabConnection.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="RibbonTabConnection.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1860, 99</value>
+  </data>
+  <data name="RibbonTabConnection.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="RibbonTabConnection.Text" xml:space="preserve">
+    <value>Connections</value>
+  </data>
+  <data name="&gt;&gt;RibbonTabConnection.Name" xml:space="preserve">
+    <value>RibbonTabConnection</value>
+  </data>
+  <data name="&gt;&gt;RibbonTabConnection.Type" xml:space="preserve">
+    <value>Elegant.Ui.RibbonTabPage, Elegant.Ui.Ribbon, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <metadata name="formFrameSkinner.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>312, 17</value>
+  </metadata>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="$this.TrayHeight" type="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>76</value>
+  </metadata>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>1860, 1150</value>
+  </data>
+  <data name="ribTabControlOpen.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="ribTabControlOpen.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 11.25pt</value>
+  </data>
+  <data name="ribTabControlOpen.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 1</value>
+  </data>
+  <data name="ribTabControlOpen.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 0, 0, 0</value>
+  </data>
+  <data name="ribTabControlOpen.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 20, 10, 10</value>
+  </data>
+  <data name="ListViewRecent.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="ListViewRecent.Font" type="System.Drawing.Font, System.Drawing">
+    <value>Microsoft Sans Serif, 8.25pt</value>
+  </data>
+  <metadata name="ImageListRecent.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 56</value>
+  </metadata>
+  <data name="ImageListRecent.ImageSize" type="System.Drawing.Size, System.Drawing">
+    <value>255, 255</value>
+  </data>
+  <data name="ListViewRecent.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="ListViewRecent.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>5, 5, 5, 5</value>
+  </data>
+  <data name="ListViewRecent.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1510, 947</value>
+  </data>
+  <data name="ListViewRecent.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;ListViewRecent.Name" xml:space="preserve">
+    <value>ListViewRecent</value>
+  </data>
+  <data name="&gt;&gt;ListViewRecent.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ListViewRecent.Parent" xml:space="preserve">
+    <value>TabPage1</value>
+  </data>
+  <data name="&gt;&gt;ListViewRecent.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="TabPage1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1510, 947</value>
+  </data>
+  <data name="TabPage1.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="TabPage1.Text" xml:space="preserve">
+    <value>Recent LMSOFT Web Projects</value>
+  </data>
+  <data name="&gt;&gt;TabPage1.Name" xml:space="preserve">
+    <value>TabPage1</value>
+  </data>
+  <data name="&gt;&gt;TabPage1.Type" xml:space="preserve">
+    <value>Elegant.Ui.TabPage, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="ribTabControlOpen.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1532, 1019</value>
+  </data>
+  <data name="ribTabControlOpen.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="TabPage2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1510, 947</value>
+  </data>
+  <data name="TabPage2.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="TabPage2.Text" xml:space="preserve">
+    <value>Browse</value>
+  </data>
+  <data name="&gt;&gt;TabPage2.Name" xml:space="preserve">
+    <value>TabPage2</value>
+  </data>
+  <data name="&gt;&gt;TabPage2.Type" xml:space="preserve">
+    <value>Elegant.Ui.TabPage, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;ribTabControlOpen.Name" xml:space="preserve">
+    <value>ribTabControlOpen</value>
+  </data>
+  <data name="&gt;&gt;ribTabControlOpen.Type" xml:space="preserve">
+    <value>Elegant.Ui.TabControl, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;ribTabControlOpen.Parent" xml:space="preserve">
+    <value>BackstageViewPage1</value>
+  </data>
+  <data name="&gt;&gt;ribTabControlOpen.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="ribButOpenOK.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 61</value>
+  </data>
+  <data name="ribButOpenOK.Size" type="System.Drawing.Size, System.Drawing">
+    <value>86, 22</value>
+  </data>
+  <data name="ribButOpenOK.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="ribButOpenOK.Text" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="&gt;&gt;ribButOpenOK.Name" xml:space="preserve">
+    <value>ribButOpenOK</value>
+  </data>
+  <data name="&gt;&gt;ribButOpenOK.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;ribButOpenOK.Parent" xml:space="preserve">
+    <value>Panel12</value>
+  </data>
+  <data name="&gt;&gt;ribButOpenOK.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="Panel12.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="Panel12.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1532, 1</value>
+  </data>
+  <data name="Panel12.Size" type="System.Drawing.Size, System.Drawing">
+    <value>104, 1019</value>
+  </data>
+  <data name="Panel12.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="Panel12.Text" xml:space="preserve">
+    <value>Panel12</value>
+  </data>
+  <data name="&gt;&gt;Panel12.Name" xml:space="preserve">
+    <value>Panel12</value>
+  </data>
+  <data name="&gt;&gt;Panel12.Type" xml:space="preserve">
+    <value>Elegant.Ui.Panel, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;Panel12.Parent" xml:space="preserve">
+    <value>BackstageViewPage1</value>
+  </data>
+  <data name="&gt;&gt;Panel12.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="BackstageViewPage1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="BackstageViewPage1.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>0, 1, 2, 1</value>
+  </data>
+  <data name="BackstageViewPage1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1638, 1021</value>
+  </data>
+  <data name="BackstageViewPage1.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="BackstageViewPage1.Text" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="&gt;&gt;BackstageViewPage1.Name" xml:space="preserve">
+    <value>BackstageViewPage1</value>
+  </data>
+  <data name="&gt;&gt;BackstageViewPage1.Type" xml:space="preserve">
+    <value>Elegant.Ui.BackstageViewPage, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="BackstageView1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 55</value>
+  </data>
+  <data name="BackstageView1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1788, 1023</value>
+  </data>
+  <data name="BackstageView1.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;BackstageView1.Name" xml:space="preserve">
+    <value>BackstageView1</value>
+  </data>
+  <data name="&gt;&gt;BackstageView1.Type" xml:space="preserve">
+    <value>Elegant.Ui.BackstageView, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;BackstageView1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;BackstageView1.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="Panel10.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="Panel10.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 154</value>
+  </data>
+  <data name="Panel10.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>3, 0, 3, 3</value>
+  </data>
+  <data name="Panel10.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1860, 996</value>
+  </data>
+  <data name="Panel10.TabIndex" type="System.Int32, mscorlib">
+    <value>19</value>
+  </data>
+  <data name="&gt;&gt;Panel10.Name" xml:space="preserve">
+    <value>Panel10</value>
+  </data>
+  <data name="&gt;&gt;Panel10.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Panel10.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Panel10.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="RibbonGroup9.Location" type="System.Drawing.Point, System.Drawing">
+    <value>973, 9</value>
+  </data>
+  <data name="RibbonGroup9.Size" type="System.Drawing.Size, System.Drawing">
+    <value>207, 0</value>
+  </data>
+  <data name="RibbonGroup9.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup9.Name" xml:space="preserve">
+    <value>RibbonGroup9</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup9.Type" xml:space="preserve">
+    <value>Elegant.Ui.RibbonGroup, Elegant.Ui.Ribbon, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup9.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup9.ZOrder" xml:space="preserve">
+    <value>4</value>
+  </data>
+  <data name="RibbonFile.ApplicationButtonText" xml:space="preserve">
+    <value>  Open LMSOFT project  </value>
+  </data>
+  <data name="RibbonFile.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Top</value>
+  </data>
+  <data name="RibbonFile.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="RibbonFile.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1860, 154</value>
+  </data>
+  <data name="RibbonFile.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="butToggleSynchBrowsing.Location" type="System.Drawing.Point, System.Drawing">
+    <value>20, 2</value>
+  </data>
+  <data name="butToggleSynchBrowsing.Size" type="System.Drawing.Size, System.Drawing">
+    <value>119, 0</value>
+  </data>
+  <data name="butToggleSynchBrowsing.TabIndex" type="System.Int32, mscorlib">
+    <value>30</value>
+  </data>
+  <data name="butToggleSynchBrowsing.Text" xml:space="preserve">
+    <value>Synchronized Browsing</value>
+  </data>
+  <data name="&gt;&gt;butToggleSynchBrowsing.Name" xml:space="preserve">
+    <value>butToggleSynchBrowsing</value>
+  </data>
+  <data name="&gt;&gt;butToggleSynchBrowsing.Type" xml:space="preserve">
+    <value>Elegant.Ui.ToggleButton, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;butToggleSynchBrowsing.Parent" xml:space="preserve">
+    <value>RibbonGroup13</value>
+  </data>
+  <data name="&gt;&gt;butToggleSynchBrowsing.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="butToggleDirCompare.Location" type="System.Drawing.Point, System.Drawing">
+    <value>20, 2</value>
+  </data>
+  <data name="butToggleDirCompare.Size" type="System.Drawing.Size, System.Drawing">
+    <value>129, 0</value>
+  </data>
+  <data name="butToggleDirCompare.TabIndex" type="System.Int32, mscorlib">
+    <value>31</value>
+  </data>
+  <data name="butToggleDirCompare.Text" xml:space="preserve">
+    <value>Auto-Compare Directories</value>
+  </data>
+  <data name="&gt;&gt;butToggleDirCompare.Name" xml:space="preserve">
+    <value>butToggleDirCompare</value>
+  </data>
+  <data name="&gt;&gt;butToggleDirCompare.Type" xml:space="preserve">
+    <value>Elegant.Ui.ToggleButton, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;butToggleDirCompare.Parent" xml:space="preserve">
+    <value>RibbonGroup13</value>
+  </data>
+  <data name="&gt;&gt;butToggleDirCompare.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="RibbonGroup13.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1, 1</value>
+  </data>
+  <data name="RibbonGroup13.Size" type="System.Drawing.Size, System.Drawing">
+    <value>170, 0</value>
+  </data>
+  <data name="RibbonGroup13.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="RibbonGroup13.Text" xml:space="preserve">
+    <value>Display and Behavior</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup13.Name" xml:space="preserve">
+    <value>RibbonGroup13</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup13.Type" xml:space="preserve">
+    <value>Elegant.Ui.RibbonGroup, Elegant.Ui.Ribbon, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup13.Parent" xml:space="preserve">
+    <value>RibbonTabTools</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup13.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="searchText.Location" type="System.Drawing.Point, System.Drawing">
+    <value>54, 21</value>
+  </data>
+  <data name="searchText.ScreenTip.Caption" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="searchText.ScreenTip.Text" xml:space="preserve">
+    <value>Enter text to search for it</value>
+  </data>
+  <data name="searchText.Size" type="System.Drawing.Size, System.Drawing">
+    <value>145, 21</value>
+  </data>
+  <data name="searchText.TabIndex" type="System.Int32, mscorlib">
+    <value>30</value>
+  </data>
+  <data name="&gt;&gt;searchText.Name" xml:space="preserve">
+    <value>searchText</value>
+  </data>
+  <data name="&gt;&gt;searchText.Type" xml:space="preserve">
+    <value>Elegant.Ui.TextBox, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;searchText.Parent" xml:space="preserve">
+    <value>Panel2</value>
+  </data>
+  <data name="&gt;&gt;searchText.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="Label2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>8, 23</value>
+  </data>
+  <data name="Label2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>40, 21</value>
+  </data>
+  <data name="Label2.TabIndex" type="System.Int32, mscorlib">
+    <value>27</value>
+  </data>
+  <data name="Label2.Text" xml:space="preserve">
+    <value>Filter :</value>
+  </data>
+  <data name="&gt;&gt;Label2.Name" xml:space="preserve">
+    <value>Label2</value>
+  </data>
+  <data name="&gt;&gt;Label2.Type" xml:space="preserve">
+    <value>Elegant.Ui.Label, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;Label2.Parent" xml:space="preserve">
+    <value>Panel2</value>
+  </data>
+  <data name="&gt;&gt;Label2.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="Panel2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 5</value>
+  </data>
+  <data name="Panel2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>204, 69</value>
+  </data>
+  <data name="Panel2.TabIndex" type="System.Int32, mscorlib">
+    <value>31</value>
+  </data>
+  <data name="&gt;&gt;Panel2.Name" xml:space="preserve">
+    <value>Panel2</value>
+  </data>
+  <data name="&gt;&gt;Panel2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Panel2.Parent" xml:space="preserve">
+    <value>RibbonGroup8</value>
+  </data>
+  <data name="&gt;&gt;Panel2.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="RibbonGroup8.Location" type="System.Drawing.Point, System.Drawing">
+    <value>171, 1</value>
+  </data>
+  <data name="RibbonGroup8.Size" type="System.Drawing.Size, System.Drawing">
+    <value>217, 0</value>
+  </data>
+  <data name="RibbonGroup8.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="RibbonGroup8.Text" xml:space="preserve">
+    <value>File Display Filter</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup8.Name" xml:space="preserve">
+    <value>RibbonGroup8</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup8.Type" xml:space="preserve">
+    <value>Elegant.Ui.RibbonGroup, Elegant.Ui.Ribbon, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup8.Parent" xml:space="preserve">
+    <value>RibbonTabTools</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup8.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="RibbonTabTools.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="RibbonTabTools.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="RibbonTabTools.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1756, 99</value>
+  </data>
+  <data name="RibbonTabTools.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="RibbonTabTools.Text" xml:space="preserve">
+    <value>Tools</value>
+  </data>
+  <data name="RibbonTabTools.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;RibbonTabTools.Name" xml:space="preserve">
+    <value>RibbonTabTools</value>
+  </data>
+  <data name="&gt;&gt;RibbonTabTools.Type" xml:space="preserve">
+    <value>Elegant.Ui.RibbonTabPage, Elegant.Ui.Ribbon, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="contextualBoutonUploadLocal.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Center</value>
+  </data>
+  <data name="contextualBoutonUploadLocal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>80, 2</value>
+  </data>
+  <data name="contextualBoutonUploadLocal.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>9, 0, 9, 0</value>
+  </data>
+  <data name="contextualBoutonUploadLocal.Padding" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>2, 4, 2, 2</value>
+  </data>
+  <data name="contextualBoutonUploadLocal.ScreenTip.Caption" xml:space="preserve">
+    <value>Upload</value>
+  </data>
+  <data name="contextualBoutonUploadLocal.ScreenTip.Text" xml:space="preserve">
+    <value>Click to upload files to server</value>
+  </data>
+  <data name="contextualBoutonUploadLocal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>43, 0</value>
+  </data>
+  <data name="contextualBoutonUploadLocal.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="contextualBoutonUploadLocal.Text" xml:space="preserve">
+    <value>Upload</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonUploadLocal.Name" xml:space="preserve">
+    <value>contextualBoutonUploadLocal</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonUploadLocal.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonUploadLocal.Parent" xml:space="preserve">
+    <value>RibbonGroup2</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonUploadLocal.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="contextualBoutonRenameLocal.LargeImages.Images" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAABl0RVh0U29m
+        dHdhcmUAQWRvYmUgSW1hZ2VSZWFkeXHJZTwAAARtSURBVFhHzZfZU9tVFMfRascHR/0TePbFR199sOP0
+        oaOOji/iDD63OmqhQEtVKraVimwNWxYWSUJASEIICQ0hMGWHsIYASRpoFgJZCAlFhrAcz7k2wSk/KL+k
+        M/XOfOc3v/C7537u95y7kAYAaS9TL3Vwmvj/AyDtaesx9n3S1z8A5snplIWxwvHUxuNzPpkNRwAmr3cV
+        /IFgSgqGQrBkc2Dof+uLF8Da2jp4V32wsuIC5/IKb7lcHtbf6VxJDmB93Q+kmVkLjI6ZeYtmTv2TB/AH
+        IBgMsVm4PV7e8qGD1D9pAD8CbIQ3YXbOynv25Jjd4WT9kwYIYAFGIhFY9/vB51tLyO32wMjoGBh7TWdS
+        p7YLhCKJqehe8c/P6Dt8T08U5rOrgAC2tp6AxbKQcMDY2w/lFQKQypqhS6dPSSq1BkpKywEhMhnEMYBg
+        ELa3/4ZQaAMoHSSFohUMPUZ47HK/EDkeOeMQ6ccAqIB2dnZgfn4RhobHQC5TEC0O7ILx8QkYxTSkooGH
+        A7CKqW1obKK4H3AC7O7uwuZmBIaHhkGlVDGAJ9vbsGBdYBvUtaxstkw9Hv6blsViYbGkUvkpALEYzFsX
+        obZGBFWVNQzg8PAQnGhdJBqFLz77nNUHLTl65yO7zc5iyZuZs9wOxPb2WFC1Ss1EAHv4m8PuYOn56ssM
+        BhDAeqF3PrLbbCyWTH4KwP7+PlitS2z2cQfI8u4HBtY5M/NrVh+hjTDEYntnF/Y1mfpZ+kTiOm4HAliE
+        BwcHbCl2qDuY8m/+BEJxPdy+/RsQ3IULHwGedmzHo3c+EgrFUFkthLzrNyErO/d4CmgfIADrwhJUCqqh
+        rLQCvvn2eyj89S78cDWbDhi4dOljBrCBDvBtZWUVLNbVrByKezJAJBJlK4BEAEW/l0BO7g02XjMWEG21
+        lHu+TSCoYrFw9twAtPFQlZrN0/BHcSkTAdQIJUh+BxwOR0q6jwAUKzcvnxuA7gMEEGWrQMVEtEJRHdQ3
+        NEEtdk5FYkkDSOUtkHMSgM+3zlz9rwO3CgoZsaCqFmpqxSnrl8I7NPspzrNg1edjANGtLdDjwRPfC6px
+        8Oxrec/VjfwfoQCBr2OV4/fLOJCJQ3X42zucAB68EzIH8GLa2ChN1EG8Hp73lDXJwGjoAYmkLrkrmdvt
+        TTiwEQ7D6MhYwoW4G6c9dVodAxCLJMkBuPDIjTtAa52vnt6EcLebSw6AbsMvok1NzyYFoKR9mqxPRf5A
+        AAaHRhIAI3O2NycWV87PLK++cux/BPwqbcL2+Fx3//CH8pZ2o05v4G07V5ra2tUgqv9zslHWom9Va6u1
+        Pf3ZvUMTnw7PLL5rtrneOHYnfGiee1tvGnhPrTdeVGq7M9o6dJf/Unfltaq0t1qUnUUKpaYEVa5o7xCg
+        qo6kqVS0a+4rlJ3l+G0x9rnbptEXKLUPctS6niudhr4MvWnwonFw/H0cI3103v7W1CPvkRPkwFka2vfq
+        pMPz2oTN9To6dp5L9HcMfo7T6hMG+QcQb+39ywMztAAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="contextualBoutonRenameLocal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>72, 2</value>
+  </data>
+  <data name="contextualBoutonRenameLocal.ScreenTip.Caption" xml:space="preserve">
+    <value>Rename</value>
+  </data>
+  <data name="contextualBoutonRenameLocal.ScreenTip.Text" xml:space="preserve">
+    <value>Click to rename file</value>
+  </data>
+  <data name="contextualBoutonRenameLocal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>49, 0</value>
+  </data>
+  <data name="contextualBoutonRenameLocal.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="contextualBoutonRenameLocal.Text" xml:space="preserve">
+    <value>Rename</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonRenameLocal.Name" xml:space="preserve">
+    <value>contextualBoutonRenameLocal</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonRenameLocal.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonRenameLocal.Parent" xml:space="preserve">
+    <value>RibbonGroup2</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonRenameLocal.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="contextualBoutonDeleteLocal.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Center</value>
+  </data>
+  <data name="contextualBoutonDeleteLocal.LargeImages.Images" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAABl0RVh0U29m
+        dHdhcmUAQWRvYmUgSW1hZ2VSZWFkeXHJZTwAAAV0SURBVFhHzZZrTJNXGMddNqPxy7aP+7SLCq+iXKpE
+        DMtMXLZoNDpjdDrBmTnmbSqbmdniB13IYmLiNO7mHacTlELvgqUIFFva0pZCR6kCBURaL0DL/a7/neew
+        IoG+neAH9ya/9D3nPT3P//zP8z7vmQZg2svkpQanhf//BBTcKg7YyyvwohiMZrC5jkwLc4V0gAL39vai
+        q6vrhejo7CQBgSkJ6Oruhj8QQEtL65Rob+9AX38/CWCbLH6JOtDT04u2Nj/q6xunRGdnF/oHBqYuoLe3
+        DzSJ3x+YFC3376O5WM95ZDRCd/rs1Bwg+wKB9udefZVChaL1G6GdHwVjQvwo+kUS3JgrBBjpmjnCO+M3
+        Q3QLyL7unh7QXoajzeuFKWUn8hdGo2b9CrTv3zKB1t2b4Fy5HLlCFJSzhdSxIkQFDAwOoqOjM6wDtU4X
+        8j5aBfOyRPj3bUHbf/AgZQN0cRLI3hNOBEWIChgcHEJfXz/PAzFuf7kLpR8konVvEh5/PcLDPSME249Y
+        n2/3s/bjXZugjZVA+q7wCYkILcBegaGhIVYDukUdqJSroImK5sEfsICElwVqL7iJR+ln+D0Fbrl0BgHW
+        17Tr2bimpDUkIMB4Q1TA8PAwBigPWD0IRdG2FLjWrUAzm5ho2pmETmMJm2/keph+Fo8ZwauDPWvcMTKW
+        xOqXJpCIbWEFdHf3hHTAYi6jPzObt6CRBeb8eGg0mNjNvWM/cRE0/u7GVTSHPKQAm92B4SdPMMgSsYe9
+        CeMpOn8Rt+Lj+ao9XyVzalOS4b1wFk+fPg2J5/AhOJcthnv1ctRsXot7X2wgAQ2iAp4wAVQNx1fC2po6
+        ZKYd5QIadySjhgUm7mzdCMeHiWjOzuIVcCzUZ4mJhD3uGZ6ECO5iWAGUiCQiCJVmj8cD2bHjXACt3L09
+        GY6Pl/EAroMHRN+Yv787AHN0JB9H1C55DgH0Rayrq4ejwolivYHXdaVSg1NH0vgbUL99M8xLJDAuFGBa
+        sxotrW1hsXy2mY8lnIu4AEdYB+gtaGWTjsXjqYdcpkBWXALciQuhjxI4RfMEuNIvwet7wLHuT+UE2/SM
+        xtBYwwKBbQcXcCKkAKutnNcBspxWPRa1Jg8/Hz+JC58m4faCSIaAQjYxoRMEVJw7D9PefShgbYLuqY+e
+        Bce5FkdAPVcgAbEhBZRZ7VwAvQVtfv8E1Co15BmZuC7EwB0fgXw2eZCbkQK0jGCb7qkv2DYw0eYYvnq5
+        aCW0lNm4APoUj3eA2unpl7kLf+xJhXy2AFtsBA+aGxGe4vmRqJDw4LwKigowW2x89USo84DX64NarYZS
+        wXLh4A9cRCWbmLJcNUeYAAkjkebo0eCxYT9GZot1JDg7koVygPqkUhl3gfjt24PIjImHbl4kD0QJVs6g
+        X8LEAv+75/LgysMKMLFSOzAwOLINTIQY1a5q5oJylOzDachYuwF/vb+cFxmpZGnw/gRrTziMiG5BqamM
+        V7JwDgSdobrw6y+/j7oRdOWWrgAalqzUnvSh1Fhq4SfayVw+nw/VLhfKbXZQcKPBgBJ9Cd+qSQugqtfc
+        7J3UYTRUslY6q1gO6atMzruvl7nqZtlrm16rbPC9InokK7FWvp2tzE2V5ig6tLpC0QQUS8zx/ZpcLa5k
+        XK+5nJGVmyVXn1NpCw/pbls2GcqrJFZ3w5sTcsBYUT0rr9AQI7+Rv06quLEjS675/ppMdfRajupkZrbi
+        dIZUfpFxiXHlapbsKiODYO2r1Mf4MzNbef5ajvLMdZn6FJvjWI4q74giV/eNOr/oc21x6cpiiyOutNL9
+        lu1u44wJAsLtlcPjfdVW0zTdeqdhhrXaM5MsDYXVXT+TxjC7p9N/xlse6lj+D4QNIoaR5WkfAAAAAElF
+        TkSuQmCC
+</value>
+  </data>
+  <data name="contextualBoutonDeleteLocal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>72, 2</value>
+  </data>
+  <data name="contextualBoutonDeleteLocal.ScreenTip.Caption" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="contextualBoutonDeleteLocal.ScreenTip.Text" xml:space="preserve">
+    <value>Click to delete selected files</value>
+  </data>
+  <data name="contextualBoutonDeleteLocal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>42, 0</value>
+  </data>
+  <data name="contextualBoutonDeleteLocal.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="contextualBoutonDeleteLocal.Text" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonDeleteLocal.Name" xml:space="preserve">
+    <value>contextualBoutonDeleteLocal</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonDeleteLocal.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonDeleteLocal.Parent" xml:space="preserve">
+    <value>RibbonGroup2</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonDeleteLocal.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="contextualBoutonExecuteLocal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>72, 2</value>
+  </data>
+  <data name="contextualBoutonExecuteLocal.ScreenTip.Caption" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="contextualBoutonExecuteLocal.ScreenTip.Text" xml:space="preserve">
+    <value>Click to open local file</value>
+  </data>
+  <data name="contextualBoutonExecuteLocal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>35, 0</value>
+  </data>
+  <data name="contextualBoutonExecuteLocal.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="contextualBoutonExecuteLocal.Text" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonExecuteLocal.Name" xml:space="preserve">
+    <value>contextualBoutonExecuteLocal</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonExecuteLocal.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonExecuteLocal.Parent" xml:space="preserve">
+    <value>RibbonGroup2</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonExecuteLocal.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="RibbonGroup2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1, 1</value>
+  </data>
+  <data name="RibbonGroup2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>204, 0</value>
+  </data>
+  <data name="RibbonGroup2.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="RibbonGroup2.Text" xml:space="preserve">
+    <value>Local Files</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup2.Name" xml:space="preserve">
+    <value>RibbonGroup2</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup2.Type" xml:space="preserve">
+    <value>Elegant.Ui.RibbonGroup, Elegant.Ui.Ribbon, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup2.Parent" xml:space="preserve">
+    <value>RibbonTabPage1</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup2.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="contextualBoutonRefreshLocal.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Center</value>
+  </data>
+  <data name="contextualBoutonRefreshLocal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 2</value>
+  </data>
+  <data name="contextualBoutonRefreshLocal.ScreenTip.Caption" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="contextualBoutonRefreshLocal.ScreenTip.Text" xml:space="preserve">
+    <value>Click to refresh local files</value>
+  </data>
+  <data name="contextualBoutonRefreshLocal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>46, 0</value>
+  </data>
+  <data name="contextualBoutonRefreshLocal.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="contextualBoutonRefreshLocal.Text" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonRefreshLocal.Name" xml:space="preserve">
+    <value>contextualBoutonRefreshLocal</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonRefreshLocal.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonRefreshLocal.Parent" xml:space="preserve">
+    <value>RibbonGroup4</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonRefreshLocal.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderLocal.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Center</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderLocal.LargeImages.Images" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAABl0RVh0U29m
+        dHdhcmUAQWRvYmUgSW1hZ2VSZWFkeXHJZTwAAAOJSURBVFhH7ZZZTFNREIbRBx+Nie8++WqiFdAWAYNI
+        oUDQSiQ0RlGJxqBsQdkVFxQQxbghIgVB2SwWaikUaSm2gqxCBEEkjRqMISxljfr0O6empRUQRKovNPly
+        eu49Z+a/c2fmHjsAdv+T/+qcPfiKgJUIrETAHIEtIfIkbnQtdsSr54Xdp3UZln3Dbgk/q/2mCRk2+Of2
+        QFTUPy8BBe9gH6agLTPNawn+rV67eeIUq0JAQd+CeF1vYVH4K+aMAI8E+Of1GNknfos9WW+WDWbPZJv5
+        mVeA8EE39mZ3wS35Jbyu6BB0U7ssHM1sQKC4C8z+bwSosZeeWpDRij2pWsiVGrS1dywbxQqd0T4vVj1P
+        BOLU8LvbCf7VJpzJrse7vn5MTk4tGv0XA5r7h+akVT+C4uctOJrTBpekF3ML4JIA31vt8Eh9hUSxBnr9
+        B0xMTGBsbBzDw6NW4+ioAQbDGCzHqGLKm8xOCO+/WTSCG20z5cQECDLa4H65AYk5PwVMTU8bHbH/luPA
+        wGcMDg7BND6u66XodeC4fGDRHJF+hGd682tzGTIBdAF8ioBHyp9zsOg9gp9+WDSi/F7mR2oWsJ0EsPC7
+        UwUcImOHS/ptipBeF/lKsoqAe3IDdhMHCnptjmfaK7id1+6cERBfxy6Af6URInG3zWG+XM/WrzML4JEA
+        50QN+KRsf1anTfHP7MD2eLXB+B0xtUWnhDpsozbpfa0ZwtuvbQrz4RBdW/eLAA3so2rgm94EP/rgLIQv
+        VYw3rRVQ4/JKa4InJbAJUyVZXmNr2Fof2reTmhH5SrIS4JyggQMTkNo4C++UBnhRf+BThey+9BK7Lur+
+        Cm6MCpzI6iBrAXQQ4Z6ugWeyDvxLWrhfeAE3UkqJApdlxiGiGlvDFJutBPDotOMYpQSXhDhSLtgSdp4w
+        H2RMSejIVEVWG/PAljAfJOBnAlpWAedUJThhVeCE25hQBROQO0uA8Zh18h9AfngRimizAGmVyudChlgj
+        in80IorLnxDFPpwipkWxeV+NxOR9E8Xkfl8SJhvGkWzGke24gvFzafe67mTlZGnbu9fYtfZ9WqVp6Vyr
+        rG/cIKvRbHqqqHUqkys9nsiq/ErLKwNKyisPFkvlwcSJojJZaJFEFl4oqYgslMiiZmDzigi6H0aE0Npj
+        xGHaG1harhBKZNUCyTOlq1Sh4lSqtBuf61rWN/foV7Mo/ACS57HcFF8QoAAAAABJRU5ErkJggg==
+</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderLocal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>18, 2</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderLocal.ScreenTip.Caption" xml:space="preserve">
+    <value>New Folder</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderLocal.ScreenTip.Text" xml:space="preserve">
+    <value>Click to create new folder locally</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderLocal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>63, 0</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderLocal.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderLocal.Text" xml:space="preserve">
+    <value>New Folder</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonCreateNewFolderLocal.Name" xml:space="preserve">
+    <value>contextualBoutonCreateNewFolderLocal</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonCreateNewFolderLocal.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonCreateNewFolderLocal.Parent" xml:space="preserve">
+    <value>RibbonGroup4</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonCreateNewFolderLocal.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="RibbonGroup4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>205, 1</value>
+  </data>
+  <data name="RibbonGroup4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>101, 0</value>
+  </data>
+  <data name="RibbonGroup4.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="RibbonGroup4.Text" xml:space="preserve">
+    <value>  Local Folders  </value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup4.Name" xml:space="preserve">
+    <value>RibbonGroup4</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup4.Type" xml:space="preserve">
+    <value>Elegant.Ui.RibbonGroup, Elegant.Ui.Ribbon, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup4.Parent" xml:space="preserve">
+    <value>RibbonTabPage1</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup4.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="boutonUploadSite.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 2</value>
+  </data>
+  <data name="boutonUploadSite.ScreenTip.Caption" xml:space="preserve">
+    <value>Upload Site</value>
+  </data>
+  <data name="boutonUploadSite.ScreenTip.Text" xml:space="preserve">
+    <value>Click to upload site</value>
+  </data>
+  <data name="boutonUploadSite.Size" type="System.Drawing.Size, System.Drawing">
+    <value>64, 0</value>
+  </data>
+  <data name="boutonUploadSite.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="boutonUploadSite.Text" xml:space="preserve">
+    <value>Upload Site</value>
+  </data>
+  <data name="&gt;&gt;boutonUploadSite.Name" xml:space="preserve">
+    <value>boutonUploadSite</value>
+  </data>
+  <data name="&gt;&gt;boutonUploadSite.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;boutonUploadSite.Parent" xml:space="preserve">
+    <value>RibbonGroup11</value>
+  </data>
+  <data name="&gt;&gt;boutonUploadSite.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="UpdateLocalFilesButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>6, 2</value>
+  </data>
+  <data name="UpdateLocalFilesButton.ScreenTip.Caption" xml:space="preserve">
+    <value>Update local files</value>
+  </data>
+  <data name="UpdateLocalFilesButton.ScreenTip.Text" xml:space="preserve">
+    <value>Click to copy missing files and folders from the server to local directory</value>
+  </data>
+  <data name="UpdateLocalFilesButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>97, 0</value>
+  </data>
+  <data name="UpdateLocalFilesButton.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="UpdateLocalFilesButton.Text" xml:space="preserve">
+    <value>Update Local Files</value>
+  </data>
+  <data name="UpdateLocalFilesButton.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;UpdateLocalFilesButton.Name" xml:space="preserve">
+    <value>UpdateLocalFilesButton</value>
+  </data>
+  <data name="&gt;&gt;UpdateLocalFilesButton.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;UpdateLocalFilesButton.Parent" xml:space="preserve">
+    <value>RibbonGroup11</value>
+  </data>
+  <data name="&gt;&gt;UpdateLocalFilesButton.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="RibbonGroup11.Location" type="System.Drawing.Point, System.Drawing">
+    <value>306, 1</value>
+  </data>
+  <data name="RibbonGroup11.Size" type="System.Drawing.Size, System.Drawing">
+    <value>111, 0</value>
+  </data>
+  <data name="RibbonGroup11.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="RibbonGroup11.Text" xml:space="preserve">
+    <value>Advanced</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup11.Name" xml:space="preserve">
+    <value>RibbonGroup11</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup11.Type" xml:space="preserve">
+    <value>Elegant.Ui.RibbonGroup, Elegant.Ui.Ribbon, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup11.Parent" xml:space="preserve">
+    <value>RibbonTabPage1</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup11.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="RibbonTabPage1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="RibbonTabPage1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="RibbonTabPage1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1788, 99</value>
+  </data>
+  <data name="RibbonTabPage1.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="RibbonTabPage1.Text" xml:space="preserve">
+    <value>Local</value>
+  </data>
+  <data name="&gt;&gt;RibbonTabPage1.Name" xml:space="preserve">
+    <value>RibbonTabPage1</value>
+  </data>
+  <data name="&gt;&gt;RibbonTabPage1.Type" xml:space="preserve">
+    <value>Elegant.Ui.RibbonTabPage, Elegant.Ui.Ribbon, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="contextualBoutonDownloadServer.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Center</value>
+  </data>
+  <data name="contextualBoutonDownloadServer.Location" type="System.Drawing.Point, System.Drawing">
+    <value>73, 2</value>
+  </data>
+  <data name="contextualBoutonDownloadServer.ScreenTip.Caption" xml:space="preserve">
+    <value>Download</value>
+  </data>
+  <data name="contextualBoutonDownloadServer.ScreenTip.Text" xml:space="preserve">
+    <value>Click to download files locally</value>
+  </data>
+  <data name="contextualBoutonDownloadServer.Size" type="System.Drawing.Size, System.Drawing">
+    <value>57, 0</value>
+  </data>
+  <data name="contextualBoutonDownloadServer.TabIndex" type="System.Int32, mscorlib">
+    <value>11</value>
+  </data>
+  <data name="contextualBoutonDownloadServer.Text" xml:space="preserve">
+    <value>Download</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonDownloadServer.Name" xml:space="preserve">
+    <value>contextualBoutonDownloadServer</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonDownloadServer.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonDownloadServer.Parent" xml:space="preserve">
+    <value>RibbonGroup3</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonDownloadServer.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="contextualBoutonRenameServer.Location" type="System.Drawing.Point, System.Drawing">
+    <value>73, 2</value>
+  </data>
+  <data name="contextualBoutonRenameServer.ScreenTip.Caption" xml:space="preserve">
+    <value>Rename</value>
+  </data>
+  <data name="contextualBoutonRenameServer.ScreenTip.Text" xml:space="preserve">
+    <value>Click to rename files</value>
+  </data>
+  <data name="contextualBoutonRenameServer.Size" type="System.Drawing.Size, System.Drawing">
+    <value>49, 0</value>
+  </data>
+  <data name="contextualBoutonRenameServer.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="contextualBoutonRenameServer.Text" xml:space="preserve">
+    <value>Rename</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonRenameServer.Name" xml:space="preserve">
+    <value>contextualBoutonRenameServer</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonRenameServer.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonRenameServer.Parent" xml:space="preserve">
+    <value>RibbonGroup3</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonRenameServer.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="contextualBoutonDeleteServer.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Center</value>
+  </data>
+  <data name="contextualBoutonDeleteServer.Location" type="System.Drawing.Point, System.Drawing">
+    <value>73, 2</value>
+  </data>
+  <data name="contextualBoutonDeleteServer.ScreenTip.Caption" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="contextualBoutonDeleteServer.ScreenTip.Text" xml:space="preserve">
+    <value>Click to delete selected files</value>
+  </data>
+  <data name="contextualBoutonDeleteServer.Size" type="System.Drawing.Size, System.Drawing">
+    <value>40, 0</value>
+  </data>
+  <data name="contextualBoutonDeleteServer.TabIndex" type="System.Int32, mscorlib">
+    <value>10</value>
+  </data>
+  <data name="contextualBoutonDeleteServer.Text" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonDeleteServer.Name" xml:space="preserve">
+    <value>contextualBoutonDeleteServer</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonDeleteServer.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonDeleteServer.Parent" xml:space="preserve">
+    <value>RibbonGroup3</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonDeleteServer.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="contextualBoutonExecuteServer.Location" type="System.Drawing.Point, System.Drawing">
+    <value>73, 2</value>
+  </data>
+  <data name="contextualBoutonExecuteServer.ScreenTip.Caption" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="contextualBoutonExecuteServer.ScreenTip.Text" xml:space="preserve">
+    <value>Click to download file to a temporary location and open it locally</value>
+  </data>
+  <data name="contextualBoutonExecuteServer.Size" type="System.Drawing.Size, System.Drawing">
+    <value>35, 0</value>
+  </data>
+  <data name="contextualBoutonExecuteServer.TabIndex" type="System.Int32, mscorlib">
+    <value>13</value>
+  </data>
+  <data name="contextualBoutonExecuteServer.Text" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonExecuteServer.Name" xml:space="preserve">
+    <value>contextualBoutonExecuteServer</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonExecuteServer.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonExecuteServer.Parent" xml:space="preserve">
+    <value>RibbonGroup3</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonExecuteServer.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="RibbonGroup3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1, 1</value>
+  </data>
+  <data name="RibbonGroup3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>204, 0</value>
+  </data>
+  <data name="RibbonGroup3.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="RibbonGroup3.Text" xml:space="preserve">
+    <value>Remote Files</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup3.Name" xml:space="preserve">
+    <value>RibbonGroup3</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup3.Type" xml:space="preserve">
+    <value>Elegant.Ui.RibbonGroup, Elegant.Ui.Ribbon, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup3.Parent" xml:space="preserve">
+    <value>RibbonTabPage2</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup3.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="contextualBoutonRefreshServer.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Center</value>
+  </data>
+  <data name="contextualBoutonRefreshServer.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 2</value>
+  </data>
+  <data name="contextualBoutonRefreshServer.ScreenTip.Caption" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="contextualBoutonRefreshServer.ScreenTip.Text" xml:space="preserve">
+    <value>Click to refresh server files</value>
+  </data>
+  <data name="contextualBoutonRefreshServer.Size" type="System.Drawing.Size, System.Drawing">
+    <value>46, 0</value>
+  </data>
+  <data name="contextualBoutonRefreshServer.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="contextualBoutonRefreshServer.Text" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonRefreshServer.Name" xml:space="preserve">
+    <value>contextualBoutonRefreshServer</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonRefreshServer.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonRefreshServer.Parent" xml:space="preserve">
+    <value>RibbonGroup7</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonRefreshServer.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderServer.BackgroundImageLayout" type="System.Windows.Forms.ImageLayout, System.Windows.Forms">
+    <value>Center</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderServer.Location" type="System.Drawing.Point, System.Drawing">
+    <value>25, 2</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderServer.ScreenTip.Caption" xml:space="preserve">
+    <value>New Folder</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderServer.ScreenTip.Text" xml:space="preserve">
+    <value>Click to create new folder on the server</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderServer.Size" type="System.Drawing.Size, System.Drawing">
+    <value>63, 0</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderServer.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderServer.Text" xml:space="preserve">
+    <value>New Folder</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonCreateNewFolderServer.Name" xml:space="preserve">
+    <value>contextualBoutonCreateNewFolderServer</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonCreateNewFolderServer.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonCreateNewFolderServer.Parent" xml:space="preserve">
+    <value>RibbonGroup7</value>
+  </data>
+  <data name="&gt;&gt;contextualBoutonCreateNewFolderServer.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="RibbonGroup7.Location" type="System.Drawing.Point, System.Drawing">
+    <value>205, 1</value>
+  </data>
+  <data name="RibbonGroup7.Size" type="System.Drawing.Size, System.Drawing">
+    <value>114, 0</value>
+  </data>
+  <data name="RibbonGroup7.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="RibbonGroup7.Text" xml:space="preserve">
+    <value>  Remote Folders  </value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup7.Name" xml:space="preserve">
+    <value>RibbonGroup7</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup7.Type" xml:space="preserve">
+    <value>Elegant.Ui.RibbonGroup, Elegant.Ui.Ribbon, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup7.Parent" xml:space="preserve">
+    <value>RibbonTabPage2</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup7.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="AdvandcedDelete.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 2</value>
+  </data>
+  <data name="AdvandcedDelete.ScreenTip.Caption" xml:space="preserve">
+    <value>Advanced Delete</value>
+  </data>
+  <data name="AdvandcedDelete.ScreenTip.Text" xml:space="preserve">
+    <value>Delete files older than set date</value>
+  </data>
+  <data name="AdvandcedDelete.Size" type="System.Drawing.Size, System.Drawing">
+    <value>92, 0</value>
+  </data>
+  <data name="AdvandcedDelete.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="AdvandcedDelete.Text" xml:space="preserve">
+    <value>Advanced Delete</value>
+  </data>
+  <data name="&gt;&gt;AdvandcedDelete.Name" xml:space="preserve">
+    <value>AdvandcedDelete</value>
+  </data>
+  <data name="&gt;&gt;AdvandcedDelete.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;AdvandcedDelete.Parent" xml:space="preserve">
+    <value>RibbonGroup6</value>
+  </data>
+  <data name="&gt;&gt;AdvandcedDelete.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="UpdateServerFilesButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>13, 2</value>
+  </data>
+  <data name="UpdateServerFilesButton.ScreenTip.Caption" xml:space="preserve">
+    <value>Update server files</value>
+  </data>
+  <data name="UpdateServerFilesButton.ScreenTip.Text" xml:space="preserve">
+    <value>Click to copy missing files and folders from local directory to the server</value>
+  </data>
+  <data name="UpdateServerFilesButton.Size" type="System.Drawing.Size, System.Drawing">
+    <value>102, 0</value>
+  </data>
+  <data name="UpdateServerFilesButton.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="UpdateServerFilesButton.Text" xml:space="preserve">
+    <value>Update Server Files</value>
+  </data>
+  <data name="UpdateServerFilesButton.Visible" type="System.Boolean, mscorlib">
+    <value>False</value>
+  </data>
+  <data name="&gt;&gt;UpdateServerFilesButton.Name" xml:space="preserve">
+    <value>UpdateServerFilesButton</value>
+  </data>
+  <data name="&gt;&gt;UpdateServerFilesButton.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;UpdateServerFilesButton.Parent" xml:space="preserve">
+    <value>RibbonGroup6</value>
+  </data>
+  <data name="&gt;&gt;UpdateServerFilesButton.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="RibbonGroup6.Location" type="System.Drawing.Point, System.Drawing">
+    <value>319, 1</value>
+  </data>
+  <data name="RibbonGroup6.Size" type="System.Drawing.Size, System.Drawing">
+    <value>130, 0</value>
+  </data>
+  <data name="RibbonGroup6.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="RibbonGroup6.Text" xml:space="preserve">
+    <value>Advanced</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup6.Name" xml:space="preserve">
+    <value>RibbonGroup6</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup6.Type" xml:space="preserve">
+    <value>Elegant.Ui.RibbonGroup, Elegant.Ui.Ribbon, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup6.Parent" xml:space="preserve">
+    <value>RibbonTabPage2</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup6.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="RibbonTabPage2.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="RibbonTabPage2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="RibbonTabPage2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1684, 99</value>
+  </data>
+  <data name="RibbonTabPage2.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="RibbonTabPage2.Text" xml:space="preserve">
+    <value>Remote</value>
+  </data>
+  <data name="&gt;&gt;RibbonTabPage2.Name" xml:space="preserve">
+    <value>RibbonTabPage2</value>
+  </data>
+  <data name="&gt;&gt;RibbonTabPage2.Type" xml:space="preserve">
+    <value>Elegant.Ui.RibbonTabPage, Elegant.Ui.Ribbon, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="butOptions.Location" type="System.Drawing.Point, System.Drawing">
+    <value>82, 2</value>
+  </data>
+  <data name="butOptions.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 0, 10, 0</value>
+  </data>
+  <data name="butOptions.ScreenTip.Caption" xml:space="preserve">
+    <value>Options</value>
+  </data>
+  <data name="butOptions.ScreenTip.Text" xml:space="preserve">
+    <value>Modify software settings</value>
+  </data>
+  <data name="butOptions.Size" type="System.Drawing.Size, System.Drawing">
+    <value>45, 0</value>
+  </data>
+  <data name="butOptions.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="butOptions.Text" xml:space="preserve">
+    <value>Options</value>
+  </data>
+  <data name="&gt;&gt;butOptions.Name" xml:space="preserve">
+    <value>butOptions</value>
+  </data>
+  <data name="&gt;&gt;butOptions.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;butOptions.Parent" xml:space="preserve">
+    <value>RibbonGroup14</value>
+  </data>
+  <data name="&gt;&gt;butOptions.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="butHelp.Location" type="System.Drawing.Point, System.Drawing">
+    <value>82, 2</value>
+  </data>
+  <data name="butHelp.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 0, 10, 0</value>
+  </data>
+  <data name="butHelp.ScreenTip.Caption" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="butHelp.ScreenTip.Text" xml:space="preserve">
+    <value>Open the online help</value>
+  </data>
+  <data name="butHelp.Size" type="System.Drawing.Size, System.Drawing">
+    <value>31, 0</value>
+  </data>
+  <data name="butHelp.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="butHelp.Text" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="&gt;&gt;butHelp.Name" xml:space="preserve">
+    <value>butHelp</value>
+  </data>
+  <data name="&gt;&gt;butHelp.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;butHelp.Parent" xml:space="preserve">
+    <value>RibbonGroup14</value>
+  </data>
+  <data name="&gt;&gt;butHelp.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="butAbout.Location" type="System.Drawing.Point, System.Drawing">
+    <value>82, 2</value>
+  </data>
+  <data name="butAbout.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
+    <value>10, 0, 10, 0</value>
+  </data>
+  <data name="butAbout.ScreenTip.Caption" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="butAbout.ScreenTip.Text" xml:space="preserve">
+    <value>Get more information about this software</value>
+  </data>
+  <data name="butAbout.Size" type="System.Drawing.Size, System.Drawing">
+    <value>37, 0</value>
+  </data>
+  <data name="butAbout.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="butAbout.Text" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="&gt;&gt;butAbout.Name" xml:space="preserve">
+    <value>butAbout</value>
+  </data>
+  <data name="&gt;&gt;butAbout.Type" xml:space="preserve">
+    <value>Elegant.Ui.Button, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;butAbout.Parent" xml:space="preserve">
+    <value>RibbonGroup14</value>
+  </data>
+  <data name="&gt;&gt;butAbout.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="RibbonGroup14.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1, 1</value>
+  </data>
+  <data name="RibbonGroup14.Size" type="System.Drawing.Size, System.Drawing">
+    <value>210, 0</value>
+  </data>
+  <data name="RibbonGroup14.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="RibbonGroup14.Text" xml:space="preserve">
+    <value>Options</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup14.Name" xml:space="preserve">
+    <value>RibbonGroup14</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup14.Type" xml:space="preserve">
+    <value>Elegant.Ui.RibbonGroup, Elegant.Ui.Ribbon, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup14.Parent" xml:space="preserve">
+    <value>RibbonTabPageOptions</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup14.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="RibbonTabPageOptions.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="RibbonTabPageOptions.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="RibbonTabPageOptions.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1694, 113</value>
+  </data>
+  <data name="RibbonTabPageOptions.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="RibbonTabPageOptions.Text" xml:space="preserve">
+    <value>Options</value>
+  </data>
+  <data name="&gt;&gt;RibbonTabPageOptions.Name" xml:space="preserve">
+    <value>RibbonTabPageOptions</value>
+  </data>
+  <data name="&gt;&gt;RibbonTabPageOptions.Type" xml:space="preserve">
+    <value>Elegant.Ui.RibbonTabPage, Elegant.Ui.Ribbon, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="RibbonFile.Text" xml:space="preserve">
+    <value>Ribbon1</value>
+  </data>
+  <data name="&gt;&gt;RibbonFile.Name" xml:space="preserve">
+    <value>RibbonFile</value>
+  </data>
+  <data name="&gt;&gt;RibbonFile.Type" xml:space="preserve">
+    <value>Elegant.Ui.Ribbon, Elegant.Ui.Ribbon, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;RibbonFile.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;RibbonFile.ZOrder" xml:space="preserve">
+    <value>5</value>
+  </data>
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAABAAIAEBAAAAAAIABoBAAAJgAAACAgAAAAACAAqBAAAI4EAAAoAAAAEAAAACAAAAABACAAAAAAAEAE
+        AAAAAAAAAAAAAAAAAAAAAAAA////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8BAAAAAwAAAA8AAAAhAAAALwAAADcAAAA7AAAAOwAA
+        ADcAAAAtAAAAHwAAAA0AAAAD////Af///wH///8B////AQAAAAUAAAAVLhwNPYpSKLWpZTDts2sz/7Nr
+        M/+pZTDtilIotTAcDj0AAAATAAAAA////wH///8B////Af///wExgPJ/OX/o75ZyZ//Rr5X/wopd/7dw
+        Nv+uazX/flU0/19FMv9EODHvLyws5yknJ2X///8B////Af///wEzfvJJMIfy/4pvZP/NoHr/3t3c/+Dc
+        2f/FjV7/mWU5/0A+Pv8/PDz/ODU1/y4sLPskIiIp////Af///wE6ePMFNnnz106Ht/+kaDX/z7+y/+Df
+        3v/Xzsf/1K+N/717Pv9gVk7/QT4+/z47O/80MjL/JiQk5xwbGyX///8BOnjzXzh48/83mOH/poJg/7aZ
+        gv/DrJn/snpF/8WFQ/+pbDT/hGJF/zo4OP81MzP/OTc3/y4sLP8dGxvLFBMTBTx68384fvP/M4Ly/1eK
+        xf+0knb/l3Va/6ltNf/GiEb/uXw//6uGaP88OTj/Qzs2/y0sLP8zMTH/IyIi/xAQEFE8fvNZPIXz/zOI
+        8/8zgfL/WXG6/zyB4/+jdET/vYNE/8uRTf+2knL/oYl3/7ibhf9YUEn/Liws/ygmJv8REBB/PYLzBT2I
+        9Nc6kvP/L5Tz/zCM8/8wkfP/d4uO/7WASv/ZqGv/wJNk/8q1pf+8n4j/tJmF/0lEQP8mJCT/CgoKZ///
+        /wFAifQtP5P08zug8/8uofP/KqPz/0Wa2//brG3/3a5v/9awgf/s4NL/07if/7iScP92Y1T/Gxsb2wcH
+        Bwn///8B////AUOP9D1CnvT7P670/zSw8/8wmPP/sqaY/+G0cv/n0LL/9PLu//Ls5P+VcE7/Kyoq/yEg
+        H1X///8B////Af///wFFlvRZRZ70/02i6fNzqtb/ocn1/+Ti4P/mxJD/7NWy/+3eyf+beVf/HRkX+wIC
+        ApP///8B////Af///wH///8B////Af///wG+gVIRwYZVi8+aYt/VqXr/06Jt/8+aYt/BhlWLvoFSEf//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////AQAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA
+        //8AAP//AAD//wAA//8AAP//AAD//wAA//8oAAAAIAAAAEAAAAABACAAAAAAAIAQAAAAAAAAAAAAAAAA
+        AAAAAAAA////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////AQAAAAUAAAAHAAAACwAA
+        AA8AAAATAAAAFQAAABcAAAAZAAAAGQAAABkAAAAZAAAAGQAAABkAAAAXAAAAEwAAABMAAAANAAAACwAA
+        AAcAAAAD////Af///wH///8B////Af///wH///8B////Af///wH///8B////AQAAAAMAAAAJAAAAEQAA
+        AB0AAAAvAAAAPQAAAEcAAABPAAAAVQAAAFkAAABdAAAAXQAAAF0AAABdAAAAWQAAAFUAAABNAAAARQAA
+        ADsAAAAtAAAAHQAAAA8AAAAHAAAAA////wH///8B////Af///wH///8B////Af///wH///8BAAAAAwAA
+        AAkAAAAXAAAAJwAAADsAAABNAAAAWWA5HJWPVirHqGUx7bNrNP+zazT/s2s0/7NrNP+oZTHtj1Yqx2E6
+        HJUAAABZAAAASwAAADkAAAAlAAAAFQAAAAkAAAAD////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8BAAAABQAAAAkAAAAPAAAAF4RPJlevaDPls2s0/7RsNP+0bDP/tGwz/7RsM/+0bDP/tGwz/7Rs
+        M/+0bDT/s2s0/69oM+WFUCdXAAAAFwAAAA0AAAAJAAAAA////wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wEze/JhNHnyvzV38v9NdM7/pG1M/7VuNf/NoH3/uXVA/7ZuNf+2bjX/tm41/7Zu
+        Nf+2bjX/tm41/7ZuNf+WXzT/fFMz/3JNMf8vLS2/LisrvywpKd8qKCjvKScnIf///wH///8B////Af//
+        /wH///8B////Af///wH///8BMYPynzKB8v8xiPP/SYbP/61wQf+7eEL/4M7A/+Tj4v/k1sz/tm82/7hy
+        N/+4cjf/uHI3/5ZhNf9aRjf/NTIy/zUyMv81MjL/NTIy/zYzM/80MTH/Lisr/ygmJoH///8B////Af//
+        /wH///8B////Af///wH///8B////ATOC8kEvivH/MoXz/0Z/zv+scEH/u3U5/9zBq//f3dz/3dzb/+Df
+        3v/k1sz/w4pb/7p1Of+6dTn/Ykcz/z48PP9BPj7/PTo6/zo3N/85Njb/NzQ0/zQxMf8oJibv////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8BNH7y3y2T8f81ffP/imVR/6xrM/+7djr/5NbL/9/e
+        3f/f3t3/397d/9/e3f/bwKr/vHc7/714O/+OYz3/QkBA/0A+Pv9DQED/Qj8//zw5Of82MzP/MzEx/yso
+        KP8kIiKf////Af///wH///8B////Af///wH///8B////ATd283E0gPP/Kpzx/2pqj/+iYy//o2Uw/9K6
+        p//j4uH/4ODf/+Dg3//b1tP/4ODf/+fm5v/IkV//v3w+/7h5P/9kXVn/Ozk5/0NAQP9CPz//QD09/zw6
+        Ov80MjL/MS8v/yclJf8gHh6f////Af///wH///8B////Af///wE6ePMROHfz7zd28/8po/L/e3Nq/6Rn
+        Mf+qdEf/uJuF/9HFvP/i4eD/39za/7uijv/o49//3cGl/8SHS//Bf0D/vHs9/5V4Xf9OS0v/Pzw8/0E+
+        Pv8/PDz/PTw8/zs5Of8yLy//Liws/yMhIf8cGxuP////Af///wH///8B////ATp48485d/P/N3fz/yyc
+        8/9WmKv/pmky/7WObv+2mYL/tpmC/9LHvv/Mu67/sYVf/8GFSv/Eg0L/xINC/6dqM/+maTL/oGo6/1pY
+        V/85Njb/Pz09/zw6Ov88Ojr/Ozk5/zk2Nv8vLCz/Kigo/x0bG/8YFxdR////Af///wH///8BO3nz7zp5
+        8/82evP/NH/z/yav8/+He2P/uZh+/7aag/+2moP/uZyG/7eTdf+nazT/snU6/8aHRP/Gh0T/snU6/6dr
+        NP+nazT/cV5P/zY0NP88Ojr/Kykp/zQyMv86ODj/ODY2/zY0NP8rKSn/JiQk/xYVFd8UExMR////Af//
+        /wE8efP/O33z/zZ98/81fvP/MIry/zqW2f+ohmr/uJuF/7qeiP+wgFX/qGw1/6hsNf+qbjb/yIpH/8iK
+        R//ChEP/qGw1/6hwQf+ZhXb/PDo7/zAuLv8ZGBj/HBsb/y4sLP83NTX/NTMz/zIvL/8nJSX/HBsb/xIS
+        EnH///8B////ATx78/87gPP/N4Hz/zSC8/81f/P/MoPy/0uK3/+xlYH/rntL/5NxWf90eYj/qW42/6lu
+        Nv++gUL/y41J/8uNSf+xdjv/tYtm/7ibhf9HQ0P/Pjk2/5uEcv8+ODP/JCMj/y0sLP80MjL/MjAw/yoo
+        KP8iICD/EA8Pz////wH///8BPH7z3zyD8/87hvP/M4Xz/zKI8/80gPP/NnPy/0xxz/+jcEP/THjQ/z+H
+        2v+qcDf/qnA3/7N4PP/NkUv/zZFL/8CEQ/+ziWX/uZyG/3prYf+Vf2//uZyG/7GWgP9KRD//LSwr/ywq
+        Kv8xLy//Liws/yMhIf8SERH/////Af///wE9gPOBPYTz/zyK9P83i/T/MYvz/zCO8/80g/P/N3Hy/z5y
+        5/81fvP/MYfy/4x9av+sczv/rHM7/8qRT//RmFT/0ZhU/7SFV/+7noj/up6H/7ueiP+7noj/u56I/6OM
+        ef9HREL/Li0s/y0sLP8uLCz/IyEh/xEQEP////8B////AT2C8xE+hPTvPY30/zyR9P80j/P/MJHz/y+U
+        8/8zhvP/NXvz/y6Y8/80gvP/W5Kx/7B7Rv+we0b/v4tT/9inav/Yp2r/v4tT/7qWdv+8n4n/vJ+J/7yf
+        if+8n4n/vJ+J/5qFdv9MSkn/JSQk/y0rK/8lJCT/DAwM/////wH///8B////AT+F9HE+ifT/PZT0/zyX
+        9P8ylfP/Lpfz/y2a8/8ulvP/LKHz/zKL8/8qoPL/qIBS/7F8R/+0f0r/2qps/9qqbP/SoWX/tYpk/9XF
+        uf/e08v/vqGL/72dg/+9oYr/v6KM/3NkVv9BQD//KCYm/x8eHv8ICAif////Af///wH///8B////AUCJ
+        9J9Aj/T/Ppv0/z2e9P8ynPP/LZ3z/yyg8/8rpPP/LZvz/y+V8/92paf/1KRn/9ytbv/crW7/3K1u/9yt
+        bv/BoYT/6+DT/+bKqP/JnXX/soJT/7mVeP+6lHL/mHBP/3RxcP8eHR3/FBMT7wcHByH///8B////Af//
+        /wH///8BQYv0EUGM9M9Al/T/PqH0/z+l9P82pPT/K6Pz/yqm8/8pqfP/Monz/z+l4f/esHD/3rBw/96w
+        cP/esHD/3rBw/9/Cov/29vb/6+DX//Pv7P/g08n/v6KM/7B9Tf9aPCX/c3Bv/yYlJf8TExOB////Af//
+        /wH///8B////Af///wH///8BQo70EUSP9M9DmPT/QKj0/0Cr9P88rfT/L6vz/yis8/8tmvP/MIzy/56k
+        of/gs3L/4LNy/+Czcv/hxKT/8Obb//b29f/29vX/9vb1//Hq4//KpoH/jV03/xoZGf9QTk3/JSQj3xIS
+        EhH///8B////Af///wH///8B////Af///wH///8BRJH0EUWT9O9Bp/T/Qa70/0Gy9P9BtfT/O7b0/zKz
+        9P8yh/P/a4/Z/9+zd//itnP/4rZz/+jKnP/lzK7/8Ofb//b29v/29vb/7t3F/76KWP9BNCv/ISAg/yQj
+        I/8cGxth////Af///wH///8B////Af///wH///8B////Af///wFFlfRhRJ30/0Gu9P9CrvT/Q630/0aq
+        9P9IpfT/TJ71/2Kl9f+7y+X/7eDS/9+2f//kuXX/5Ll1//Pv7P/z7+z/9/f3/+nPq//BjVv/UUM7/yIh
+        If8EBAT/AwMDv////wH///8B////Af///wH///8B////Af///wH///8BRZf0EUWX9O9HmPT/SJj0/0mZ
+        9M9nk8z/jpys/7C9xv/h6/b/9/f3//Hkz//6+vr/8ujX/+a8eP/mvHj/9vPv//Dgxv/ds33/n3BH/yQY
+        D/8AAAD/AAAA7wAAAIEAAAAR////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Ab6BUkG+gVLfxYxZ/9emav/itXT/6siQ/+7at//ry5j/5715/+K1dP/Xpmr/xYxZ/76B
+        Ut++gVJB////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wG+gVJRvoFSn76BUt++gVL/voFS/76BUv++gVL/voFS376B
+        Up++gVJR////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+</value>
+  </data>
+  <data name="$this.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
+    <value>CenterScreen</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>FTP Site Manager 3</value>
+  </data>
+  <data name="&gt;&gt;ImageListBrowse.Name" xml:space="preserve">
+    <value>ImageListBrowse</value>
+  </data>
+  <data name="&gt;&gt;ImageListBrowse.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ImageList, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ColumnLocalFile.Name" xml:space="preserve">
+    <value>ColumnLocalFile</value>
+  </data>
+  <data name="&gt;&gt;ColumnLocalFile.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ColumnLocalSize.Name" xml:space="preserve">
+    <value>ColumnLocalSize</value>
+  </data>
+  <data name="&gt;&gt;ColumnLocalSize.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ColumnLocalType.Name" xml:space="preserve">
+    <value>ColumnLocalType</value>
+  </data>
+  <data name="&gt;&gt;ColumnLocalType.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ColumnLocalDate.Name" xml:space="preserve">
+    <value>ColumnLocalDate</value>
+  </data>
+  <data name="&gt;&gt;ColumnLocalDate.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;imgToolbars.Name" xml:space="preserve">
+    <value>imgToolbars</value>
+  </data>
+  <data name="&gt;&gt;imgToolbars.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ImageList, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ColumnServerFile.Name" xml:space="preserve">
+    <value>ColumnServerFile</value>
+  </data>
+  <data name="&gt;&gt;ColumnServerFile.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ColumnServerSize.Name" xml:space="preserve">
+    <value>ColumnServerSize</value>
+  </data>
+  <data name="&gt;&gt;ColumnServerSize.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ColumnServerType.Name" xml:space="preserve">
+    <value>ColumnServerType</value>
+  </data>
+  <data name="&gt;&gt;ColumnServerType.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ColumnServerDate.Name" xml:space="preserve">
+    <value>ColumnServerDate</value>
+  </data>
+  <data name="&gt;&gt;ColumnServerDate.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;formFrameSkinner.Name" xml:space="preserve">
+    <value>formFrameSkinner</value>
+  </data>
+  <data name="&gt;&gt;formFrameSkinner.Type" xml:space="preserve">
+    <value>Elegant.Ui.FormFrameSkinner, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;ApplicationMenu1.Name" xml:space="preserve">
+    <value>ApplicationMenu1</value>
+  </data>
+  <data name="&gt;&gt;ApplicationMenu1.Type" xml:space="preserve">
+    <value>Elegant.Ui.ApplicationMenu, Elegant.Ui.Ribbon, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;ImageListRecent.Name" xml:space="preserve">
+    <value>ImageListRecent</value>
+  </data>
+  <data name="&gt;&gt;ImageListRecent.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ImageList, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ContextMenuExtenderProvider1.Name" xml:space="preserve">
+    <value>ContextMenuExtenderProvider1</value>
+  </data>
+  <data name="&gt;&gt;ContextMenuExtenderProvider1.Type" xml:space="preserve">
+    <value>Elegant.Ui.ContextMenuExtenderProvider, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;Timer1.Name" xml:space="preserve">
+    <value>Timer1</value>
+  </data>
+  <data name="&gt;&gt;Timer1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Timer, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ToolTip1.Name" xml:space="preserve">
+    <value>ToolTip1</value>
+  </data>
+  <data name="&gt;&gt;ToolTip1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ToolTip, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;ScreenTip1.Name" xml:space="preserve">
+    <value>ScreenTip1</value>
+  </data>
+  <data name="&gt;&gt;ScreenTip1.Type" xml:space="preserve">
+    <value>Elegant.Ui.ScreenTip, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;TimerRemoteDrop.Name" xml:space="preserve">
+    <value>TimerRemoteDrop</value>
+  </data>
+  <data name="&gt;&gt;TimerRemoteDrop.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Timer, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>FormMain</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="ToggleButton1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="ToggleButton1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>126, 23</value>
+  </data>
+  <data name="ToggleButton1.TabIndex" type="System.Int32, mscorlib">
+    <value>3</value>
+  </data>
+  <data name="ToggleButton1.Text" xml:space="preserve">
+    <value>Quit</value>
+  </data>
+  <data name="&gt;&gt;ToggleButton1.Name" xml:space="preserve">
+    <value>ToggleButton1</value>
+  </data>
+  <data name="&gt;&gt;ToggleButton1.Type" xml:space="preserve">
+    <value>Elegant.Ui.ToggleButton, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <metadata name="Timer1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>464, 17</value>
+  </metadata>
+  <metadata name="mnuLocalFiles.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>553, 17</value>
+  </metadata>
+  <data name="mnuLocalFiles.Size" type="System.Drawing.Size, System.Drawing">
+    <value>61, 4</value>
+  </data>
+  <data name="&gt;&gt;mnuLocalFiles.Name" xml:space="preserve">
+    <value>mnuLocalFiles</value>
+  </data>
+  <data name="&gt;&gt;mnuLocalFiles.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ContextMenuStrip, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <metadata name="mnuServerFiles.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>681, 17</value>
+  </metadata>
+  <data name="mnuServerFiles.Size" type="System.Drawing.Size, System.Drawing">
+    <value>61, 4</value>
+  </data>
+  <data name="&gt;&gt;mnuServerFiles.Name" xml:space="preserve">
+    <value>mnuServerFiles</value>
+  </data>
+  <data name="&gt;&gt;mnuServerFiles.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ContextMenuStrip, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="RibbonGroup10.Location" type="System.Drawing.Point, System.Drawing">
+    <value>21, 1</value>
+  </data>
+  <data name="RibbonGroup10.Size" type="System.Drawing.Size, System.Drawing">
+    <value>20, 0</value>
+  </data>
+  <data name="RibbonGroup10.TabIndex" type="System.Int32, mscorlib">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup10.Name" xml:space="preserve">
+    <value>RibbonGroup10</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup10.Type" xml:space="preserve">
+    <value>Elegant.Ui.RibbonGroup, Elegant.Ui.Ribbon, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup10.Parent" xml:space="preserve">
+    <value>RibbonTabPageLocal</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup10.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="RibbonGroup5.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1, 1</value>
+  </data>
+  <data name="RibbonGroup5.Size" type="System.Drawing.Size, System.Drawing">
+    <value>20, 0</value>
+  </data>
+  <data name="RibbonGroup5.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup5.Name" xml:space="preserve">
+    <value>RibbonGroup5</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup5.Type" xml:space="preserve">
+    <value>Elegant.Ui.RibbonGroup, Elegant.Ui.Ribbon, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup5.Parent" xml:space="preserve">
+    <value>RibbonTabPageLocal</value>
+  </data>
+  <data name="&gt;&gt;RibbonGroup5.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="RibbonTabPageLocal.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="RibbonTabPageLocal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="RibbonTabPageLocal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>978, 99</value>
+  </data>
+  <data name="RibbonTabPageLocal.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="RibbonTabPageLocal.Text" xml:space="preserve">
+    <value>Local files</value>
+  </data>
+  <data name="&gt;&gt;RibbonTabPageLocal.Name" xml:space="preserve">
+    <value>RibbonTabPageLocal</value>
+  </data>
+  <data name="&gt;&gt;RibbonTabPageLocal.Type" xml:space="preserve">
+    <value>Elegant.Ui.RibbonTabPage, Elegant.Ui.Ribbon, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="RibbonTabPageLocalServer.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="RibbonTabPageLocalServer.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="RibbonTabPageLocalServer.Size" type="System.Drawing.Size, System.Drawing">
+    <value>1138, 99</value>
+  </data>
+  <data name="RibbonTabPageLocalServer.TabIndex" type="System.Int32, mscorlib">
+    <value>0</value>
+  </data>
+  <data name="RibbonTabPageLocalServer.Text" xml:space="preserve">
+    <value>Actions</value>
+  </data>
+  <data name="&gt;&gt;RibbonTabPageLocalServer.Name" xml:space="preserve">
+    <value>RibbonTabPageLocalServer</value>
+  </data>
+  <data name="&gt;&gt;RibbonTabPageLocalServer.Type" xml:space="preserve">
+    <value>Elegant.Ui.RibbonTabPage, Elegant.Ui.Ribbon, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="BackstageViewSeparator3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1, 107</value>
+  </data>
+  <data name="BackstageViewSeparator3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>149, 2</value>
+  </data>
+  <data name="BackstageViewSeparator3.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="BackstageViewSeparator3.Text" xml:space="preserve">
+    <value>BackstageViewSeparator2</value>
+  </data>
+  <data name="&gt;&gt;BackstageViewSeparator3.Name" xml:space="preserve">
+    <value>BackstageViewSeparator3</value>
+  </data>
+  <data name="&gt;&gt;BackstageViewSeparator3.Type" xml:space="preserve">
+    <value>Elegant.Ui.BackstageViewSeparator, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <data name="BackstageViewSeparator4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>1, 107</value>
+  </data>
+  <data name="BackstageViewSeparator4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>149, 2</value>
+  </data>
+  <data name="BackstageViewSeparator4.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="BackstageViewSeparator4.Text" xml:space="preserve">
+    <value>BackstageViewSeparator2</value>
+  </data>
+  <data name="&gt;&gt;BackstageViewSeparator4.Name" xml:space="preserve">
+    <value>BackstageViewSeparator4</value>
+  </data>
+  <data name="&gt;&gt;BackstageViewSeparator4.Type" xml:space="preserve">
+    <value>Elegant.Ui.BackstageViewSeparator, Elegant.Ui.Common, Version=4.2.0.0, Culture=neutral, PublicKeyToken=3a2b400713aae6e0</value>
+  </data>
+  <metadata name="TimerRemoteDrop.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>160, 17</value>
+  </metadata>
+</root>

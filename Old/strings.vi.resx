@@ -1,0 +1,492 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="FirewallEmptyError" xml:space="preserve">
+    <value>Bạn phải cung cấp một địa chỉ cho bức tường lửa (hoặc vô hiệu hóa chế độ tường lửa)</value>
+  </data>
+  <data name="FirewallPortError" xml:space="preserve">
+    <value>Cổng tường lửa phải là một số nguyên từ 1 đến 65535</value>
+  </data>
+  <data name="FirewallUsernameEmpty" xml:space="preserve">
+    <value>Bạn phải có một tên người dùng cho tường lửa (hoặc làm vô hiệu hóa chế độ tường lửa)</value>
+  </data>
+  <data name="AddingNewTextExtension" xml:space="preserve">
+    <value>Đuôi mở rộng mới (không có .)</value>
+  </data>
+  <data name="AddingNewTextExtensionTitle" xml:space="preserve">
+    <value>Thêm một đuôi mở rộng định dạng văn bản mới</value>
+  </data>
+  <data name="NoItemSelection" xml:space="preserve">
+    <value>Bạn phải chọn mục để gỡ bỏ</value>
+  </data>
+  <data name="AbortBeforeDisconnect" xml:space="preserve">
+    <value>Vui lòng bãi bỏ hoặc đợi thao tác đang chạy được hoàn thành và ngắt kết nối từ máy chủ hiện thời trước khi kết nối một cái mới.</value>
+  </data>
+  <data name="ConnectingTo" xml:space="preserve">
+    <value>Đang kết nối tới</value>
+  </data>
+  <data name="Ready" xml:space="preserve">
+    <value>Sẵn sàng</value>
+  </data>
+  <data name="DriveNotReady" xml:space="preserve">
+    <value>Chưa sẵn sàng</value>
+  </data>
+  <data name="RemovableMedia" xml:space="preserve">
+    <value>Nếu đây là một ổ đĩa di động, hãy chắc chắn rằng có một mộ trường bên trong.</value>
+  </data>
+  <data name="NetworkDrive" xml:space="preserve">
+    <value>Nếu đây là một ổ đĩa mạng, hãy chắc chắn rằng máy tính ở xa được sẵn sàng.</value>
+  </data>
+  <data name="FtpRemoteListing" xml:space="preserve">
+    <value>Danh sách thư mục từ xa đang tải xuống…</value>
+  </data>
+  <data name="OneOrMoreItemRequired" xml:space="preserve">
+    <value>Bạn phải chọn ít nhất một mục để thực thi thao tác này.</value>
+  </data>
+  <data name="Uploading" xml:space="preserve">
+    <value>Đang tải lên</value>
+  </data>
+  <data name="SingleItemRequired" xml:space="preserve">
+    <value>Bạn phải chọn một mục duy nhất  để thực hiện thao tác này</value>
+  </data>
+  <data name="NewName" xml:space="preserve">
+    <value>Tên mới cho</value>
+  </data>
+  <data name="RenamingItem" xml:space="preserve">
+    <value>Đang đổi tên mục</value>
+  </data>
+  <data name="EnterNewFolderName" xml:space="preserve">
+    <value>Nhập tên cho thư mục mới: </value>
+  </data>
+  <data name="CreatingNewFolder" xml:space="preserve">
+    <value>Đang tạo thư mục mới</value>
+  </data>
+  <data name="RenamingRemoteItem" xml:space="preserve">
+    <value>Đang đổi tên mục từ xa</value>
+  </data>
+  <data name="To" xml:space="preserve">
+    <value>đến</value>
+  </data>
+  <data name="CreatingRemoteFolder" xml:space="preserve">
+    <value>Tạo thư mục từ xa</value>
+  </data>
+  <data name="Downloading" xml:space="preserve">
+    <value>Đang tải xuống</value>
+  </data>
+  <data name="Deleting" xml:space="preserve">
+    <value>Đang xóa</value>
+  </data>
+  <data name="FtpOperationInProgess" xml:space="preserve">
+    <value>Một thao tác FTP đã sẵn sàng được đạt. Vui lòng đợi nó kết thúc hoặc hủy bỏ nó trước khi đưa ra những lệnh được thêm vào.</value>
+  </data>
+  <data name="AccessDenied" xml:space="preserve">
+    <value>Không được sử dụng tới</value>
+  </data>
+  <data name="AccessDeniedEx" xml:space="preserve">
+    <value>Lỗi này sẽ được tìm thấy nếu bạn không được phép truy cập vào thư mục được yêu cầu</value>
+  </data>
+  <data name="ChangingRemoteFolder" xml:space="preserve">
+    <value>Thay đổi thư mục từ xa thành</value>
+  </data>
+  <data name="ConfirmDelCon" xml:space="preserve">
+    <value>Bạn có chắc bạn muốn xóa kết nối này không?</value>
+  </data>
+  <data name="AbortConfirm" xml:space="preserve">
+    <value>Bạn có chắc bạn ước hủy bỏ thao tác FTP hiện hành?</value>
+  </data>
+  <data name="EmptyEntryName" xml:space="preserve">
+    <value>Bạn phải cung cấp một cái tên cho kết nối này</value>
+  </data>
+  <data name="EmptyHostName" xml:space="preserve">
+    <value>Bạn phải cung cấp một cái tên máy chủ hoặc địa chỉ cho kết nối này</value>
+  </data>
+  <data name="EmptyUsername" xml:space="preserve">
+    <value>Bạn phải cung cấp một cái tên người dùng để dùng cho kết nối này</value>
+  </data>
+  <data name="InvalidPort" xml:space="preserve">
+    <value>Cổng phải là một số nguyên từ 1 đến 65536. Cổng FTP chuẩn là 21.</value>
+  </data>
+  <data name="ConnectionNameExists" xml:space="preserve">
+    <value>Một kết nối cùng tên hiện đang tồn tại. Vui lòng chọn một cái tên riêng biệt để bạn có thể phân biệt những kết nối của bạn.</value>
+  </data>
+  <data name="Connect" xml:space="preserve">
+    <value>&amp;Kết nối</value>
+  </data>
+  <data name="Disconnect" xml:space="preserve">
+    <value>&amp;Ngắt kết nối</value>
+  </data>
+  <data name="NotConnected" xml:space="preserve">
+    <value>Không được kết nối</value>
+  </data>
+  <data name="Connected" xml:space="preserve">
+    <value>Được kết nối tới</value>
+  </data>
+  <data name="BigFiles" xml:space="preserve">
+    <value>Có ít nhất một trong những tập tin bạn tải lên lớn hơn giới hạn (giới hạn có thể được thay đổi trong Công cụ/Tùy chọn). Một vài tập tin có thể quá lớn đối với khách không được trang bị với một kết nối mạng với tốc độ cao. Bạn có muốn tiến hành bằng mọi cách không?</value>
+  </data>
+  <data name="DisconnectFailed" xml:space="preserve">
+    <value>Lỗi đột ngột: Cố gắng ngắt kết nối đã bị hỏngi. Vui lòng thử lại.</value>
+  </data>
+  <data name="ConnectionFailed" xml:space="preserve">
+    <value>Kết nối bị hỏng</value>
+  </data>
+  <data name="RemoteListingFailed" xml:space="preserve">
+    <value>Một lỗi đã xuất hiện trong khi cố gắng tải danh sách thư mục từ xa xuống.</value>
+  </data>
+  <data name="ChrDirFailed" xml:space="preserve">
+    <value>Truy cập bị ngăn chặn: thư mục được yêu cầu không sẵn có.</value>
+  </data>
+  <data name="UploadFailed" xml:space="preserve">
+    <value>Một lỗi được tìm thấy trong khi đưa dữ liệu lên</value>
+  </data>
+  <data name="DownloadFailed" xml:space="preserve">
+    <value>Một lỗi đã xuất hiện trong khi đang tải dữ liệu xuống</value>
+  </data>
+  <data name="MkDirFailed" xml:space="preserve">
+    <value>Không thể tạo một thư mục mới. Điều này sẽ xảy ra nếu bạn không có quyền hoặc nếu hiện tồn tại một tập tin hoặc một thư mục cùng tên.</value>
+  </data>
+  <data name="RenameFailed" xml:space="preserve">
+    <value>Thao tác sửa tên bị hỏng. Điều đó sẽ xãy ra nếu bạn không được phép hoặc nếu một tập tin hoặc một thư mục với một vài cái tên tồn tại thực sự.</value>
+  </data>
+  <data name="ConfirmDeleteSingleFile" xml:space="preserve">
+    <value>Bạn có chắc muốn xóa không</value>
+  </data>
+  <data name="ConfirmDeleteMultipleFiles" xml:space="preserve">
+    <value>Bạn xóa nhiều tập tin và/hoặc những thư mục (và nội dung của chúng). Bạn có chắc bạn muốn tiến hành?</value>
+  </data>
+  <data name="Drive" xml:space="preserve">
+    <value>Ổ đĩa</value>
+  </data>
+  <data name="MyComputer" xml:space="preserve">
+    <value>My Computer</value>
+  </data>
+  <data name="ConnectionList" xml:space="preserve">
+    <value>Máy chủ FTP của tôi</value>
+  </data>
+  <data name="DisconnectNow" xml:space="preserve">
+    <value>Bạn ngắt kết nối này từ máy chủ FTP này. Bạn có chắc bạn muốn tiến hành?</value>
+  </data>
+  <data name="SiteUploadNbFiles" xml:space="preserve">
+    <value>Những tập tin đã được tải lên, bạn muốn tiếp tục?</value>
+  </data>
+  <data name="SiteUploadNoFiles" xml:space="preserve">
+    <value>Không có tập tin nào được tạo hoặc sửa đổi sau ngày đó.</value>
+  </data>
+  <data name="NoSourceDir" xml:space="preserve">
+    <value>Bạn phải chỉ định một thư mục gốc (nơi mà dự án của bạn được định vị)</value>
+  </data>
+  <data name="NoConnection" xml:space="preserve">
+    <value>Bạn phải chọn một kết nối cho trang bạn muốn tải lên.</value>
+  </data>
+  <data name="Hours" xml:space="preserve">
+    <value>Giờ( nhiều giờ)</value>
+  </data>
+  <data name="Minutes" xml:space="preserve">
+    <value>Phút</value>
+  </data>
+  <data name="Seconds" xml:space="preserve">
+    <value>Giây</value>
+  </data>
+  <data name="ConnectionLost" xml:space="preserve">
+    <value>Sự kết nối với máy chủ FTP bị mất!</value>
+  </data>
+  <data name="StartPageNotFound1" xml:space="preserve">
+    <value>Trang khởi động đã không được tìm thấy trên thư mục gốc</value>
+  </data>
+  <data name="StartPageNotFound2" xml:space="preserve">
+    <value>nếu tập tin này mất từ máy chủ trang của bạn có thể không sử dụng được</value>
+  </data>
+  <data name="StartPageNotFound3" xml:space="preserve">
+    <value>Bạn có chắc bạn muốn tiến hành?</value>
+  </data>
+  <data name="TransferComplete" xml:space="preserve">
+    <value>Chuyển giao hoàn thành</value>
+  </data>
+  <data name="NA" xml:space="preserve">
+    <value>N/A</value>
+  </data>
+  <data name="KBS" xml:space="preserve">
+    <value>KB/s</value>
+  </data>
+  <data name="RES_BUYNOW" xml:space="preserve">
+    <value>https://www.lmsoft.com/secure/OrderFTPKey_a.asp</value>
+  </data>
+  <data name="RES_TIMEBOMB_EXPIRED" xml:space="preserve">
+    <value>Thời gian thử nghiêm đã hết.</value>
+  </data>
+  <data name="RES_APPNAME" xml:space="preserve">
+    <value>FTP Site Manager</value>
+  </data>
+  <data name="RES_WARNING" xml:space="preserve">
+    <value>Cảnh báo</value>
+  </data>
+  <data name="RES_ERT_REGISTER" xml:space="preserve">
+    <value>Lỗi hợp lệ</value>
+  </data>
+  <data name="RES_ERM_REGINVALIDSERIAL" xml:space="preserve">
+    <value>Định dạng của chuỗi số không hợp lệ. Vui lòng kiểm tra lại xem bạn đã nhập chuỗi số một cách chính xác như nó xuất hiện trên thẻ đăng ký của bạn.</value>
+  </data>
+  <data name="RES_ERM_REGINVALIDKEY" xml:space="preserve">
+    <value>Định dạng của khóa kích hoạt không hợp lệ. Vui lòng kiểm tra lại xem bạn đã nhập khóa kích hoạt một cách chính xác như nó xuất hiện trên thẻ đăng kí của bạn.</value>
+  </data>
+  <data name="RES_ERM_REGNONAME" xml:space="preserve">
+    <value>bạn phải nhập một cái tên.</value>
+  </data>
+  <data name="RES_ERM_REGBADKEY" xml:space="preserve">
+    <value>Số xêri và khóa kích hoạt  có thể không khớp. Vui lòng kiểm tra lại bạn có nhập chúng một cách chính xác như chúng xuất hiện trên thẻ đăng ký của bạn.</value>
+  </data>
+  <data name="RES_ERM_REGENCRYPTERROR" xml:space="preserve">
+    <value>Một lỗi đã xuất hiện trong khi đang mã hóa bản quyền. Vui lòng thử lại lần nữa. Nếu vấn đề này không được giải quyết, hãy liên hệ hỗ trợ kỹ thuật</value>
+  </data>
+  <data name="RES_URLREGISTER" xml:space="preserve">
+    <value>http://www.lmsoft.com/registration</value>
+  </data>
+  <data name="RES_NOBATCHINFO" xml:space="preserve">
+    <value>Số chỉ đợt của phiên bản của phần mềm này không được tìm thấy. Không thể chạy phần mềm.</value>
+  </data>
+  <data name="RES_SERIALKEY" xml:space="preserve">
+    <value>Software\LMSoft\Install\FTP Site Manager\</value>
+  </data>
+  <data name="RES_EXECXUTE" xml:space="preserve">
+    <value>Thi hành</value>
+  </data>
+  <data name="RES_VIDEOTRON" xml:space="preserve">
+    <value>Videotron</value>
+  </data>
+  <data name="RES_USERNAME" xml:space="preserve">
+    <value>Tên người dùng</value>
+  </data>
+  <data name="Aborting" xml:space="preserve">
+    <value>Đang bỏ qua…</value>
+  </data>
+  <data name="Stop" xml:space="preserve">
+    <value>Dừng</value>
+  </data>
+  <data name="deldirhiddenfile" xml:space="preserve">
+    <value>Không thể xóa thư mục. Nguyên nhân cho điều này có thể là do những tập tin bị ẩn hoặc bởi thiếu một đặc quyền.</value>
+  </data>
+  <data name="open" xml:space="preserve">
+    <value>Mở</value>
+  </data>
+  <data name="print" xml:space="preserve">
+    <value>In</value>
+  </data>
+  <data name="play" xml:space="preserve">
+    <value>Chạy</value>
+  </data>
+  <data name="edit" xml:space="preserve">
+    <value>Hiệu chỉnh</value>
+  </data>
+  <data name="preview" xml:space="preserve">
+    <value>Xem trước</value>
+  </data>
+  <data name="openwith" xml:space="preserve">
+    <value>Mở với…</value>
+  </data>
+  <data name="FileFolder" xml:space="preserve">
+    <value>Tập tin Thư mục</value>
+  </data>
+  <data name="UnknownExtension" xml:space="preserve">
+    <value>Tập tin ZZZ</value>
+  </data>
+  <data name="File" xml:space="preserve">
+    <value>Tập tin</value>
+  </data>
+  <data name="SystemFolder" xml:space="preserve">
+    <value>Thư mục hệ thống</value>
+  </data>
+  <data name="KB" xml:space="preserve">
+    <value>KB</value>
+  </data>
+  <data name="explore" xml:space="preserve">
+    <value>Thám hiểm</value>
+  </data>
+  <data name="gotoPrompt" xml:space="preserve">
+    <value>Nhập thư mục nơi bạn muốn đến:</value>
+  </data>
+  <data name="gotoTitle" xml:space="preserve">
+    <value>Đi đến thư mục</value>
+  </data>
+  <data name="branchError" xml:space="preserve">
+    <value>Một lỗi  đã xuất hiện trong khi cố đạt được danh sách tập tin</value>
+  </data>
+  <data name="remoteDeleteFailure" xml:space="preserve">
+    <value>Một lỗi đã xuất hiện trong khi cố xóa</value>
+  </data>
+  <data name="editnotepad" xml:space="preserve">
+    <value>Mở (notepad)</value>
+  </data>
+  <data name="NoDestDir" xml:space="preserve">
+    <value>Bạn phải cung cấp một thư mục đích cho các tập tin của trang.</value>
+  </data>
+  <data name="CDROM" xml:space="preserve">
+    <value>Ổ CD-Rom</value>
+  </data>
+  <data name="HARDDISK" xml:space="preserve">
+    <value>Ổ cứng</value>
+  </data>
+  <data name="RAMDRIVE" xml:space="preserve">
+    <value>Ổ Ram</value>
+  </data>
+  <data name="NETWORKDRIVE2" xml:space="preserve">
+    <value>Ổ mạng</value>
+  </data>
+  <data name="UNKNOWN" xml:space="preserve">
+    <value>Không hiểu kiểu truyền thông</value>
+  </data>
+  <data name="REMOVABLEDISK" xml:space="preserve">
+    <value>Ổ đĩa di động</value>
+  </data>
+  <data name="HELPFILE" xml:space="preserve">
+    <value>help.hlp</value>
+  </data>
+  <data name="uploadSiteDone" xml:space="preserve">
+    <value>Thao tác tải trang lên đã thành công!</value>
+  </data>
+  <data name="fileExists" xml:space="preserve">
+    <value>Tập tin này đã sẵn sàng dùng tên này.</value>
+  </data>
+  <data name="NewFolder" xml:space="preserve">
+    <value>Thư mục mới</value>
+  </data>
+  <data name="OverwriteLocal" xml:space="preserve">
+    <value>Vui lòng chọn một hành động cho tập tin sau đây :</value>
+  </data>
+  <data name="InvalidSourceDir" xml:space="preserve">
+    <value>Thư mục gốc được chọn đã không được tìm thấy trên hệ thống của bạn. Vui lòng chọn một thư mục đang tồn tại.</value>
+  </data>
+  <data name="RemoteDirMustExist" xml:space="preserve">
+    <value>Thư mục từ xa được chỉ định đã không được tìm thấy. Thao tác đã bị hủy bỏ.</value>
+  </data>
+  <data name="ServerMsg" xml:space="preserve">
+    <value>Máy chủ FTP đã trả lại thông điệp sau:</value>
+  </data>
+  <data name="ExceptionMsg" xml:space="preserve">
+    <value>Ngoại lệ sau đã được tìm thấy:</value>
+  </data>
+  <data name="Recon" xml:space="preserve">
+    <value>Thứ tự thử lại các mục bị hỏng sự kết nối đã được thành lập. Bạn có muốn thành lập kết nối?</value>
+  </data>
+  <data name="FtpCopyDirWarning" xml:space="preserve">
+    <value>Tiện ích LMSOFT FTP đã được tìm thấy trên máy tính của bạn và nó là sự kết nỗi đã được đưa vào cho bạn. </value>
+  </data>
+  <data name="FtpCopyDirWarningProxy" xml:space="preserve">
+    <value>Vui lòng chú ý là việc cấu hình thông tin cho tường lửa thì không tương thích, như vậy nó không được nhập vào.</value>
+  </data>
+</root>

@@ -1,0 +1,619 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<root>
+	<!-- 
+            Microsoft ResX Schema 
+        
+            Version 1.3
+                
+            The primary goals of this format is to allow a simple XML format 
+            that is mostly human readable. The generation and parsing of the 
+            various data types are done through the TypeConverter classes 
+            associated with the data types.
+        
+            Example:
+        
+                ... ado.net/XML headers & schema ...
+                <resheader name="resmimetype">text/microsoft-resx</resheader>
+                <resheader name="version">1.3</resheader>
+                <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+                <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+                <data name="Name1">this is my long string</data>
+                <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+                <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+                    [base64 mime encoded serialized .NET Framework object]
+                </data>
+                <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+                    [base64 mime encoded string representing a byte array form of the .NET Framework object]
+                </data>
+        
+            There are any number of "resheader" rows that contain simple 
+            name/value pairs.
+            
+            Each data row contains a name, and value. The row also contains a 
+            type or mimetype. Type corresponds to a .NET class that support 
+            text/value conversion through the TypeConverter architecture. 
+            Classes that don't support this are serialized and stored with the 
+            mimetype set.
+                     
+            The mimetype is used for serialized objects, and tells the 
+            ResXResourceReader how to depersist the object. This is currently not 
+            extensible. For a given mimetype the value must be set accordingly:
+        
+            Note - application/x-microsoft.net.object.binary.base64 is the format 
+                   that the ResXResourceWriter will generate, however the reader can 
+                   read any of the formats listed below.
+        
+            mimetype: application/x-microsoft.net.object.binary.base64
+            value   : The object must be serialized with 
+                    : System.Serialization.Formatters.Binary.BinaryFormatter
+                    : and then encoded with base64 encoding.
+        
+            mimetype: application/x-microsoft.net.object.soap.base64
+            value   : The object must be serialized with 
+                    : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+                    : and then encoded with base64 encoding.
+            mimetype: application/x-microsoft.net.object.bytearray.base64
+            value   : The object must be serialized into a byte array 
+                    : using a System.ComponentModel.TypeConverter
+                    : and then encoded with base64 encoding.
+        -->
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>1.3</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=1.0.3300.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=1.0.3300.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="FirewallEmptyError">
+		<value>Vous devez fournir une addresse pour le pare-feu (ou désactiver celui-ci)</value>
+	</data>
+	<data name="FirewallPortError">
+		<value>Le port du pare-feu doit être un entier de 0 à 65535</value>
+	</data>
+	<data name="FirewallUsernameEmpty">
+		<value>Vous devez fournir un nom d'usager pour accéder au pare-feu (ou désactiver celui-ci)</value>
+	</data>
+	<data name="AddingNewTextExtension">
+		<value>Nouvelle extension (sans le .)</value>
+	</data>
+	<data name="AddingNewTextExtensionTitle">
+		<value>Ajout d'une nouvelle extension de type texte</value>
+	</data>
+	<data name="NoItemSelection">
+		<value>Vous devez choisir l'élément que vous désirez supprimer</value>
+	</data>
+	<data name="AbortBeforeDisconnect">
+		<value>Une opération est présentement en cours. Veuillez attendre qu'elle soit terminée ou arrêtez-la avant de procéder à une reconnexion.</value>
+	</data>
+	<data name="ConnectingTo">
+		<value>Connexion à</value>
+	</data>
+	<data name="Ready">
+		<value>Prêt</value>
+	</data>
+	<data name="DriveNotReady">
+		<value>n'est pas prêt</value>
+	</data>
+	<data name="RemovableMedia">
+		<value>Si ce lecteur requiert un disque, veuillez vous assurer qu'un disque soit présent.</value>
+	</data>
+	<data name="NetworkDrive">
+		<value>Si ce lecteur est un lecteur réseau, veuillez vous assurer que l'ordinateur distant soit accessible.</value>
+	</data>
+	<data name="FtpRemoteListing">
+		<value>Téléchargement de la liste du contenu distant...</value>
+	</data>
+	<data name="OneOrMoreItemRequired">
+		<value>Vous devez sélectionner au moins un item pour exécuter cette opération.</value>
+	</data>
+	<data name="Uploading">
+		<value>Téléchargement en amont de</value>
+	</data>
+	<data name="SingleItemRequired">
+		<value>Vous devez sélectionner un et un seul item pour exécuter cette opération.</value>
+	</data>
+	<data name="NewName">
+		<value>Nouveau nom pour</value>
+	</data>
+	<data name="RenamingItem">
+		<value>Changement de nom</value>
+	</data>
+	<data name="EnterNewFolderName">
+		<value>Entrez un nom pour le nouveau dossier : </value>
+	</data>
+	<data name="CreatingNewFolder">
+		<value>Création d'un nouveau dossier</value>
+	</data>
+	<data name="RenamingRemoteItem">
+		<value>Changement du nom de l'item</value>
+	</data>
+	<data name="To">
+		<value>pour</value>
+	</data>
+	<data name="CreatingRemoteFolder">
+		<value>Création du nouveau dossier distant</value>
+	</data>
+	<data name="Downloading">
+		<value>Téléchargement en aval de</value>
+	</data>
+	<data name="Deleting">
+		<value>Suppression de</value>
+	</data>
+	<data name="FtpOperationInProgess">
+		<value>Une opération FTP est présentement en cours. Veuillez attendre qu'elle se termine ou annulez-la avant de commencer une nouvelle opération.</value>
+	</data>
+	<data name="AccessDenied">
+		<value>n'est pas accessible.</value>
+	</data>
+	<data name="AccessDeniedEx">
+		<value>Cette erreur survient lorsque vous n'avez pas les privilèges nécessaires pour accéder au dossier demandé.</value>
+	</data>
+	<data name="ChangingRemoteFolder">
+		<value>Changement du dossier distant à</value>
+	</data>
+	<data name="ConfirmDelCon">
+		<value>Êtes-vous certain de vouloir supprimer cette connexion ?</value>
+	</data>
+	<data name="AbortConfirm">
+		<value>Êtes-vous certain de vouloir annuler l'opération FTP en cours ?</value>
+	</data>
+	<data name="EmptyEntryName">
+		<value>Vous devez entrer un nom pour cette connexion</value>
+	</data>
+	<data name="EmptyHostName">
+		<value>Vous devez entrer une adresse pour le serveur</value>
+	</data>
+	<data name="EmptyUsername">
+		<value>Vous devez entrer un nom d'usager à utiliser pour cette connexion</value>
+	</data>
+	<data name="InvalidPort">
+		<value>Le port doit être un entier de 0 à 65535. Le port FTP standard est 21.</value>
+	</data>
+	<data name="ConnectionNameExists">
+		<value>Une connexion portant ce nom existe déjà. Veuillez choisir un nom différent de manière à pouvoir différencier vos connexions.</value>
+	</data>
+	<data name="Connect">
+		<value>&amp;Connexion</value>
+	</data>
+	<data name="Disconnect">
+		<value>&amp;Déconnexion</value>
+	</data>
+	<data name="NotConnected">
+		<value>Aucune connexion active</value>
+	</data>
+	<data name="Connected">
+		<value>Connecté à</value>
+	</data>
+	<data name="BigFiles">
+		<value>Au moins un des fichiers que vous êtes sur le point de télécharger est plus grand que la limite (celle-ci peut être configurée dans Outils/Options). Attention: ce fichier peut être trop lourd pour les usagers qui accéderont votre site sans utiliser une connexion internet à haute-vitesse. Désirez-vous procéder quand-même ?</value>
+	</data>
+	<data name="DisconnectFailed">
+		<value>Erreur imprévue : la tentative de déconnexion a échouée. Veuillez essayer de nouveau.</value>
+	</data>
+	<data name="ConnectionFailed">
+		<value>La tentative de connexion a échouée</value>
+	</data>
+	<data name="RemoteListingFailed">
+		<value>Une erreur est survenue lors du téléchargement de la liste de fichiers distante.</value>
+	</data>
+	<data name="ChrDirFailed">
+		<value>Accès refusé : le dossier demandé n'est pas disponible.</value>
+	</data>
+	<data name="UploadFailed">
+		<value>Une erreur est survenue lors du téléchargement en amont du fichier</value>
+	</data>
+	<data name="DownloadFailed">
+		<value>Une erreur est survenue lors du téléchargement en aval du fichier</value>
+	</data>
+	<data name="MkDirFailed">
+		<value>La création du nouveau dossier à échouée. Ceci peut arriver si vous n'avez pas les privilèges nécessaires ou si un fichier ou dossier portant le même nom existe déjà.</value>
+	</data>
+	<data name="RenameFailed">
+		<value>La tentative de changement de nom a échouée. Ceci peut arriver si vous n'avez pas les privilèges nécessaires ou si un fichier ou dossier portant le même nom existe déjà.</value>
+	</data>
+	<data name="ConfirmDeleteSingleFile">
+		<value>Êtes-vous certain de vouloir supprimer ?</value>
+	</data>
+	<data name="ConfirmDeleteMultipleFiles">
+		<value>Vous êtes sur le point de supprimer plusieurs fichiers et/ou dossiers (ainsi que leur contenu). Êtes-vous certain de vouloir continuer ?</value>
+	</data>
+	<data name="Drive">
+		<value>Lecteur</value>
+	</data>
+	<data name="MyComputer">
+		<value>Ordinateur Local</value>
+	</data>
+	<data name="ConnectionList">
+		<value>Mes serveurs FTP</value>
+	</data>
+	<data name="DisconnectNow">
+		<value>Vous êtes sur le point de vous déconnecter de ce serveur FTP. Êtes-vous certain de vouloir continuer ?</value>
+	</data>
+	<data name="SiteUploadNbFiles">
+		<value>fichiers sont sur le point d'être téléchargés. Désirez vous continuer ?</value>
+	</data>
+	<data name="SiteUploadNoFiles">
+		<value>Aucun fichier n'a été modifié ou créé après cette date.</value>
+	</data>
+	<data name="NoSourceDir">
+		<value>Vous devez spécifier le dossier source (l'endroit où se trouve votre projet)</value>
+	</data>
+	<data name="NoConnection">
+		<value>Vous devez choisir une connexion cible où le site doit être envoyé</value>
+	</data>
+	<data name="Hours">
+		<value>heures(s)</value>
+	</data>
+	<data name="Minutes">
+		<value>minute(s)</value>
+	</data>
+	<data name="Seconds">
+		<value>seconde(s)</value>
+	</data>
+	<data name="ConnectionLost">
+		<value>La connexion au serveur FTP a été perdue!</value>
+	</data>
+	<data name="StartPageNotFound1">
+		<value>La page de départ n'a pas été trouvée dans le dossier source.</value>
+	</data>
+	<data name="StartPageNotFound2">
+		<value>Normalement, cette page doit être présente sur votre site pour qu'il soit accessible.</value>
+	</data>
+	<data name="StartPageNotFound3">
+		<value>Désirez-vous continuer quand-même ?</value>
+	</data>
+	<data name="TransferComplete">
+		<value>Transfert complété.</value>
+	</data>
+	<data name="NA" mimetype="">
+		<value>N/D</value>
+	</data>
+	<data name="KBS">
+		<value>Ko/s</value>
+	</data>
+	<data name="RES_BUYNOW">
+		<value>https://www.lmsoft.com/secure/OrderFTPKey_f.asp</value>
+	</data>
+	<data name="RES_TIMEBOMB_EXPIRED">
+		<value>La période d'essai est terminée.
+Vous pouvez vous procurer le logiciel par Internet à www.lmsoft.com .
+Une clé d'activation vous sera remise pour transformer votre démo en version complète.</value>
+	</data>
+	<data name="RES_APPNAME">
+		<value>FTP Site Manager</value>
+	</data>
+	<data name="RES_WARNING">
+		<value>Attention</value>
+	</data>
+	<data name="RES_ERT_REGISTER">
+		<value>Erreur de validation</value>
+	</data>
+	<data name="RES_ERM_REGINVALIDSERIAL">
+		<value>Le format du numéro de série est invalide.
+Assurez-vous que vous avez entré le numéro de série tel qu'il apparaît sur votre carte d'enregistrement.</value>
+	</data>
+	<data name="RES_ERM_REGINVALIDKEY">
+		<value>Le format de la clé d'activation est invalide.
+Assurez-vous que vous avez entré la clé d'activation telle qu'elle apparaît sur votre carte d'enregistrement.</value>
+	</data>
+	<data name="RES_ERM_REGNONAME">
+		<value>Le nom est obligatoire.</value>
+	</data>
+	<data name="RES_ERM_REGBADKEY">
+		<value>Le numéro de série et la clé d'activation n'ont pas pu être jumelés.
+Assurez-vous que vous les avez entrés tels qu'ils sont inscrits sur votre carte d'enregistrement.</value>
+	</data>
+	<data name="RES_ERM_REGENCRYPTERROR">
+		<value>Une erreur s'est produite lors de l'encryption de la licence. Veuillez essayer de nouveau.
+Si le problème persiste, contactez le support technique.</value>
+	</data>
+	<data name="RES_URLREGISTER">
+		<value>http://www.lmsoft.com/enregistrement</value>
+	</data>
+	<data name="RES_NOBATCHINFO">
+		<value>Le numéro de lot de cette version du logiciel n'a pas été trouvé.
+Impossible d'exécuter le logiciel.</value>
+	</data>
+	<data name="RES_SERIALKEY">
+		<value>Software\LMSoft\Install\FTP Site Manager\</value>
+	</data>
+	<data name="RES_EXECXUTE">
+		<value>Executer</value>
+	</data>
+	<data name="RES_VIDEOTRON">
+		<value>Vidéotron</value>
+	</data>
+	<data name="RES_USERNAME">
+		<value>Nom d'usager</value>
+	</data>
+	<data name="Aborting">
+		<value>Annulation...</value>
+	</data>
+	<data name="Stop">
+		<value>Arrêt</value>
+	</data>
+	<data name="deldirhiddenfile">
+		<value>Impossible de supprimer le dossier. Ceci peut être causé par la présence de fichier cachés ou d'un manque de privilèges.</value>
+	</data>
+	<data name="open">
+		<value>Ouvrir</value>
+	</data>
+	<data name="openwith">
+		<value>Ouvrir Avec ...</value>
+	</data>
+	<data name="edit">
+		<value>Modifier</value>
+	</data>
+	<data name="play">
+		<value>Jouer</value>
+	</data>
+	<data name="print">
+		<value>Imprimer</value>
+	</data>
+	<data name="preview">
+		<value>Aperçu</value>
+	</data>
+	<data name="FileFolder">
+		<value>Dossier</value>
+	</data>
+	<data name="UnknownExtension">
+		<value>Fichier ZZZ</value>
+	</data>
+	<data name="File">
+		<value>Fichier</value>
+	</data>
+	<data name="SystemFolder">
+		<value>Dossier système</value>
+	</data>
+	<data name="KB">
+		<value>Ko</value>
+	</data>
+	<data name="explore">
+		<value>Explorer</value>
+	</data>
+	<data name="gotoPrompt">
+		<value>Entrez le nom du dossier où vous désirez aller :</value>
+	</data>
+	<data name="gotoTitle">
+		<value>Changement de dossier</value>
+	</data>
+	<data name="branchError">
+		<value>Une erreur est survenue lors du téléchargement du contenu du dossier</value>
+	</data>
+	<data name="remoteDeleteFailure">
+		<value>Une erreur est survenue lors de la supression de</value>
+	</data>
+	<data name="editnotepad">
+		<value>Ouvrir (bloc-note)</value>
+	</data>
+	<data name="NoDestDir">
+		<value>Vous devez sélectionner le dossier de destination pour les fichiers du site.</value>
+	</data>
+	<data name="CDROM">
+		<value>Lecteur cédérom</value>
+	</data>
+	<data name="HARDDISK">
+		<value>Disque Rigide</value>
+	</data>
+	<data name="NETWORKDRIVE2">
+		<value>Lecteur réseau</value>
+	</data>
+	<data name="REMOVABLEDISK">
+		<value>Média amovible</value>
+	</data>
+	<data name="UNKNOWN">
+		<value>Type de média inconnu</value>
+	</data>
+	<data name="RAMDRIVE">
+		<value>Lecteur mémoire (Ram Drive)</value>
+	</data>
+	<data name="HELPFILE">
+		<value>aide.hlp</value>
+	</data>
+	<data name="uploadSiteDone">
+		<value>La mise à jour du site a été effectuée avec succès !</value>
+	</data>
+	<data name="fileExists">
+		<value>Un fichier du même nom existe déjà.</value>
+	</data>
+	<data name="NewFolder">
+		<value>Nouveau dossier</value>
+	</data>
+	<data name="OverwriteLocal">
+		<value>Choississez une action pour le fichier suivant :</value>
+	</data>
+	<data name="InvalidSourceDir">
+		<value>Le dossier source spécifié est introuvable sur votre système. Veuillez en choisir un qui existe.</value>
+	</data>
+	<data name="RemoteDirMustExist">
+		<value>Le dossier distant n'a pas été trouvé sur le serveur. L'opération est annulée.</value>
+	</data>
+	<data name="ServerMsg">
+		<value>Le message suivant a été retourné par le serveur :</value>
+	</data>
+	<data name="ExceptionMsg">
+		<value>L'erreur suivante est survenue :</value>
+	</data>
+	<data name="Recon">
+		<value>Pour pouvoir réessayer les items en erreur la connexion au serveur doit être rétablie. Désirez-vous rétablir la connexion ?</value>
+	</data>
+	<data name="FtpCopyDirWarning">
+		<value>L'utilitaire LMSOFT FTP a été détecté sur votre poste de travail et sa connexion a été importée.</value>
+	</data>
+	<data name="FtpCopyDirWarningProxy">
+		<value>Les informations concernant le pare-feu n'ont pas été activées.</value>
+	</data>
+	<data name="XCeedMsg_270336">
+		<value>Code de succès de base pour Xceed FTP Library</value>
+	</data>
+	<data name="XCeedMsg_270337">
+		<value>La tâche en arrière plan a été initiée avec succès.</value>
+	</data>
+	<data name="XCeedMsg_270338">
+		<value>Certains fichiers ont été ignorés à cause d'erreurs.</value>
+	</data>
+	<data name="XCeedMsg_-2147213312">
+		<value>Code d'erreur de base pour Xceed FTP Library</value>
+	</data>
+	<data name="XCeedMsg_-2147213311">
+		<value>L'application n'est pas connecté à un serveur FTP.</value>
+	</data>
+	<data name="XCeedMsg_-2147213310">
+		<value>L'application est déjà connecté à un serveur FTP.</value>
+	</data>
+	<data name="XCeedMsg_-2147213309">
+		<value>L'application est en cours d'opération.</value>
+	</data>
+	<data name="XCeedMsg_-2147213308">
+		<value>Une erreur s'est produite lors de l'envoi d'une commande au serveur FTP.</value>
+	</data>
+	<data name="XCeedMsg_-2147213307">
+		<value>Une erreur s'est produite lors de la reception d'un message du serveur FTP.</value>
+	</data>
+	<data name="XCeedMsg_-2147213306">
+		<value>Le serveur FTP a envoyé un message invalide.</value>
+	</data>
+	<data name="XCeedMsg_-2147213305">
+		<value>Le serveur FTP a retourné un message inattendu à une commande.</value>
+	</data>
+	<data name="XCeedMsg_-2147213304">
+		<value>Le serveur FTP ferme.</value>
+	</data>
+	<data name="XCeedMsg_-2147213303">
+		<value>Un point de connexion TCP n'a pu être créé.</value>
+	</data>
+	<data name="XCeedMsg_-2147213302">
+		<value>La connexion aux données n'a pu être établie.</value>
+	</data>
+	<data name="XCeedMsg_-2147213301">
+		<value>Les données n'ont pu être tranférées à la connexion.</value>
+	</data>
+	<data name="XCeedMsg_-2147213300">
+		<value>Le transfert a été interrompu par le serveur FTP.</value>
+	</data>
+	<data name="XCeedMsg_-2147213299">
+		<value>Le fichier distant n'est pas disponible.</value>
+	</data>
+	<data name="XCeedMsg_-2147213298">
+		<value>Il manque de place sur le serveur pour stocker le fichier.</value>
+	</data>
+	<data name="XCeedMsg_-2147213297">
+		<value>Le serveur FTP n'a pas accepté une commande pour une raison inconnue.</value>
+	</data>
+	<data name="XCeedMsg_-2147213296">
+		<value>Le serveur FTP n'accepte pas une ou des commandes requises pour cette opération.</value>
+	</data>
+	<data name="XCeedMsg_-2147213295">
+		<value>Un compte est requis pour cette opération.</value>
+	</data>
+	<data name="XCeedMsg_-2147213294">
+		<value>Le nom de fichier n'est pas permis sur le serveur FTP.</value>
+	</data>
+	<data name="XCeedMsg_-2147213293">
+		<value>Le fichier distant n'a pu être ouvert par le serveur FTP.</value>
+	</data>
+	<data name="XCeedMsg_-2147213292">
+		<value>L'adressse n'a pas été reconnue comme une adresse IP ou d'hôte valide.</value>
+	</data>
+	<data name="XCeedMsg_-2147213291">
+		<value>Pas de serveur FTP trouvé à l'adresse fournie.</value>
+	</data>
+	<data name="XCeedMsg_-2147213290">
+		<value>Le nom d'usager a été rejeté par le serveur FTP.</value>
+	</data>
+	<data name="XCeedMsg_-2147213289">
+		<value>Le mot de passe a été rejeté par le serveur FTP.</value>
+	</data>
+	<data name="XCeedMsg_-2147213288">
+		<value>La connexion au serveur FTP a été interrompue abruptement.</value>
+	</data>
+	<data name="XCeedMsg_-2147213287">
+		<value>Le fichier distant n'a pu être reçu du serveur FTP.</value>
+	</data>
+	<data name="XCeedMsg_-2147213286">
+		<value>Le fichier a été manuellement exclu de la liste des fichiers pairés.</value>
+	</data>
+	<data name="XCeedMsg_-2147213285">
+		<value>Impossible d'ouvrir le fichier local.</value>
+	</data>
+	<data name="XCeedMsg_-2147213284">
+		<value>Le fichier local n'a pu être envoyé au serveur FTP.</value>
+	</data>
+	<data name="XCeedMsg_-2147213283">
+		<value>L'état actuel empêche l'exécution des commandes.</value>
+	</data>
+	<data name="XCeedMsg_-2147213282">
+		<value>L'opération a été interrompue.</value>
+	</data>
+	<data name="XCeedMsg_-2147213281">
+		<value>Le compte fourni a été rejeté par le serveur FTP.</value>
+	</data>
+	<data name="XCeedMsg_-2147213280">
+		<value>L'adressse locale n'a pas été reconnue comme une adresse IP ou d'hôte valide.</value>
+	</data>
+	<data name="XCeedMsg_-2147213279">
+		<value>L'adressse de pare-feu n'a pas été reconnue comme une adresse IP ou d'hôte valide.</value>
+	</data>
+	<data name="XCeedMsg_-2147213278">
+		<value>La commande de pare-feu n'a pu être envoyée au serveur de pare-feu.</value>
+	</data>
+	<data name="XCeedMsg_-2147213277">
+		<value>La réponse du pre-feu n'a pas été reçue.</value>
+	</data>
+	<data name="XCeedMsg_-2147213276">
+		<value>Le pare-feu a rejeté la demande de connexion.</value>
+	</data>
+	<data name="XCeedMsg_-2147213275">
+		<value>La connexion n'a pu être établie ave le serveur pare-feu.</value>
+	</data>
+	<data name="XCeedMsg_-2147213274">
+		<value>Le pare-feu a rejeté le nom d'usager ou le mot de passe.</value>
+	</data>
+	<data name="XCeedMsg_-2147213273">
+		<value>Le pare-feu a retouré une réponses inattendue à une commande pare-feu.</value>
+	</data>
+	<data name="XCeedMsg_-2147213272">
+		<value>La clé requise pour utiliser Xceed FTP Library n'a pas été trouvée ou est invalide.</value>
+	</data>
+	<data name="XCeedMsg_-2147213271">
+		<value>Erreur interne du pare-feu empêchant l'exécution normale d'une commande.</value>
+	</data>
+	<data name="XCeedMsg_-2147213270">
+		<value>Le pare-feu n'accepte pas une composante d'une commande.</value>
+	</data>
+	<data name="XCeedMsg_-2147213269">
+		<value>Le pare-feu a répondu avec une commande non reconnue.</value>
+	</data>
+</root>

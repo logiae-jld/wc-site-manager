@@ -1,0 +1,58 @@
+import "C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\um\prsht.idl";
+import "C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\um\MsHTML.idl";
+import "C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\um\dimm.idl";
+import "C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\um\dispex.idl";
+import "C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\shared\dxgitype.idl";
+import "C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\shared\dxgicommon.idl";
+import "C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\shared\dxgiformat.idl";
+import "C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\um\MsHtmHst.idl";
+import "C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\um\docobj.idl";
+import "C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\um\ExDisp.idl";
+import "C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\um\ObjSafe.idl";
+import "C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\um\shobjidl.idl";
+import "C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\um\propsys.idl";
+import "C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\um\StructuredQueryCondition.idl";
+import "C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\um\ObjectArray.idl";
+import "C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\um\shobjidl_core.idl";
+import "C:\Program Files (x86)\Windows Kits\10\Include\10.0.22621.0\um\shldisp.idl";
+
+[
+	object,
+	uuid(F30B823A-6751-4a29-94B2-48997DCFD4B2),
+	dual,
+	helpstring("ILMSystem Interface"),
+	pointer_default(unique)
+] 
+#line 14 "d:\\prog\\ftp-site-manager-3\\lmftputilwrp\\lmsystem.h"
+interface ILMSystem : IDispatch {
+#line 16 "d:\\prog\\ftp-site-manager-3\\lmftputilwrp\\lmsystem.h"
+	[id(1),helpstring("method Browse")] HRESULT  Browse([in] VARIANT *VarHWND, [out] BSTR *bstrPath);
+	[id(2),helpstring("method GetIconFromFilename")] HRESULT  GetIconFromFilename([in] BSTR bstrFilename, [in] BOOL large, [out] LONG *phBitmap, [out] BSTR *bstrDisplayName);
+	[id(3),helpstring("method GetIconFromCLSID")] HRESULT  GetIconFromCLSID([in] LONG clsid, [in] BOOL large, [out] LONG *phBitmap, [out] BSTR *bstrDisplayName);
+	[id(4),helpstring("method DeleteBitmap")] HRESULT  DeleteBitmap([in] LONG phBitmap);
+	[id(5),helpstring("method GetIconFromName")] HRESULT  GetIconFromName([in] BSTR bstrName, [in] BOOL large, [out] LONG *phBitmap);
+	[id(6),helpstring("method ShellExecute")] HRESULT  ShellExecuteA([in] BSTR bstrVerb, [in] BSTR bstrFilename, [out,retval] LONG *lRet);
+	[id(7),helpstring("method GetDisplayNameFromFilename")] HRESULT  GetDisplayNameFromFilename([in] BSTR bstrFilename, [out] BSTR *bstrDisplayName);
+	[id(8),helpstring("method WinHelp")] HRESULT  WinHelpA([in] VARIANT *VarHWND, [in] BSTR HelpFilename, [in] LONG topic);
+	[id(9),helpstring("method LnkResolve")] HRESULT  LnkResolve([in] VARIANT *VarHWND, [in] BSTR bstrFilename, [out] BSTR *bstrPathOut);
+};
+
+
+[ version(1.0), uuid(c0051901-1a53-4f6a-8f8b-c28bc27b2b1e), helpstring("LMFTPUtilWRP 2.0 Type Library") ]
+library LMFTPUtilWRP
+{
+	importlib("stdole2.tlb");
+	importlib("olepro32.dll");
+
+	[
+		version(1.0),
+		uuid(06FE8DE7-2E16-4ba6-B4D3-DF2233850DC8),
+		helpstring("LMSystem Class")
+	] 
+#line 39 "d:\\prog\\ftp-site-manager-3\\lmftputilwrp\\lmsystem.h"
+	coclass CLMSystem {
+		interface ILMSystem;
+	};
+
+}
+

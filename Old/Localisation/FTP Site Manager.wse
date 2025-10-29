@@ -1,0 +1,1058 @@
+Document Type: WSE
+item: Global
+  Version=8.0
+  Title=FTP Site Manager
+  Title French=FTP Site Manager
+  Title German=FTP Site Manager
+  Title Spanish=FTP Site Manager
+  Title Italian=FTP Site Manager
+  Title Dutch=FTP Site Manager
+  Flags=00000100
+  Languages=65 0 0 66 0 0 0 0 0 0 0 0 0 0 0 0
+  Default Language=3
+  Copy Default=1
+  Japanese Font Name=MS Gothic
+  Japanese Font Size=10
+  Dialogs Directory=C:\Program Files\Wise InstallMaster 8.0\DIALOGS\Template\Jazzy
+  Start Gradient=40 16 78
+  End Gradient=220 209 245
+  Windows Flags=00000100000100100011110000010110
+  Log Pathname=%MAINDIR%\INSTALL.LOG
+  Message Font=MS Sans Serif
+  Font Size=8
+  Pages Modified=00000001001000000000000000000100
+  Extra Pages=00000000000000000000000000110000
+  Disk Filename=SETUP
+  Patch Flags=0000000000000001
+  Patch Threshold=85
+  Patch Memory=4000
+  EXE Filename=%_SRCDIR_%\FTPSiteManagerTrial.exe
+  Step View=&Properties
+  Variable Name1=_SYS_
+  Variable Default1=C:\WINDOWS\SYSTEM
+  Variable Flags1=00001000
+  Variable Name2=_ODBC16_
+  Variable Default2=C:\WINDOWS\SYSTEM
+  Variable Flags2=00001000
+  Variable Name3=_ODBC32_
+  Variable Default3=C:\PROGRA~1\WISEIN~1.0\Runtime\ODBC30
+  Variable Flags3=00001000
+  Variable Name4=_WISE_
+  Variable Default4=C:\Program Files\Wise InstallMaster 8.0
+  Variable Flags4=00001000
+  Variable Name5=_VER_
+  Variable Description5=Version number
+  Variable Default5=1
+  Variable Name6=_SUBV_
+  Variable Description6=Sub-version number
+  Variable Default6=0
+  Variable Name7=_SRCDIR_
+  Variable Default7=D:\Master\FTP Site Manager
+end
+item: Find File in Path
+  Variable=NETINSTALLED
+  Pathname List=mscoree.dll
+  Default=NOTFOUND
+  Search Directories=%SYS32%
+  Description=Searching for an installation of Microsoft .NET Framework.
+  Description French=Recherche d'une installation du Framework .NET de Microsoft
+  Description Dutch=Recherche d'une installation du Framework .NET de Microsoft
+end
+item: If/While Statement
+  Variable=NETINSTALLED
+  Value=NOTFOUND
+end
+item: Display Message
+  Title=Installation
+  Title French=Installation
+  Title German=Installation
+  Title Spanish=Installation
+  Title Italian=Installation
+  Title Dutch=Installation
+  Text=Microsoft .NET Framework Redistributable  must be installed prior to installing FTP Site Manager.
+  Text=
+  Text=After .NET Framework Redistributable has been installed, you will need to restart the installation.
+  Text=
+  Text French=Il faut installer le Framework .NET Redistribuable de Microsoft avant d'installer FTP Site Manager.
+  Text French=
+  Text French=Une fois l'installation du Framework .NET Redistribuable de Microsoft complétée, relancer l'installation de FTP Site Manager.
+  Text German=Il faut installer le Framework .NET Redistribuable de Microsoft avant d'installer FTP Site Manager.
+  Text German=
+  Text German=Une fois l'installation du Framework .NET Redistribuable de Microsoft complétée, relancer l'installation de Web-FTP 1.
+  Text Spanish=Il faut installer le Framework .NET Redistribuable de Microsoft avant d'installer FTP Site Manager.
+  Text Spanish=
+  Text Spanish=Une fois l'installation du Framework .NET Redistribuable de Microsoft complétée, relancer l'installation de Web-FTP 1.
+  Text Italian=Il faut installer le Framework .NET Redistribuable de Microsoft avant d'installer FTP Site Manager.
+  Text Italian=
+  Text Italian=Une fois l'installation du Framework .NET Redistribuable de Microsoft complétée, relancer l'installation de Web-FTP 1.
+  Text Dutch=Il faut installer le Framework .NET Redistribuable de Microsoft avant d'installer FTP Site Manager.
+  Text Dutch=
+  Text Dutch=Une fois l'installation du Framework .NET Redistribuable de Microsoft complétée, relancer l'installation de Web-FTP 1.
+end
+item: If/While Statement
+  Variable=LANG
+  Value=Français
+end
+item: Execute Program
+  Pathname=http://www.microsoft.com/downloads/details.aspx?displaylang=fr&FamilyID=262D25E3-F589-4842-8157-034D1E7CF3A3
+end
+item: Else Statement
+end
+item: Execute Program
+  Pathname=http://www.microsoft.com/downloads/details.aspx?FamilyId=262D25E3-F589-4842-8157-034D1E7CF3A3&displaylang=en
+end
+item: End Block
+end
+item: Exit Installation
+end
+item: End Block
+end
+item: Remark
+end
+item: Open/Close INSTALL.LOG
+  Flags=00000001
+end
+item: Check if File/Dir Exists
+  Pathname=%SYS%
+  Flags=10000100
+end
+item: Set Variable
+  Variable=SYS
+  Value=%WIN%
+end
+item: End Block
+end
+item: Remark
+end
+item: Remark
+  Text=Initialisation des variables
+end
+item: Set Variable
+  Variable=VERSION
+  Value=FTP Site Manager
+end
+item: Set Variable
+  Variable=APPTITLE
+  Value=%VERSION%
+end
+item: Set Variable
+  Variable=EXENAME
+  Value=FTPSiteManager.exe
+end
+item: Set Variable
+  Variable=ININAME
+  Value=Tools.ini
+end
+item: Set Variable
+  Variable=INIREG
+  Value=.DEFAULT\Software\LMSOFT\%VERSION%
+end
+item: Set Variable
+  Variable=INIREG2
+  Value=Software\LMSOFT\%VERSION%
+end
+item: Set Variable
+  Variable=INIVALUE
+end
+item: Set Variable
+  Variable=ININO
+  Value=0
+end
+item: Set Variable
+  Variable=GROUP
+  Value=LMSOFT %VERSION%
+  Flags=10000000
+end
+item: Set Variable
+  Variable=DISABLED
+  Value=!
+end
+item: Set Variable
+  Variable=MAINDIR
+  Value=LMSOFT %VERSION%
+end
+item: Set Variable
+  Variable=TEMPLATES_SAVE
+end
+item: Set Variable
+  Variable=PUB_SAVE
+end
+item: Set Variable
+  Variable=TMPLPUB
+  Value=ABC
+end
+item: Set Variable
+  Variable=TMPLPUB_SAVE
+end
+item: Set Variable
+  Variable=CANCEL
+  Value=FALSE
+end
+item: Set Variable
+  Variable=INSTALLED
+  Value=NOTFOUND
+end
+item: Set Variable
+  Variable=DRIVERS
+  Value=A
+end
+item: Set Variable
+  Variable=DRV_SAVE
+end
+item: Set Variable
+  Variable=RESTART
+end
+item: Set Variable
+  Variable=DEMO_INST
+  Value=B
+end
+item: Set Variable
+  Variable=REGIST_INST
+  Value=B
+end
+item: Set Variable
+  Variable=INST_TYPE
+  Value=DEMO_INST
+end
+item: Set Variable
+  Variable=SERIAL_NO
+end
+item: Set Variable
+  Variable=ACTIV_KEY
+end
+item: Set Variable
+  Variable=KEYVALID
+  Value=0
+end
+item: Set Variable
+  Variable=USER_NAME
+end
+item: Set Variable
+  Variable=COMPANY_NAME
+end
+item: Set Variable
+  Variable=BATCHNUM
+  Value=0000
+end
+item: Set Variable
+  Variable=UPGRADE
+  Value=0
+end
+item: Set Variable
+  Variable=REGPATH
+  Value=Software\LMSoft\Install\FTP Site Manager\
+end
+item: Remark
+end
+item: Remark
+  Text=Vérification des capacités systèmes
+end
+item: Check Configuration
+  Message=Your graphic card cannot display more than 16 colors. Therefore your publications could be less attractive.
+  Message French=Votre carte graphique ne peut afficher plus de 16 couleurs, ce qui reduira l'attrait de vos publications.
+  Message Dutch=Votre carte graphique ne peut afficher plus de 16 couleurs, ce qui reduira l'attrait de vos publications.
+  Title=Low Graphical Capacity
+  Title French=Capacité graphique réduites!
+  Title Dutch=Capacité graphique réduites!
+  Flags=00000001
+end
+item: Check Configuration
+  Message=A VGA card is the minimum requirement to allow LMSOFT Web-FTP to be executed. The installation procedure will abort.
+  Message French=Une carte VGA est la configuration graphique minimum pour que LMSOFT Web-FTP puisse être exécuté. La procédure d'installation est annulée.
+  Message Dutch=Une carte VGA est la configuration graphique minimum pour que LMSOFT Web-FTP puisse être exécuté. La procédure d'installation est annulée.
+  Title=Unsufficient Graphic Capacity
+  Title French=Capacité graphique insuffisante!
+  Title Dutch=Capacité graphique insuffisante!
+  Flags=01000010
+end
+item: Check Configuration
+  Message=LMSOFT Web-FTP needs at least 4 Mb of memory or more to be executed. The installation procedure will abort.
+  Message French=LMSOFT Web-FTP requière 4 Mo de mémoire vive ou plus pour fonctionner. La procédure d'installation est annulée.
+  Message Dutch=LMSOFT Web-FTP requière 4 Mo de mémoire vive ou plus pour fonctionner. La procédure d'installation est annulée.
+  Title=Insufficent Memory
+  Title French=Mémoire insuffisante!
+  Title Dutch=Mémoire insuffisante!
+  Flags=01010000
+end
+item: Check Configuration
+  Flags=10111011
+end
+item: Get Registry Key Value
+  Variable=COMMON
+  Key=SOFTWARE\Microsoft\Windows\CurrentVersion
+  Default=C:\Program Files\Common Files
+  Value Name=CommonFilesDir
+  Flags=00000100
+end
+item: Get Registry Key Value
+  Variable=PROGRAM_FILES
+  Key=SOFTWARE\Microsoft\Windows\CurrentVersion
+  Default=C:\Program Files
+  Value Name=ProgramFilesDir
+  Flags=00000100
+end
+item: Set Variable
+  Variable=MAINDIR
+  Value=%PROGRAM_FILES%\%MAINDIR%
+end
+item: Set Variable
+  Variable=EXPLORER
+  Value=1
+end
+item: Else Statement
+end
+item: Set Variable
+  Variable=MAINDIR
+  Value=C:\%MAINDIR%
+end
+item: End Block
+end
+item: Remark
+end
+item: Check Configuration
+  Flags=10100000
+end
+item: Get Registry Key Value
+  Variable=USER_NAME
+  Key=SOFTWARE\Microsoft\Windows NT\CurrentVersion
+  Value Name=RegisteredOwner
+  Flags=00000100
+end
+item: Get Registry Key Value
+  Variable=COMPANY_NAME
+  Key=SOFTWARE\Microsoft\Windows NT\CurrentVersion
+  Value Name=RegisteredOrganization
+  Flags=00000100
+end
+item: Else Statement
+end
+item: Get Registry Key Value
+  Variable=USER_NAME
+  Key=SOFTWARE\Microsoft\Windows\CurrentVersion
+  Value Name=RegisteredOwner
+  Flags=00000100
+end
+item: Get Registry Key Value
+  Variable=COMPANY_NAME
+  Key=SOFTWARE\Microsoft\Windows\CurrentVersion
+  Value Name=RegisteredOrganization
+  Flags=00000100
+end
+item: End Block
+end
+item: Remark
+end
+item: Wizard Block
+  Direction Variable=DIRECTION
+  Display Variable=DISPLAY
+  X Position=9
+  Y Position=10
+  Filler Color=8421440
+  Flags=00000011
+end
+item: Custom Dialog Set
+  Name=Welcome
+  Display Variable=DISPLAY
+  item: Dialog
+    Title=%APPTITLE% Installation
+    Title French=Installation de %APPTITLE%
+    Title Dutch=Installation de %APPTITLE%
+    Title German=Installation von %APPTITLE%
+    Title Spanish=Instalación de %APPTITLE%
+    Title Italian=Installazione di %APPTITLE%
+    Width=280
+    Height=224
+    Font Name=Helv
+    Font Size=8
+    item: Static
+      Rectangle=85 10 257 44
+      Create Flags=01010000000000000000000000000000
+      Flags=0000000000000001
+      Name=Times New Roman
+      Font Style=-24 0 0 0 700 255 0 0 0 3 2 1 18
+      Text=Welcome!
+      Text French=Bienvenue !
+      Text German=Willkommen!
+      Text Spanish=¡Bienvenido!
+      Text Italian=Benvenuti!
+      Text Dutch=Bienvenue !
+    end
+    item: Push Button
+      Rectangle=150 187 195 202
+      Variable=DIRECTION
+      Value=N
+      Create Flags=01010000000000010000000000000001
+      Text=&Next >
+      Text French=&Suite >
+      Text German=&Weiter >
+      Text Spanish=&Siguiente >
+      Text Italian=&Avanti >
+      Text Dutch=&Suite >
+    end
+    item: Push Button
+      Rectangle=204 187 249 202
+      Variable=CANCEL
+      Value=TRUE
+      Action=3
+      Create Flags=01010000000000010000000000000000
+      Text=&Exit Setup
+      Text French=&Annuler
+      Text German=&Abbrechen
+      Text Spanish=&Cancelar
+      Text Italian=&Annulla
+      Text Dutch=&Annuler
+    end
+    item: Static
+      Rectangle=85 45 258 134
+      Create Flags=01010000000000000000000000000000
+      Text=This installation program will install
+      Text=%APPTITLE%
+      Text=
+      Text=Press the Next button to start the installation. You can press the Exit Setup button now if you do not want to install %APPTITLE% at this time.
+      Text French=Ce programme d'installation va installer
+      Text French=%APPTITLE%.
+      Text French=
+      Text French=Cliquez sur le bouton Suite pour démarrer l'installation. Vous pouvez cliquer sur le bouton Annuler si vous ne voulez pas installer %APPTITLE% tout de suite.
+      Text German=Mit diesem Installationsprogramm wird %APPTITLE% installiert.
+      Text German=
+      Text German=Klicken Sie auf "Weiter", um mit der Installation zu beginnen. Klicken Sie auf "Abbrechen", um die Installation von %APPTITLE% abzubrechen.
+      Text Spanish=Este programa de instalación instalará %APPTITLE%.
+      Text Spanish=
+      Text Spanish=Presione el botón Siguiente para iniciar la instalación. Puede presionar el botón Salir de instalación si no desea instalar %APPTITLE% en este momento.
+      Text Italian=Questo programma installerà %APPTITLE%.
+      Text Italian=
+      Text Italian=Per avvviare l'installazione premere il pulsante Avanti. Se non si desidera installare %APPTITLE% ora, premere il pulsante Esci dall'installazione.
+      Text Dutch=%APPTITLE%.
+      Text Dutch=
+      Text Dutch=Cliquez sur le bouton Suite pour démarrer l'installation. Vous pouvez cliquer sur le bouton Annuler si vous ne voulez pas installer %APPTITLE% tout de suite.
+    end
+    item: Static
+      Rectangle=8 180 270 181
+      Action=3
+      Create Flags=01010000000000000000000000000111
+    end
+    item: Static
+      Rectangle=10 10 78 170
+      Action=2
+      Create Flags=01010000000000000000000000001011
+      Pathname=D:\Prog\FTP Site Manager\Icones\ftpinstall.bmp
+      Pathname French=D:\Prog\FTP Site Manager\Icones\ftpinstall.bmp
+      Pathname Dutch=D:\Prog\FTP Site Manager\Icones\ftpinstall.bmp
+      Pathname German=D:\Prog\Inststuff\BMP\Welcome Web Creator Mindscape.BMP
+    end
+  end
+end
+item: End Block
+end
+item: Check Configuration
+  Flags=10011111
+end
+item: Display Message
+  Title=Windows NT Installation
+  Title French=Installation sous Windows NT
+  Title Dutch=Installation sous Windows NT
+  Title German=Installation sous Windows NT
+  Title Spanish=Installation sous Windows NT
+  Title Italian=Installation sous Windows NT
+  Title Dutch=Installation sous Windows NT
+  Text=We strongly recomand that you install %APPTITLE% from within an administrator account.
+  Text French=Comme vous n'avez pas un compte administrateur, %APPTITLE% ne pourra pas être accessible par les autres utilisateurs de cet ordinateur.
+  Text German=Comme vous n'avez pas un compte administrateur, %APPTITLE% ne pourra pas être accessible par les autres utilisateurs de cet ordinateur.
+  Text Spanish=Comme vous n'avez pas un compte administrateur, %APPTITLE% ne pourra pas être accessible par les autres utilisateurs de cet ordinateur.
+  Text Italian=Comme vous n'avez pas un compte administrateur, %APPTITLE% ne pourra pas être accessible par les autres utilisateurs de cet ordinateur.
+  Text Dutch=Comme vous n'avez pas un compte administrateur, %APPTITLE% ne pourra pas être accessible par les autres utilisateurs de cet ordinateur.
+  Flags=00001000
+end
+item: Set Variable
+  Variable=INIREG
+  Value=Software\LMSOFT\%VERSION%
+end
+item: End Block
+end
+item: Remark
+end
+item: Wizard Block
+  Direction Variable=DIRECTION
+  Display Variable=DISPLAY
+  X Position=0
+  Y Position=0
+  Filler Color=0
+  Dialog=Installation Type
+  Dialog=Registering Procedure
+  Variable=
+  Variable=INST_TYPE
+  Value=
+  Value=%DEMO_INST%
+  Compare=0
+  Compare=0
+end
+item: Custom Dialog Set
+  Name=Select Destination Directory
+  Display Variable=DISPLAY
+  item: Dialog
+    Title=%APPTITLE% Installation
+    Title French=Destination de %APPTITLE%
+    Title German=Installation von %APPTITLE%
+    Title Spanish=Instalación de %APPTITLE%
+    Title Italian=Installazione di %APPTITLE%
+    Title Dutch=Destination de %APPTITLE%
+    Width=271
+    Height=224
+    Font Name=Helv
+    Font Size=8
+    item: Push Button
+      Rectangle=150 187 195 202
+      Variable=DIRECTION
+      Value=N
+      Create Flags=01010000000000010000000000000001
+      Text=&Next >
+      Text French=&Suite >
+      Text German=&Weiter >
+      Text Spanish=&Siguiente >
+      Text Italian=&Avanti >
+      Text Dutch=&Suite >
+    end
+    item: Push Button
+      Rectangle=211 187 256 202
+      Variable=CANCEL
+      Value=TRUE
+      Action=3
+      Create Flags=01010000000000010000000000000000
+      Text=&Cancel
+      Text French=&Annuler
+      Text German=&Abbrechen
+      Text Spanish=&Cancelar
+      Text Italian=&Annulla
+      Text Dutch=&Annuler
+    end
+    item: Static
+      Rectangle=8 180 270 181
+      Action=3
+      Create Flags=01010000000000000000000000000111
+    end
+    item: Static
+      Rectangle=85 10 257 44
+      Create Flags=01010000000000000000000000000000
+      Flags=0000000000000001
+      Name=Times New Roman
+      Font Style=-24 0 0 0 700 255 0 0 0 3 2 1 18
+      Text=Select Destination Directory
+      Text French=Sélection du dossier de destination
+      Text German=Zielverzeichnis wählen
+      Text Spanish=Seleccione el directorio de destino
+      Text Italian=Selezionare Directory di destinazione
+      Text Dutch=Sélection du dossier de destination
+    end
+    item: Static
+      Rectangle=85 54 255 94
+      Create Flags=01010000000000000000000000000000
+      Text=Please select the folder where %APPTITLE% files are to be installed.
+      Text French=Veuillez sélectionner le dossier dans lequel les fichiers %APPTITLE% doivent être installés.
+      Text German=Geben Sie an, in welchem Verzeichnis die %APPTITLE%-Dateien installiert werden sollen.
+      Text Spanish=Por favor seleccione el directorio donde desee instalar los archivos de %APPTITLE%.
+      Text Italian=Selezionare la folder dove verranno installati i file %APPTITLE%.
+      Text Dutch=Veuillez sélectionner le dossier dans lequel les fichiers %APPTITLE% doivent être installés.
+    end
+    item: Static
+      Rectangle=85 98 257 138
+      Action=1
+      Create Flags=01010000000000000000000000000111
+    end
+    item: Push Button
+      Rectangle=208 106 253 121
+      Variable=MAINDIR_SAVE
+      Value=%MAINDIR%
+      Destination Dialog=1
+      Action=2
+      Create Flags=01010000000000010000000000000000
+      Text=Browse
+      Text French=Parcourir
+      Text German=Durchsuchen
+      Text Spanish=Buscar
+      Text Italian=Sfoglie
+      Text Dutch=Parcourir
+    end
+    item: Static
+      Rectangle=90 106 206 134
+      Create Flags=01010000000000000000000000000000
+      Text=%MAINDIR%
+      Text French=%MAINDIR%
+      Text German=%MAINDIR%
+      Text Spanish=%MAINDIR%
+      Text Italian=%MAINDIR%
+      Text Dutch=%MAINDIR%
+    end
+    item: Static
+      Rectangle=10 10 79 171
+      Action=2
+      Create Flags=01010000000000000000000000001011
+      Pathname=d:\prog\Inststuff\bmp\SelDir.BMP 
+      Pathname French=d:\prog\Inststuff\bmp\SelDir.BMP
+      Pathname Dutch=d:\prog\Inststuff\bmp\SelDir.BMP
+    end
+  end
+  item: Dialog
+    Title=Select Destination Folder
+    Title French=Sélectionner le dossier de destination
+    Title German=Zielverzeichnis wählen
+    Title Spanish=Seleccione el directorio de destino
+    Title Italian=Selezionare folder di destinazione
+    Title Dutch=Sélectionner le dossier de destination
+    Width=221
+    Height=173
+    Font Name=Helv
+    Font Size=8
+    item: Listbox
+      Rectangle=5 5 163 149
+      Variable=MAINDIR
+      Create Flags=01010000100000010000000101000000
+      Flags=0000010000100010
+      Text=%MAINDIR%
+      Text French=%MAINDIR%
+      Text German=%MAINDIR%
+      Text Spanish=%MAINDIR%
+      Text Italian=%MAINDIR%
+      Text Dutch=%MAINDIR%
+    end
+    item: Push Button
+      Rectangle=167 6 212 21
+      Create Flags=01010000000000010000000000000001
+      Text=OK
+      Text French=OK
+      Text German=OK
+      Text Spanish=Aceptar
+      Text Italian=OK
+      Text Dutch=OK
+    end
+    item: Push Button
+      Rectangle=167 25 212 40
+      Variable=MAINDIR
+      Value=%MAINDIR_SAVE%
+      Create Flags=01010000000000010000000000000000
+      Flags=0000000000000001
+      Text=Cancel
+      Text French=Annuler
+      Text German=Abbrechen
+      Text Spanish=Cancelar
+      Text Italian=Annulla
+      Text Dutch=Annuler
+    end
+  end
+end
+item: End Block
+end
+item: Custom Dialog Set
+  Name=Start Installation
+  Display Variable=DISPLAY
+  item: Dialog
+    Title=%APPTITLE% Installation
+    Title French=Débuter l'installation de %APPTITLE%
+    Title German=Installation von %APPTITLE%
+    Title Spanish=Instalación de %APPTITLE%
+    Title Italian=Installazione di %APPTITLE%
+    Title Dutch=Débuter l'installation de %APPTITLE%
+    Width=280
+    Height=224
+    Font Name=Helv
+    Font Size=8
+    item: Push Button
+      Rectangle=144 187 189 202
+      Variable=DIRECTION
+      Value=N
+      Create Flags=01010000000000010000000000000001
+      Text=&Next >
+      Text French=&Suite >
+      Text German=&Weiter >
+      Text Spanish=&Siguiente >
+      Text Italian=&Avanti >
+      Text Dutch=&Suite >
+    end
+    item: Push Button
+      Rectangle=99 187 144 202
+      Variable=DIRECTION
+      Value=B
+      Create Flags=01010000000000010000000000000000
+      Text=< &Back
+      Text French=< &Retour
+      Text German=< &Zurück
+      Text Spanish=< &Atrás
+      Text Italian=< &Indietro
+      Text Dutch=< &Retour
+    end
+    item: Push Button
+      Rectangle=204 187 249 202
+      Action=3
+      Create Flags=01010000000000010000000000000000
+      Text=&Cancel
+      Text French=&Annuler
+      Text German=&Abbrechen
+      Text Spanish=&Cancelar
+      Text Italian=&Annulla
+      Text Dutch=&Annulla
+    end
+    item: Static
+      Rectangle=8 180 270 181
+      Action=3
+      Create Flags=01010000000000000000000000000111
+    end
+    item: Static
+      Rectangle=85 10 248 39
+      Create Flags=01010000000000000000000000000000
+      Flags=0000000000000001
+      Name=Times New Roman
+      Font Style=-24 0 0 0 700 255 0 0 0 3 2 1 18
+      Text=Ready to Install!
+      Text French=Prêt à installer !
+      Text German=Installationsbereit!
+      Text Spanish=¡Preparado para la instalación!
+      Text Italian=Pronto per l'installazione!
+      Text Dutch=Prêt à installer !
+    end
+    item: Static
+      Rectangle=85 42 245 102
+      Create Flags=01010000000000000000000000000000
+      Text=You are now ready to install %APPTITLE%
+      Text=
+      Text=Press the Next button to begin the installation or the Back button to reenter the installation information.
+      Text French=Vous êtes maintenant prêt à installer les fichiers %APPTITLE%.
+      Text French=
+      Text French=Cliquez sur le bouton Suite pour commencer l'installation ou sur le bouton Retour pour entrer les informations d'installation à nouveau.
+      Text German=Sie können %APPTITLE% nun installieren.
+      Text German=
+      Text German=Klicken Sie auf "Weiter", um mit der Installation zu beginnen. Klicken Sie auf "Zurück", um die Installationsinformationen neu einzugeben.
+      Text Spanish=Ya está listo para instalar %APPTITLE%.
+      Text Spanish=
+      Text Spanish=Presione el botón Siguiente para comenzar la instalación o presione Atrás para volver a ingresar la información para la instalación.
+      Text Italian=Ora è possibile installare %APPTITLE%.
+      Text Italian=
+      Text Italian=Premere il pulsante Avanti per avviare l'installazione o il pulsante Indietro per reinserire le informazioni di installazione.
+      Text Dutch=Vous êtes maintenant prêt à installer les fichiers %APPTITLE%.
+      Text Dutch=
+      Text Dutch=Cliquez sur le bouton Suite pour commencer l'installation ou sur le bouton Retour pour entrer les informations d'installation à nouveau.
+    end
+    item: Static
+      Rectangle=10 10 79 171
+      Action=2
+      Create Flags=01010000000000000000000000001011
+      Pathname=d:\prog\Inststuff\bmp\StartInst.BMP
+      Pathname French=d:\prog\Inststuff\bmp\StartInst.BMP
+      Pathname Dutch=d:\prog\Inststuff\bmp\StartInst.BMP
+    end
+  end
+end
+item: Remark
+end
+item: Set Variable
+  Variable=DOBACKUP
+  Value=B
+end
+item: If/While Statement
+  Variable=DOBACKUP
+  Value=A
+end
+item: Set Variable
+  Variable=BACKUPDIR
+end
+item: End Block
+end
+item: Remark
+end
+item: Open/Close INSTALL.LOG
+end
+item: Check Disk Space
+  Component=COMPONENTS
+end
+item: Remark
+end
+item: Install File
+  Source=%_SRCDIR_%\HelpDLL\*.*
+  Destination=%SYS32%
+  Flags=0000000000000010
+end
+item: Install File
+  Source=%_SRCDIR_%\App\*.*
+  Destination=%MAINDIR%
+  Flags=0000000000000010
+end
+item: If/While Statement
+  Variable=LANG
+  Value=Français
+end
+item: Install File
+  Source=%_SRCDIR_%\App\fr\*.*
+  Destination=%MAINDIR%\fr
+  Flags=0000000000000010
+end
+item: Install File
+  Source=%_SRCDIR_%\fr\*.*
+  Destination=%MAINDIR%
+  Flags=0000000000000010
+end
+item: Else Statement
+end
+item: Install File
+  Source=%_SRCDIR_%\en\*.*
+  Destination=%MAINDIR%
+  Flags=0000000000000010
+end
+item: End Block
+end
+item: Install File
+  Source=%_SRCDIR_%\DllRegister\XceedFtp.dll
+  Destination=%MAINDIR%\XceedFtp.dll
+  Flags=0001001000000010
+end
+item: Install File
+  Source=%_SRCDIR_%\DllRegister\LMFTPUtilWRP.dll
+  Destination=%MAINDIR%\LMFTPUtilWRP.dll
+  Flags=0001000000000010
+end
+item: Remark
+end
+item: Include Script
+  Pathname=%_WISE_%\INCLUDE\uninstal.wse
+end
+item: Remark
+end
+item: Check Configuration
+  Flags=10111011
+end
+item: Get Registry Key Value
+  Variable=STARTUPDIR
+  Key=Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders
+  Default=%WIN%\Start Menu\Programs\StartUp
+  Value Name=StartUp
+  Flags=00000010
+end
+item: Get Registry Key Value
+  Variable=DESKTOPDIR
+  Key=Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders
+  Default=%WIN%\Desktop
+  Value Name=Desktop
+  Flags=00000010
+end
+item: Get Registry Key Value
+  Variable=STARTMENUDIR
+  Key=Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders
+  Default=%WIN%\Start Menu
+  Value Name=Start Menu
+  Flags=00000010
+end
+item: Get Registry Key Value
+  Variable=GROUPDIR
+  Key=Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders
+  Default=%WIN%\Start Menu\Programs
+  Value Name=Programs
+  Flags=00000010
+end
+item: Get Registry Key Value
+  Variable=CSTARTUPDIR
+  Key=Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders
+  Default=%STARTUPDIR%
+  Value Name=Common StartUp
+  Flags=00000010
+end
+item: Get Registry Key Value
+  Variable=CDESKTOPDIR
+  Key=Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders
+  Default=%DESKTOPDIR%
+  Value Name=Common Desktop
+  Flags=00000010
+end
+item: Get Registry Key Value
+  Variable=CSTARTMENUDIR
+  Key=Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders
+  Default=%STARTMENUDIR%
+  Value Name=Common Start Menu
+  Flags=00000010
+end
+item: Get Registry Key Value
+  Variable=CGROUPDIR
+  Key=Software\Microsoft\Windows\CurrentVersion\Explorer\Shell Folders
+  Default=%GROUPDIR%
+  Value Name=Common Programs
+  Flags=00000010
+end
+item: Set Variable
+  Variable=GROUP
+  Value=%GROUPDIR%\%GROUP%
+end
+item: Remark
+end
+item: Edit Registry
+  Total Keys=1
+  Key=Software\LMSoft\Install\FTP Site Manager\Path
+  New Value=%MAINDIR%
+  Root=2
+end
+item: Remark
+end
+item: Display Message
+  Title=Icon on Desktop?
+  Title French=Icône sur le bureau?
+  Title German=Icône sur le bureau?
+  Title Spanish=Icône sur le bureau?
+  Title Italian=Icône sur le bureau?
+  Title Dutch=Icône sur le bureau?
+  Text=Do you want to install the %APPTITLE% icon on the desktop?
+  Text French=Désirez-vous avoir l'icône de %APPTITLE% sur votre bureau?
+  Text German=Désirez-vous avoir l'icône de %APPTITLE% sur votre bureau?
+  Text Spanish=Désirez-vous avoir l'icône de %APPTITLE% sur votre bureau?
+  Text Italian=Désirez-vous avoir l'icône de %APPTITLE% sur votre bureau?
+  Text Dutch=Désirez-vous avoir l'icône de %APPTITLE% sur votre bureau?
+  Flags=00000001
+end
+item: Create Shortcut
+  Source=%MAINDIR%\%EXENAME%
+  Source French=%MAINDIR%\%EXENAME%
+  Source Dutch=%MAINDIR%\%EXENAME%
+  Destination=%DESKTOPDIR%\%VERSION%.lnk
+  Destination French=%DESKTOPDIR%\%VERSION%.lnk
+  Destination Dutch=%DESKTOPDIR%\%VERSION%.lnk
+  Working Directory=%MAINDIR%
+  Working Directory French=%MAINDIR%
+  Working Directory Dutch=%MAINDIR%
+  Key Type=1536
+  Key Type French=1536
+  Key Type Dutch=1536
+  Flags=00000001
+end
+item: End Block
+end
+item: Remark
+end
+item: Create Shortcut
+  Source=%MAINDIR%\%EXENAME%
+  Source French=%MAINDIR%\%EXENAME%
+  Source Dutch=%MAINDIR%\%EXENAME%
+  Destination=%GROUP%\%APPTITLE%.lnk
+  Destination French=%GROUP%\LMSOFT %VERSION%.lnk
+  Destination Dutch=%GROUP%\LMSOFT %VERSION%.lnk
+  Working Directory=%MAINDIR%
+  Working Directory French=%MAINDIR%
+  Working Directory Dutch=%MAINDIR%
+  Key Type=1536
+  Key Type French=1536
+  Key Type Dutch=1536
+  Flags=00000001
+end
+item: Create Shortcut
+  Source=%MAINDIR%\Unwise.EXE
+  Source French=%MAINDIR%\Unwise.EXE
+  Source Dutch=%MAINDIR%\Unwise.EXE
+  Destination=%GROUP%\Uninstall %APPTITLE%.lnk
+  Destination French=%GROUP%\Désinstaller LMSOFT %VERSION%.lnk
+  Destination Dutch=%GROUP%\Désinstaller LMSOFT %VERSION%.lnk
+  Working Directory=%MAINDIR%
+  Working Directory French=%MAINDIR%
+  Working Directory Dutch=%MAINDIR%
+  Icon Pathname=%MAINDIR%\UninstFTP.ico
+  Icon Pathname French=%MAINDIR%\UninstFTP.ico
+  Icon Pathname Dutch=%MAINDIR%\UninstFTP.ico
+  Key Type=1536
+  Key Type French=1536
+  Key Type Dutch=1536
+  Flags=00000001
+end
+item: End Block
+end
+item: Remark
+end
+item: Self-Register OCXs/DLLs
+  Description=Updating System Configuration, Please Wait...
+  Description French=Mise à jour de la base de régistre, attendez...
+  Description Dutch=Mise à jour de la base de régistre, attendez...
+end
+item: Remark
+end
+item: Wizard Block
+  Direction Variable=DIRECTION
+  Display Variable=DISPLAY
+  X Position=9
+  Y Position=10
+  Filler Color=8421440
+  Dialog=Finished
+  Variable=DRVINST
+  Value=1
+  Compare=0
+  Flags=00000011
+end
+item: Custom Dialog Set
+  Name=Finished
+  Display Variable=DISPLAY
+  item: Dialog
+    Title=%APPTITLE% Installation
+    Title French=Installation de %APPTITLE%
+    Title German=Installation von %APPTITLE%
+    Title Spanish=Instalación de %APPTITLE%
+    Title Italian=Installazione di %APPTITLE%
+    Title Dutch=Installation de %APPTITLE%
+    Width=280
+    Height=224
+    Font Name=Helv
+    Font Size=8
+    item: Push Button
+      Rectangle=144 187 189 202
+      Variable=DIRECTION
+      Value=N
+      Create Flags=01010000000000010000000000000001
+      Text=&Finish
+      Text French=&Terminé
+      Text Dutch=&Terminé
+      Text German=&Weiter
+      Text Spanish=&Terminar
+      Text Italian=&Fine
+    end
+    item: Static
+      Rectangle=8 180 270 181
+      Action=3
+      Create Flags=01010000000000000000000000000111
+    end
+    item: Static
+      Rectangle=85 10 257 44
+      Create Flags=01010000000000000000000000000000
+      Flags=0000000000000001
+      Name=Times New Roman
+      Font Style=-24 0 0 0 700 255 0 0 0 3 2 1 18
+      Text=Installation Completed!
+      Text French=Installation terminée !
+      Text German=Die Installation ist abgeschlossen!
+      Text Spanish=¡Instalación terminada!
+      Text Italian=Installazione completata!
+      Text Dutch=Installation terminée !
+    end
+    item: Static
+      Rectangle=84 42 257 119
+      Create Flags=01010000000000000000000000000000
+      Text=The installation of %APPTITLE% has been successfully completed.
+      Text=
+      Text=Press the Finish button to exit this installation.
+      Text French=L'installation de %APPTITLE% a été complétée avec succès.
+      Text French=
+      Text French=Cliquez sur le bouton Terminé pour quitter l'installation.
+      Text German=%APPTITLE% wurde erfolgreich installiert.
+      Text German=
+      Text German=Klicken Sie auf "Weiter", um die Installation zu beenden.
+      Text Spanish=%APPTITLE% se ha instalado con éxito.
+      Text Spanish=
+      Text Spanish=Presione el botón Terminar para salir de esta instalación.
+      Text Italian=L'installazione %APPTITLE% è stata portata a termine con successo.
+      Text Italian=
+      Text Italian=Premere il pulsante Fine per uscire dall'installazione.
+      Text Dutch=L'installation de %APPTITLE% a été complétée avec succès.
+      Text Dutch=
+      Text Dutch=Cliquez sur le bouton Terminé pour quitter l'installation.
+    end
+    item: Static
+      Rectangle=10 10 79 171
+      Destination Dialog=1
+      Action=2
+      Create Flags=01010000000000000000000000001011
+      Pathname=d:\prog\Inststuff\bmp\Finish.BMP
+      Pathname French=d:\prog\Inststuff\bmp\Finish.BMP
+      Pathname Dutch=d:\prog\Inststuff\bmp\Finish.BMP
+    end
+  end
+end
+item: End Block
+end

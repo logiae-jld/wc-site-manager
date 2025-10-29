@@ -1,0 +1,6 @@
+TODO:
+-fix upload/download progress bar
+-last availableXceed not backgroundprocess, so the program waits for the the last sendfile to finish before conitue other downloads
+-fix interface (Main form, progress form, backup form)
+-Abort doesn't work anymore with the simultaneous transfer :/
+-Error when currently connected and changed number of simultaneous transfer? if changed before connecte there is no error

@@ -1,0 +1,823 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ColumnLocalFile.Text" xml:space="preserve">
+    <value>Nom</value>
+  </data>
+  <data name="ColumnLocalSize.Text" xml:space="preserve">
+    <value>Taille</value>
+  </data>
+  <data name="localViewStyle.Items" xml:space="preserve">
+    <value>Grosses icônes</value>
+  </data>
+  <data name="localViewStyle.Items1" xml:space="preserve">
+    <value>Petites icônes</value>
+  </data>
+  <data name="localViewStyle.Items2" xml:space="preserve">
+    <value>Détails</value>
+  </data>
+  <data name="localViewStyle.Items3" xml:space="preserve">
+    <value>Liste</value>
+  </data>
+  <data name="resource.Caption" xml:space="preserve">
+    <value>Disposition des fichiers</value>
+  </data>
+  <data name="resource.Text" xml:space="preserve">
+    <value>Choisir le mode de disposition des fichiers</value>
+  </data>
+  <data name="resource.Caption1" xml:space="preserve">
+    <value>Retour</value>
+  </data>
+  <data name="resource.Text1" xml:space="preserve">
+    <value>Cliquer pour revenir au dossier précédent</value>
+  </data>
+  <data name="ColumnServerFile.Text" xml:space="preserve">
+    <value>Nom</value>
+  </data>
+  <data name="ColumnServerSize.Text" xml:space="preserve">
+    <value>Taille</value>
+  </data>
+  <data name="serverViewStyle.Items" xml:space="preserve">
+    <value>Grosses icônes</value>
+  </data>
+  <data name="serverViewStyle.Items1" xml:space="preserve">
+    <value>Petites icônes</value>
+  </data>
+  <data name="serverViewStyle.Items2" xml:space="preserve">
+    <value>Détails</value>
+  </data>
+  <data name="serverViewStyle.Items3" xml:space="preserve">
+    <value>Liste</value>
+  </data>
+  <data name="resource.Caption2" xml:space="preserve">
+    <value>Disposition des fichiers</value>
+  </data>
+  <data name="resource.Text2" xml:space="preserve">
+    <value>Choisir le mode de disposition des fichiers</value>
+  </data>
+  <data name="resource.Caption3" xml:space="preserve">
+    <value>Retour</value>
+  </data>
+  <data name="resource.Text3" xml:space="preserve">
+    <value>Cliquer pour revenir au dossier précédent</value>
+  </data>
+  <data name="RibbonTabConnection.Text" xml:space="preserve">
+    <value>Connexions</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="RibbonGroup1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>286, 94</value>
+  </data>
+  <data name="RibbonGroup1.Text" xml:space="preserve">
+    <value>Connexion choisie</value>
+  </data>
+  <data name="boutonConnect.ScreenTip.Caption" xml:space="preserve">
+    <value>Connexion</value>
+  </data>
+  <data name="boutonConnect.ScreenTip.Text" xml:space="preserve">
+    <value>Cliquer pour se connecter au serveur choisi</value>
+  </data>
+  <data name="boutonConnect.Size" type="System.Drawing.Size, System.Drawing">
+    <value>61, 72</value>
+  </data>
+  <data name="boutonConnect.Text" xml:space="preserve">
+    <value>Connexion</value>
+  </data>
+  <data name="Separator3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>68, 6</value>
+  </data>
+  <data name="boutonDisconnect.Location" type="System.Drawing.Point, System.Drawing">
+    <value>74, 2</value>
+  </data>
+  <data name="boutonDisconnect.ScreenTip.Caption" xml:space="preserve">
+    <value>Déconnexion</value>
+  </data>
+  <data name="boutonDisconnect.ScreenTip.Text" xml:space="preserve">
+    <value>Cliquer pour se déconnecter</value>
+  </data>
+  <data name="boutonDisconnect.Size" type="System.Drawing.Size, System.Drawing">
+    <value>73, 72</value>
+  </data>
+  <data name="boutonDisconnect.Text" xml:space="preserve">
+    <value>Déconnexion</value>
+  </data>
+  <data name="Separator1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>150, 6</value>
+  </data>
+  <data name="boutonRemove.Location" type="System.Drawing.Point, System.Drawing">
+    <value>156, 2</value>
+  </data>
+  <data name="boutonRemove.ScreenTip.Caption" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="boutonRemove.ScreenTip.Text" xml:space="preserve">
+    <value>Cliquer pour enlever la connection</value>
+  </data>
+  <data name="boutonRemove.Size" type="System.Drawing.Size, System.Drawing">
+    <value>59, 72</value>
+  </data>
+  <data name="boutonRemove.Text" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="Separator2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>218, 6</value>
+  </data>
+  <data name="boutonProperties.Location" type="System.Drawing.Point, System.Drawing">
+    <value>224, 2</value>
+  </data>
+  <data name="boutonProperties.ScreenTip.Caption" xml:space="preserve">
+    <value>Propriétés</value>
+  </data>
+  <data name="boutonProperties.ScreenTip.Text" xml:space="preserve">
+    <value>Cliquer pour éditer les propriétés de la connection</value>
+  </data>
+  <data name="boutonProperties.Text" xml:space="preserve">
+    <value>Propriétés</value>
+  </data>
+  <data name="RibbonGroup12.Location" type="System.Drawing.Point, System.Drawing">
+    <value>287, 1</value>
+  </data>
+  <data name="RibbonGroup12.Size" type="System.Drawing.Size, System.Drawing">
+    <value>64, 94</value>
+  </data>
+  <data name="RibbonGroup12.Text" xml:space="preserve">
+    <value>Serveurs</value>
+  </data>
+  <data name="boutonAdd.LargeImages.Images" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAABl0RVh0U29m
+        dHdhcmUAQWRvYmUgSW1hZ2VSZWFkeXHJZTwAAARmSURBVFhHxZZrTJNnFIDRIWwzWfZj++GfxZjs17If
+        G7APUYpb8LLJZROEGfdjcXEGJ0u2XzB1fg4V2TSIgIMOaEqBymUtlKsI/drSUi4tvaICGzh1m06khRZa
+        hOXsvPB1F3ztMKPsJE/SvPnec573fO930iAA+F+hLq4m1MXVhLq4miw7vm5j2LyOKLikEkAhJ4ACJF8p
+        gIudi5xr3wqfSsJhf8FrY8i7/LaVixwUqOyNhc6hpH/QwVNnivcJEDh+28rF2VaGreiJhY4byVTqBuIh
+        PZAC2S2LAu1YjEYtESgPoMCZZoaVoEDb9b1UiMCRQAqcJgJ6IpBCpcYYYIFTTQxbjgIt11KoEIFPxAEU
+        yOIFmgZTqVQ/ocAjcwC/c46At53DC8edQbDtHJ6cw+LcV43MmLg7FhRYjMZlYwJ8Ln0DDqPEEUmEI+N7
+        hqOBciJkI00AWqxvg8Kye4EG826oR+TmOJCZFmm2J0KDPZWKwp4MUkMCVPFU9icuUIFIeLKaon0dwtpL
+        BPDkOFj2gByTBYJ6JLs15vEC2HboQAEZPhgIiIRfAXzncPUGjlTb+wFBhvgVwAuHEy0JavHBpVy2JkGl
+        OR4kpndAPLADRMa3/qTctGthXWp5D2psKdT9BCLhVwBvO1xBgWrrPiyYikkToMy4HYT9AhD2bV02JYY3
+        USoOSA6Sy0etbZ9/AfzUcKDEY9GdUNwngCJM9l8huSote0GKAjWIXwH8zkGsCwORdpHSrnAo0YTDd4gQ
+        KVZHgLQvHC71RlMp74+EfI6Bi0iekhAJF5BcpEC9HQrVO+GEYotPgHtE4KSCYVnkRAPDflnPsMeRY3KG
+        PYp8IWPYTBwi36JEQU80FWF3JKRXRMABYRgcLA0b8xX4N5YdOMVYIpDfg/+EKBABMgWXntAfTxQ+gTy9
+        gErxEgF+28qFTyAXi9Eo1q2SwPnuGCrFus2rI/ANFqNRFAiB+fn5NR6vN3hqyhV6TB59igjk6LZR+bvA
+        B4VhapfLHeqdnX2K5ODTPT48Hk+Iw+l8/te79166+dOtV4dHfoix2QeTDEbTx1pdT2aHUnX+QkPaABEQ
+        GaKgDCnlKTFsgZJ+RP/XHUgr2jVeJ6uXtrZdzVVptJm9fYaDFqs9YWh4JPLW7Tsv378//oLb7Q59+HBu
+        TZDXO/vsxIRj052ff9mMD+wxW6xp3fpetlOpKmpsbpPV1Mm1YknVcE5VmhtfA/gjXRz1+1HhIUeppGy4
+        ulama2hsUVxp7xSpNdpzff2GDKtt8CM8XCLWYiYczk1er3f9QgdmZjzrHM7J5+7e+23DbTT8cXTsdZTZ
+        Zh+8Hme22FKxEwfwFIdR7DOtTp+h6dIdV6m7TnIqzWklp87uVKrPItlKlSarS6cnJ04fMFk+tNmvJQ8N
+        jewYHb0ZhSd/BTu8cfzBgxenXK71WDx4ofhyYm5ubi12KnhmZmYdti5kcnIq1OmcfJow4XA84/tN7sr0
+        9HQIvtJgbO9afrufCAr6A6ymk3gnNxC+AAAAAElFTkSuQmCC
+</value>
+  </data>
+  <data name="boutonAdd.Location" type="System.Drawing.Point, System.Drawing">
+    <value>10, 2</value>
+  </data>
+  <data name="boutonAdd.ScreenTip.Caption" xml:space="preserve">
+    <value>Ajouter</value>
+  </data>
+  <data name="boutonAdd.ScreenTip.Text" xml:space="preserve">
+    <value>Cliquer pour ajouter une nouvelle connection</value>
+  </data>
+  <data name="boutonAdd.Size" type="System.Drawing.Size, System.Drawing">
+    <value>43, 72</value>
+  </data>
+  <data name="boutonAdd.Text" xml:space="preserve">
+    <value>Ajouter</value>
+  </data>
+  <data name="BackstageViewPage1.Text" xml:space="preserve">
+    <value>Ouvrir</value>
+  </data>
+  <data name="RibbonFile.ApplicationButtonText" xml:space="preserve">
+    <value>  Ouvrir un projet LMSOFT  </value>
+  </data>
+  <data name="RibbonTabTools.Text" xml:space="preserve">
+    <value>Outils</value>
+  </data>
+  <data name="RibbonTabPage2.Text" xml:space="preserve">
+    <value>Serveur</value>
+  </data>
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAABAAIAEBAAAAAAIABoBAAAJgAAACAgAAAAACAAqBAAAI4EAAAoAAAAEAAAACAAAAABACAAAAAAAEAE
+        AAAAAAAAAAAAAAAAAAAAAAAA////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8BAAAAAwAAAA8AAAAhAAAALwAAADcAAAA7AAAAOwAA
+        ADcAAAAtAAAAHwAAAA0AAAAD////Af///wH///8B////AQAAAAUAAAAVLhwNPYpSKLWpZTDts2sz/7Nr
+        M/+pZTDtilIotTAcDj0AAAATAAAAA////wH///8B////Af///wExgPJ/OX/o75ZyZ//Rr5X/wopd/7dw
+        Nv+uazX/flU0/19FMv9EODHvLyws5yknJ2X///8B////Af///wEzfvJJMIfy/4pvZP/NoHr/3t3c/+Dc
+        2f/FjV7/mWU5/0A+Pv8/PDz/ODU1/y4sLPskIiIp////Af///wE6ePMFNnnz106Ht/+kaDX/z7+y/+Df
+        3v/Xzsf/1K+N/717Pv9gVk7/QT4+/z47O/80MjL/JiQk5xwbGyX///8BOnjzXzh48/83mOH/poJg/7aZ
+        gv/DrJn/snpF/8WFQ/+pbDT/hGJF/zo4OP81MzP/OTc3/y4sLP8dGxvLFBMTBTx68384fvP/M4Ly/1eK
+        xf+0knb/l3Va/6ltNf/GiEb/uXw//6uGaP88OTj/Qzs2/y0sLP8zMTH/IyIi/xAQEFE8fvNZPIXz/zOI
+        8/8zgfL/WXG6/zyB4/+jdET/vYNE/8uRTf+2knL/oYl3/7ibhf9YUEn/Liws/ygmJv8REBB/PYLzBT2I
+        9Nc6kvP/L5Tz/zCM8/8wkfP/d4uO/7WASv/ZqGv/wJNk/8q1pf+8n4j/tJmF/0lEQP8mJCT/CgoKZ///
+        /wFAifQtP5P08zug8/8uofP/KqPz/0Wa2//brG3/3a5v/9awgf/s4NL/07if/7iScP92Y1T/Gxsb2wcH
+        Bwn///8B////AUOP9D1CnvT7P670/zSw8/8wmPP/sqaY/+G0cv/n0LL/9PLu//Ls5P+VcE7/Kyoq/yEg
+        H1X///8B////Af///wFFlvRZRZ70/02i6fNzqtb/ocn1/+Ti4P/mxJD/7NWy/+3eyf+beVf/HRkX+wIC
+        ApP///8B////Af///wH///8B////Af///wG+gVIRwYZVi8+aYt/VqXr/06Jt/8+aYt/BhlWLvoFSEf//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////AQAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA
+        //8AAP//AAD//wAA//8AAP//AAD//wAA//8oAAAAIAAAAEAAAAABACAAAAAAAIAQAAAAAAAAAAAAAAAA
+        AAAAAAAA////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////AQAAAAUAAAAHAAAACwAA
+        AA8AAAATAAAAFQAAABcAAAAZAAAAGQAAABkAAAAZAAAAGQAAABkAAAAXAAAAEwAAABMAAAANAAAACwAA
+        AAcAAAAD////Af///wH///8B////Af///wH///8B////Af///wH///8B////AQAAAAMAAAAJAAAAEQAA
+        AB0AAAAvAAAAPQAAAEcAAABPAAAAVQAAAFkAAABdAAAAXQAAAF0AAABdAAAAWQAAAFUAAABNAAAARQAA
+        ADsAAAAtAAAAHQAAAA8AAAAHAAAAA////wH///8B////Af///wH///8B////Af///wH///8BAAAAAwAA
+        AAkAAAAXAAAAJwAAADsAAABNAAAAWWA5HJWPVirHqGUx7bNrNP+zazT/s2s0/7NrNP+oZTHtj1Yqx2E6
+        HJUAAABZAAAASwAAADkAAAAlAAAAFQAAAAkAAAAD////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8BAAAABQAAAAkAAAAPAAAAF4RPJlevaDPls2s0/7RsNP+0bDP/tGwz/7RsM/+0bDP/tGwz/7Rs
+        M/+0bDT/s2s0/69oM+WFUCdXAAAAFwAAAA0AAAAJAAAAA////wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wEze/JhNHnyvzV38v9NdM7/pG1M/7VuNf/NoH3/uXVA/7ZuNf+2bjX/tm41/7Zu
+        Nf+2bjX/tm41/7ZuNf+WXzT/fFMz/3JNMf8vLS2/LisrvywpKd8qKCjvKScnIf///wH///8B////Af//
+        /wH///8B////Af///wH///8BMYPynzKB8v8xiPP/SYbP/61wQf+7eEL/4M7A/+Tj4v/k1sz/tm82/7hy
+        N/+4cjf/uHI3/5ZhNf9aRjf/NTIy/zUyMv81MjL/NTIy/zYzM/80MTH/Lisr/ygmJoH///8B////Af//
+        /wH///8B////Af///wH///8B////ATOC8kEvivH/MoXz/0Z/zv+scEH/u3U5/9zBq//f3dz/3dzb/+Df
+        3v/k1sz/w4pb/7p1Of+6dTn/Ykcz/z48PP9BPj7/PTo6/zo3N/85Njb/NzQ0/zQxMf8oJibv////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8BNH7y3y2T8f81ffP/imVR/6xrM/+7djr/5NbL/9/e
+        3f/f3t3/397d/9/e3f/bwKr/vHc7/714O/+OYz3/QkBA/0A+Pv9DQED/Qj8//zw5Of82MzP/MzEx/yso
+        KP8kIiKf////Af///wH///8B////Af///wH///8B////ATd283E0gPP/Kpzx/2pqj/+iYy//o2Uw/9K6
+        p//j4uH/4ODf/+Dg3//b1tP/4ODf/+fm5v/IkV//v3w+/7h5P/9kXVn/Ozk5/0NAQP9CPz//QD09/zw6
+        Ov80MjL/MS8v/yclJf8gHh6f////Af///wH///8B////Af///wE6ePMROHfz7zd28/8po/L/e3Nq/6Rn
+        Mf+qdEf/uJuF/9HFvP/i4eD/39za/7uijv/o49//3cGl/8SHS//Bf0D/vHs9/5V4Xf9OS0v/Pzw8/0E+
+        Pv8/PDz/PTw8/zs5Of8yLy//Liws/yMhIf8cGxuP////Af///wH///8B////ATp48485d/P/N3fz/yyc
+        8/9WmKv/pmky/7WObv+2mYL/tpmC/9LHvv/Mu67/sYVf/8GFSv/Eg0L/xINC/6dqM/+maTL/oGo6/1pY
+        V/85Njb/Pz09/zw6Ov88Ojr/Ozk5/zk2Nv8vLCz/Kigo/x0bG/8YFxdR////Af///wH///8BO3nz7zp5
+        8/82evP/NH/z/yav8/+He2P/uZh+/7aag/+2moP/uZyG/7eTdf+nazT/snU6/8aHRP/Gh0T/snU6/6dr
+        NP+nazT/cV5P/zY0NP88Ojr/Kykp/zQyMv86ODj/ODY2/zY0NP8rKSn/JiQk/xYVFd8UExMR////Af//
+        /wE8efP/O33z/zZ98/81fvP/MIry/zqW2f+ohmr/uJuF/7qeiP+wgFX/qGw1/6hsNf+qbjb/yIpH/8iK
+        R//ChEP/qGw1/6hwQf+ZhXb/PDo7/zAuLv8ZGBj/HBsb/y4sLP83NTX/NTMz/zIvL/8nJSX/HBsb/xIS
+        EnH///8B////ATx78/87gPP/N4Hz/zSC8/81f/P/MoPy/0uK3/+xlYH/rntL/5NxWf90eYj/qW42/6lu
+        Nv++gUL/y41J/8uNSf+xdjv/tYtm/7ibhf9HQ0P/Pjk2/5uEcv8+ODP/JCMj/y0sLP80MjL/MjAw/yoo
+        KP8iICD/EA8Pz////wH///8BPH7z3zyD8/87hvP/M4Xz/zKI8/80gPP/NnPy/0xxz/+jcEP/THjQ/z+H
+        2v+qcDf/qnA3/7N4PP/NkUv/zZFL/8CEQ/+ziWX/uZyG/3prYf+Vf2//uZyG/7GWgP9KRD//LSwr/ywq
+        Kv8xLy//Liws/yMhIf8SERH/////Af///wE9gPOBPYTz/zyK9P83i/T/MYvz/zCO8/80g/P/N3Hy/z5y
+        5/81fvP/MYfy/4x9av+sczv/rHM7/8qRT//RmFT/0ZhU/7SFV/+7noj/up6H/7ueiP+7noj/u56I/6OM
+        ef9HREL/Li0s/y0sLP8uLCz/IyEh/xEQEP////8B////AT2C8xE+hPTvPY30/zyR9P80j/P/MJHz/y+U
+        8/8zhvP/NXvz/y6Y8/80gvP/W5Kx/7B7Rv+we0b/v4tT/9inav/Yp2r/v4tT/7qWdv+8n4n/vJ+J/7yf
+        if+8n4n/vJ+J/5qFdv9MSkn/JSQk/y0rK/8lJCT/DAwM/////wH///8B////AT+F9HE+ifT/PZT0/zyX
+        9P8ylfP/Lpfz/y2a8/8ulvP/LKHz/zKL8/8qoPL/qIBS/7F8R/+0f0r/2qps/9qqbP/SoWX/tYpk/9XF
+        uf/e08v/vqGL/72dg/+9oYr/v6KM/3NkVv9BQD//KCYm/x8eHv8ICAif////Af///wH///8B////AUCJ
+        9J9Aj/T/Ppv0/z2e9P8ynPP/LZ3z/yyg8/8rpPP/LZvz/y+V8/92paf/1KRn/9ytbv/crW7/3K1u/9yt
+        bv/BoYT/6+DT/+bKqP/JnXX/soJT/7mVeP+6lHL/mHBP/3RxcP8eHR3/FBMT7wcHByH///8B////Af//
+        /wH///8BQYv0EUGM9M9Al/T/PqH0/z+l9P82pPT/K6Pz/yqm8/8pqfP/Monz/z+l4f/esHD/3rBw/96w
+        cP/esHD/3rBw/9/Cov/29vb/6+DX//Pv7P/g08n/v6KM/7B9Tf9aPCX/c3Bv/yYlJf8TExOB////Af//
+        /wH///8B////Af///wH///8BQo70EUSP9M9DmPT/QKj0/0Cr9P88rfT/L6vz/yis8/8tmvP/MIzy/56k
+        of/gs3L/4LNy/+Czcv/hxKT/8Obb//b29f/29vX/9vb1//Hq4//KpoH/jV03/xoZGf9QTk3/JSQj3xIS
+        EhH///8B////Af///wH///8B////Af///wH///8BRJH0EUWT9O9Bp/T/Qa70/0Gy9P9BtfT/O7b0/zKz
+        9P8yh/P/a4/Z/9+zd//itnP/4rZz/+jKnP/lzK7/8Ofb//b29v/29vb/7t3F/76KWP9BNCv/ISAg/yQj
+        I/8cGxth////Af///wH///8B////Af///wH///8B////Af///wFFlfRhRJ30/0Gu9P9CrvT/Q630/0aq
+        9P9IpfT/TJ71/2Kl9f+7y+X/7eDS/9+2f//kuXX/5Ll1//Pv7P/z7+z/9/f3/+nPq//BjVv/UUM7/yIh
+        If8EBAT/AwMDv////wH///8B////Af///wH///8B////Af///wH///8BRZf0EUWX9O9HmPT/SJj0/0mZ
+        9M9nk8z/jpys/7C9xv/h6/b/9/f3//Hkz//6+vr/8ujX/+a8eP/mvHj/9vPv//Dgxv/ds33/n3BH/yQY
+        D/8AAAD/AAAA7wAAAIEAAAAR////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Ab6BUkG+gVLfxYxZ/9emav/itXT/6siQ/+7at//ry5j/5715/+K1dP/Xpmr/xYxZ/76B
+        Ut++gVJB////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wG+gVJRvoFSn76BUt++gVL/voFS/76BUv++gVL/voFS376B
+        Up++gVJR////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="$this.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>Inherit</value>
+  </data>
+  <data name="TabPage1.Text" xml:space="preserve">
+    <value>Projets Web LMSOFT Récents</value>
+  </data>
+  <data name="TabPage2.Text" xml:space="preserve">
+    <value>Parcourir</value>
+  </data>
+  <data name="ribButOpenOK.Text" xml:space="preserve">
+    <value>Ouvrir</value>
+  </data>
+  <data name="RibbonGroup13.Size" type="System.Drawing.Size, System.Drawing">
+    <value>167, 94</value>
+  </data>
+  <data name="RibbonGroup13.Text" xml:space="preserve">
+    <value>Affichage et comportement</value>
+  </data>
+  <data name="butToggleSynchBrowsing.Location" type="System.Drawing.Point, System.Drawing">
+    <value>17, 2</value>
+  </data>
+  <data name="butToggleSynchBrowsing.Size" type="System.Drawing.Size, System.Drawing">
+    <value>125, 0</value>
+  </data>
+  <data name="butToggleSynchBrowsing.Text" xml:space="preserve">
+    <value>Navigation synchronisée</value>
+  </data>
+  <data name="butToggleDirCompare.Location" type="System.Drawing.Point, System.Drawing">
+    <value>17, 2</value>
+  </data>
+  <data name="butToggleDirCompare.Size" type="System.Drawing.Size, System.Drawing">
+    <value>131, 0</value>
+  </data>
+  <data name="butToggleDirCompare.Text" xml:space="preserve">
+    <value>Comparaison des dossiers</value>
+  </data>
+  <data name="RibbonGroup8.Location" type="System.Drawing.Point, System.Drawing">
+    <value>168, 1</value>
+  </data>
+  <data name="RibbonGroup8.Text" xml:space="preserve">
+    <value>Filtre d'affichage des fichiers</value>
+  </data>
+  <data name="searchText.ScreenTip.Caption" xml:space="preserve">
+    <value>Filtre</value>
+  </data>
+  <data name="searchText.ScreenTip.Text" xml:space="preserve">
+    <value>Entrez du texte pour afficher seulement les fichiers dont le nom comprend ce texte</value>
+  </data>
+  <data name="Label2.Text" xml:space="preserve">
+    <value>Filtre :</value>
+  </data>
+  <data name="RibbonGroup2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>261, 94</value>
+  </data>
+  <data name="RibbonGroup2.Text" xml:space="preserve">
+    <value>Fichiers Locaux</value>
+  </data>
+  <data name="contextualBoutonUploadLocal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>70, 2</value>
+  </data>
+  <data name="contextualBoutonUploadLocal.ScreenTip.Caption" xml:space="preserve">
+    <value>Télécharger au serveur</value>
+  </data>
+  <data name="contextualBoutonUploadLocal.ScreenTip.Text" xml:space="preserve">
+    <value>Cliquer pour télécharger les fichiers sélectionnés au serveur</value>
+  </data>
+  <data name="contextualBoutonUploadLocal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>119, 0</value>
+  </data>
+  <data name="contextualBoutonUploadLocal.Text" xml:space="preserve">
+    <value>Télécharger au serveur</value>
+  </data>
+  <data name="contextualBoutonRenameLocal.LargeImages.Images" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAABl0RVh0U29m
+        dHdhcmUAQWRvYmUgSW1hZ2VSZWFkeXHJZTwAAARlSURBVFhHxZZbU1tVFIDRascHR/0JPPvio68+2HH6
+        0FFHxxdxBp9bHbWkQEtVKraVitwabrlwkSQEhCRASCgJIVPuEK4hQJKGNBcCuQAJRYbrcq1tCJaeAod0
+        6pr5yJzD3mt/e5199tkpAPC/wnnzZcJ582Xy7594GIw9n/SYe8EyNpE0mGs1MchxcUTA5PcvQjAUTopw
+        JALzdiemPoPA0tIy+BcD4HZ7wLXg5o3H42P9XS732QSWl4NATE5ZYWjYwhuaOfU/u0AwBOFwhM3C6/Pz
+        JoAVpP5nFgiiwMrqGkxN2zhneBIOp4v1P7NACBdRNBqF5WAQAoGlBF6vDwaHhsHYbToV7doOEImlpvx7
+        BT8f4TskNT4kt8D6+hOwWmcTszJ2m6GkVAgyeQN06PRJoda0QWFRCaBEOhv0GYFwGDY2/oZIZAXocRBK
+        ZRN0GYzw2ON9ITgfuQ4kUp8RoAW0ubkJMzNz0D8wDAq5khpiRw+MjIzCED6GZOh92AuL+Ehr6+op7wec
+        AltbW7C2FoWB/gFQq9RM4MnGBszaZtlGcy1DwF5Tn4//pmW1WlkumUxxjMD2NszY5qCqUgzlZZVMYH9/
+        H1xYumgsBl989jlbGwF85eiaDw67g+VSNLDKcgts7+ywxhq1hkECO3jP6XCyx/PVl2lMgNYLXfPBYbez
+        XHLFMQK7u7tgs82z2R9UgEre+aCLdU5P/5qtj8jKKmxv75we7GsymVkusaSaWyCEAnt7e+xVbNW0MnJu
+        /gQiSQ3cvv0bk7tw4SP62rEdj675IBJJoKxCBNnXb0KGIItDABcKCdhm56FMWAHFRaXwzbffQ96vd+GH
+        qwJsDnDp0sdMYAUrwDeKi0tZrqsZmZT3+QLRaIy9AQQJ5P9eCJlZN1iSBlxAtNXSM+UbQmE5y4Wz5xag
+        jYdWqcUyAX8UFDFIoFIkRfM74HQ6k+I+ClCurOwcbgE6D5BAjL0FagbZisTVUFNbD1XYORkk0lqQKRoh
+        83kCgcAyVeqpCtzKzWPGwvIqqKySJM0veXdo8HE26FGBxUCACcTW10GPH4+DvaACBxdcyz6RGzk/Qi4K
+        X8dVjtcLOJCJg2rkHTboUQEfngkp6GBZVydLVOG0yOvlYOwygFRaTWmeys8Z/21AAl6vnzqyCqysrsLQ
+        4HCiCqdBp9UxAYlYSmn4C3jwc0kRP1rzJn4Swt1umn74C9Bp+EXE+MQU/fAWUNE+TaVPhmAoBH39gwmB
+        wWn7m6Nz7vOTC4uvxIc6DGowan98rtM88KGiscWo03dxlpYvzS0aENf8OVYnb9Q3abQVWoNZ0N0/+unA
+        5Ny7FrvnjfjwhxV4aJl+W2/qfU+jN15UaTvTmlt1l//SdGQ3qbW3GlXt+UpVWyFSomxpFSLlh7SVIfeV
+        qvYSbFuAfe42t+lzVdoHmRqd4Up7V0+a3tR30dg38j6OkTo043hr/JH/sBIHAicFlu/VMafvtVG753Ws
+        2Hku6P+Y/BxnqTkjJeUfEG/t/QUHkwkAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="contextualBoutonRenameLocal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>62, 2</value>
+  </data>
+  <data name="contextualBoutonRenameLocal.ScreenTip.Caption" xml:space="preserve">
+    <value>Renommer</value>
+  </data>
+  <data name="contextualBoutonRenameLocal.ScreenTip.Text" xml:space="preserve">
+    <value>Cliquer pour renommer le fichier</value>
+  </data>
+  <data name="contextualBoutonRenameLocal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>60, 0</value>
+  </data>
+  <data name="contextualBoutonRenameLocal.Text" xml:space="preserve">
+    <value>Renommer</value>
+  </data>
+  <data name="contextualBoutonDeleteLocal.LargeImages.Images" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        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
+        hA0ihv1IDmoAAAAASUVORK5CYII=
+</value>
+  </data>
+  <data name="contextualBoutonDeleteLocal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>62, 2</value>
+  </data>
+  <data name="contextualBoutonDeleteLocal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>51, 0</value>
+  </data>
+  <data name="contextualBoutonDeleteLocal.Text" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="contextualBoutonExecuteLocal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>62, 2</value>
+  </data>
+  <data name="contextualBoutonExecuteLocal.ScreenTip.Caption" xml:space="preserve">
+    <value>Ouvrir</value>
+  </data>
+  <data name="contextualBoutonExecuteLocal.ScreenTip.Text" xml:space="preserve">
+    <value>Cliquer pour ouvrir le fichier en local</value>
+  </data>
+  <data name="contextualBoutonExecuteLocal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>37, 0</value>
+  </data>
+  <data name="contextualBoutonExecuteLocal.Text" xml:space="preserve">
+    <value>Ouvrir</value>
+  </data>
+  <data name="RibbonGroup4.Location" type="System.Drawing.Point, System.Drawing">
+    <value>262, 1</value>
+  </data>
+  <data name="RibbonGroup4.Size" type="System.Drawing.Size, System.Drawing">
+    <value>117, 94</value>
+  </data>
+  <data name="RibbonGroup4.Text" xml:space="preserve">
+    <value>  Dossiers Locaux  </value>
+  </data>
+  <data name="contextualBoutonRefreshLocal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 2</value>
+  </data>
+  <data name="contextualBoutonRefreshLocal.ScreenTip.Caption" xml:space="preserve">
+    <value>Rafraîchir</value>
+  </data>
+  <data name="contextualBoutonRefreshLocal.ScreenTip.Text" xml:space="preserve">
+    <value>Cliquer pour rafraîchir les fichiers locaux</value>
+  </data>
+  <data name="contextualBoutonRefreshLocal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>56, 0</value>
+  </data>
+  <data name="contextualBoutonRefreshLocal.Text" xml:space="preserve">
+    <value>Rafraîchir</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderLocal.LargeImages.Images" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAABGdBTUEAALGPC/xhBQAAABl0RVh0U29m
+        dHdhcmUAQWRvYmUgSW1hZ2VSZWFkeXHJZTwAAAOQSURBVFhHxZZZTBNRFIarDz4aE9998tVEqyAFFYJI
+        oUiQSiQ2RkGJxqAiBGUTrQqyiGLcEJGCorZitVBLaZGWYstOEQLIImnQYAxhKWvUp+O5o9M6OgpKp07y
+        ZaZn7pz/y+2dhQcA/xXWojthLboT1qI7YS26E9aiO2EtuhPWojtxHGyI1UgFSbWwJc34W8h5HJfPaPAP
+        G+N6+gAb2yNK+kAiH/otkWUDsClOi8M5EPBJMWDA4IIEX20js7Ak6EyC48AbBSJK+yh2y97ArsJul0H6
+        0b1JDp1JYAiI7/VCeFEP+Gc2QHCWBaKum13CoYJG2Cvrofr/QcAI4Wgrym+HXTlm0OhNYO3odBkKrYXq
+        T3LoTIJTINUIYbe7QHi5BU4X1cPA4BDMzs4tGttHO7QOjbHSbpsAxcs2OFRshW3SVxjHIiBAgdAbHRCY
+        0wzpMhPYbMMwMzMDU1PTMD4+ydhPTtrBbp9i7BMVuG4KukB8t3vRiK5ZnSZEQJRvhYBLjZBe/E1gbn6e
+        CiDHP+5HRj7A6OiYY/+orh9nrxOOaEYWzUHVOwjKa33NEMACCHEGArP/nv3ytxDzfHjRSB70k+tUDgEv
+        FCDTH4B3wAFsFv1kiFPE+HdhlpQxAwGZjbAD2VfWzzlBuc3gf97s5xRIqyMFEGY1gUTWyzkky/ds/SqH
+        gDcKbE03gRDN9hR2cUpEQSd4pRntjBeDz5k62IxPqZArrSC++ZpTSIZHUm3dTwIm2JRYA6F5LRCGL5yF
+        CMU7JgTHivDBFZzbAkG4gGnoO+nHGhlDxu7E6/zwYYRZUobAVhTwIAI5Tb8Qkt0Iwfh8EOIdsiOjAbZf
+        tCwJQbIB+Am6KKYA+eA4VQNBmRYQZpgh4MIr8EdTXCiwzcV4xOtgY5x2PUPAG792PBP1IEART1wLXEK+
+        CahwstECnsQqQUetAy4hGSjwbQGSjRbgH68Cflw18E9yzAktESj5Hu8UoD6XjrkBzPGO1yZ9j+fxVNWG
+        nRfyZSZJ2sMJSeqDGUnK/TlkXpJS+okiufSzJLnkyz9B96DAnqnYO7Vs+lzunZ5bhcWF5o7eFbz2wffL
+        TG1dK/X1TWvUNaZ1z7W1Ps80+sCn6uqw8oqqyCcVVfsVKk0MclT+TH1CrlSffKysTHisVCc6Ib8r4/F8
+        HBKLYw8j0Xjt3vIKrVip1omUL/S+Kq2BX2Uwr31paVvd2mdbzuPxeF8Bkuex3M9QYf8AAAAASUVORK5C
+        YII=
+</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderLocal.Location" type="System.Drawing.Point, System.Drawing">
+    <value>12, 2</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderLocal.ScreenTip.Caption" xml:space="preserve">
+    <value>Nouveau Dossier</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderLocal.ScreenTip.Text" xml:space="preserve">
+    <value>Cliquer pour créer un nouveau dossier local</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderLocal.Size" type="System.Drawing.Size, System.Drawing">
+    <value>91, 0</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderLocal.Text" xml:space="preserve">
+    <value>Nouveau Dossier</value>
+  </data>
+  <data name="RibbonGroup11.Location" type="System.Drawing.Point, System.Drawing">
+    <value>379, 1</value>
+  </data>
+  <data name="RibbonGroup11.Size" type="System.Drawing.Size, System.Drawing">
+    <value>114, 94</value>
+  </data>
+  <data name="RibbonGroup11.Text" xml:space="preserve">
+    <value>Avancé</value>
+  </data>
+  <data name="boutonUploadSite.Location" type="System.Drawing.Point, System.Drawing">
+    <value>8, 2</value>
+  </data>
+  <data name="boutonUploadSite.ScreenTip.Caption" xml:space="preserve">
+    <value>Mise en ligne</value>
+  </data>
+  <data name="boutonUploadSite.ScreenTip.Text" xml:space="preserve">
+    <value>Cliquer pour mettre votre site en ligne</value>
+  </data>
+  <data name="boutonUploadSite.Size" type="System.Drawing.Size, System.Drawing">
+    <value>71, 0</value>
+  </data>
+  <data name="boutonUploadSite.Text" xml:space="preserve">
+    <value>Mise en ligne</value>
+  </data>
+  <data name="UpdateLocalFilesButton.Location" type="System.Drawing.Point, System.Drawing">
+    <value>8, 2</value>
+  </data>
+  <data name="RibbonGroup3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>245, 94</value>
+  </data>
+  <data name="RibbonGroup3.Text" xml:space="preserve">
+    <value>Fichiers du serveur</value>
+  </data>
+  <data name="contextualBoutonDownloadServer.Location" type="System.Drawing.Point, System.Drawing">
+    <value>89, 2</value>
+  </data>
+  <data name="contextualBoutonDownloadServer.ScreenTip.Caption" xml:space="preserve">
+    <value>Télécharger</value>
+  </data>
+  <data name="contextualBoutonDownloadServer.ScreenTip.Text" xml:space="preserve">
+    <value>Cliquer pour télécharger les fichiers sélectionnés</value>
+  </data>
+  <data name="contextualBoutonDownloadServer.Size" type="System.Drawing.Size, System.Drawing">
+    <value>66, 0</value>
+  </data>
+  <data name="contextualBoutonDownloadServer.Text" xml:space="preserve">
+    <value>Télécharger</value>
+  </data>
+  <data name="contextualBoutonRenameServer.Location" type="System.Drawing.Point, System.Drawing">
+    <value>89, 2</value>
+  </data>
+  <data name="contextualBoutonRenameServer.ScreenTip.Caption" xml:space="preserve">
+    <value>Renommer</value>
+  </data>
+  <data name="contextualBoutonRenameServer.ScreenTip.Text" xml:space="preserve">
+    <value>Cliquer pour renommer le fichier sélectionné</value>
+  </data>
+  <data name="contextualBoutonRenameServer.Size" type="System.Drawing.Size, System.Drawing">
+    <value>60, 0</value>
+  </data>
+  <data name="contextualBoutonRenameServer.Text" xml:space="preserve">
+    <value>Renommer</value>
+  </data>
+  <data name="contextualBoutonDeleteServer.Location" type="System.Drawing.Point, System.Drawing">
+    <value>89, 2</value>
+  </data>
+  <data name="contextualBoutonDeleteServer.Size" type="System.Drawing.Size, System.Drawing">
+    <value>56, 0</value>
+  </data>
+  <data name="contextualBoutonDeleteServer.Text" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="contextualBoutonExecuteServer.Location" type="System.Drawing.Point, System.Drawing">
+    <value>89, 2</value>
+  </data>
+  <data name="contextualBoutonExecuteServer.ScreenTip.Caption" xml:space="preserve">
+    <value>Ouvrir</value>
+  </data>
+  <data name="contextualBoutonExecuteServer.ScreenTip.Text" xml:space="preserve">
+    <value>Cliquer pour télécharger le fichier vers une location temporaire et l'ouvrir en local</value>
+  </data>
+  <data name="contextualBoutonExecuteServer.Size" type="System.Drawing.Size, System.Drawing">
+    <value>37, 0</value>
+  </data>
+  <data name="contextualBoutonExecuteServer.Text" xml:space="preserve">
+    <value>Ouvrir</value>
+  </data>
+  <data name="RibbonGroup7.Location" type="System.Drawing.Point, System.Drawing">
+    <value>246, 1</value>
+  </data>
+  <data name="RibbonGroup7.Size" type="System.Drawing.Size, System.Drawing">
+    <value>133, 94</value>
+  </data>
+  <data name="RibbonGroup7.Text" xml:space="preserve">
+    <value>  Dossiers du serveur  </value>
+  </data>
+  <data name="contextualBoutonRefreshServer.Location" type="System.Drawing.Point, System.Drawing">
+    <value>20, 2</value>
+  </data>
+  <data name="contextualBoutonRefreshServer.ScreenTip.Caption" xml:space="preserve">
+    <value>Rafraîchir</value>
+  </data>
+  <data name="contextualBoutonRefreshServer.ScreenTip.Text" xml:space="preserve">
+    <value>Cliquer pour rafraîchir les fichiers du serveur</value>
+  </data>
+  <data name="contextualBoutonRefreshServer.Size" type="System.Drawing.Size, System.Drawing">
+    <value>56, 0</value>
+  </data>
+  <data name="contextualBoutonRefreshServer.Text" xml:space="preserve">
+    <value>Rafraîchir</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderServer.Location" type="System.Drawing.Point, System.Drawing">
+    <value>20, 2</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderServer.ScreenTip.Caption" xml:space="preserve">
+    <value>Nouveau Dossier</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderServer.ScreenTip.Text" xml:space="preserve">
+    <value>Cliquer pour créer un nouveau dossier sur le serveur</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderServer.Size" type="System.Drawing.Size, System.Drawing">
+    <value>91, 0</value>
+  </data>
+  <data name="contextualBoutonCreateNewFolderServer.Text" xml:space="preserve">
+    <value>Nouveau Dossier</value>
+  </data>
+  <data name="RibbonGroup6.Location" type="System.Drawing.Point, System.Drawing">
+    <value>379, 1</value>
+  </data>
+  <data name="RibbonGroup6.Size" type="System.Drawing.Size, System.Drawing">
+    <value>141, 94</value>
+  </data>
+  <data name="RibbonGroup6.Text" xml:space="preserve">
+    <value>Avancé</value>
+  </data>
+  <data name="AdvandcedDelete.ScreenTip.Caption" xml:space="preserve">
+    <value>Suppression Avancée</value>
+  </data>
+  <data name="AdvandcedDelete.ScreenTip.Text" xml:space="preserve">
+    <value>Supprimer les fichiers plus vieux qu'une certaine date</value>
+  </data>
+  <data name="AdvandcedDelete.Size" type="System.Drawing.Size, System.Drawing">
+    <value>113, 0</value>
+  </data>
+  <data name="AdvandcedDelete.Text" xml:space="preserve">
+    <value>Suppression Avancée</value>
+  </data>
+  <data name="butOptions.Location" type="System.Drawing.Point, System.Drawing">
+    <value>72, 2</value>
+  </data>
+  <data name="butOptions.ScreenTip.Text" xml:space="preserve">
+    <value>Modifier les paramètres du logiciel</value>
+  </data>
+  <data name="butOptions.Size" type="System.Drawing.Size, System.Drawing">
+    <value>45, 0</value>
+  </data>
+  <data name="butHelp.Location" type="System.Drawing.Point, System.Drawing">
+    <value>72, 2</value>
+  </data>
+  <data name="butHelp.ScreenTip.Caption" xml:space="preserve">
+    <value>Aide</value>
+  </data>
+  <data name="butHelp.ScreenTip.Text" xml:space="preserve">
+    <value>Ouvrir l'aide en ligne</value>
+  </data>
+  <data name="butHelp.Size" type="System.Drawing.Size, System.Drawing">
+    <value>30, 0</value>
+  </data>
+  <data name="butHelp.Text" xml:space="preserve">
+    <value>Aide</value>
+  </data>
+  <data name="butAbout.Location" type="System.Drawing.Point, System.Drawing">
+    <value>72, 2</value>
+  </data>
+  <data name="butAbout.ScreenTip.Caption" xml:space="preserve">
+    <value>À Propos</value>
+  </data>
+  <data name="butAbout.ScreenTip.Text" xml:space="preserve">
+    <value>Obtenir de l'information sur le logiciel</value>
+  </data>
+  <data name="butAbout.Size" type="System.Drawing.Size, System.Drawing">
+    <value>52, 0</value>
+  </data>
+  <data name="butAbout.Text" xml:space="preserve">
+    <value>À Propos</value>
+  </data>
+</root>

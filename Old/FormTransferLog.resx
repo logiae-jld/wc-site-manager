@@ -1,0 +1,497 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="Panel2.Size" type="System.Drawing.Size, System.Drawing">
+    <value>684, 36</value>
+  </data>
+  <data name="$this.ClientSize" type="System.Drawing.Size, System.Drawing">
+    <value>684, 486</value>
+  </data>
+  <data name="&gt;&gt;Panel2.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="Panel2.TabIndex" type="System.Int32, mscorlib">
+    <value>9</value>
+  </data>
+  <data name="lvwLog.Size" type="System.Drawing.Size, System.Drawing">
+    <value>684, 410</value>
+  </data>
+  <data name="&gt;&gt;ColumnHeader1.Name" xml:space="preserve">
+    <value>ColumnHeader1</value>
+  </data>
+  <data name="&gt;&gt;Panel1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="Label1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="butRetrySelected.Text" xml:space="preserve">
+    <value>Retry Selected</value>
+  </data>
+  <data name="&gt;&gt;butClose.ZOrder" xml:space="preserve">
+    <value>1</value>
+  </data>
+  <data name="Label1.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="butClose.Text" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="butRetryAll.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 8</value>
+  </data>
+  <data name="lvwLog.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;ButHelp.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="&gt;&gt;butClose.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;butClose.Parent" xml:space="preserve">
+    <value>Panel3</value>
+  </data>
+  <data name="Label1.TabIndex" type="System.Int32, mscorlib">
+    <value>1</value>
+  </data>
+  <data name="Panel3.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Right</value>
+  </data>
+  <data name="butRetryAll.Size" type="System.Drawing.Size, System.Drawing">
+    <value>96, 24</value>
+  </data>
+  <data name="butClose.Size" type="System.Drawing.Size, System.Drawing">
+    <value>96, 24</value>
+  </data>
+  <data name="$this.StartPosition" type="System.Windows.Forms.FormStartPosition, System.Windows.Forms">
+    <value>CenterParent</value>
+  </data>
+  <data name="&gt;&gt;Panel2.Name" xml:space="preserve">
+    <value>Panel2</value>
+  </data>
+  <data name="&gt;&gt;Label1.Name" xml:space="preserve">
+    <value>Label1</value>
+  </data>
+  <data name="&gt;&gt;lvwLog.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ListView, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;$this.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Form, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Panel1.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAABAAIAEBAAAAAAIABoBAAAJgAAACAgAAAAACAAqBAAAI4EAAAoAAAAEAAAACAAAAABACAAAAAAAEAE
+        AAAAAAAAAAAAAAAAAAAAAAAA////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8BAAAAAwAAAA8AAAAhAAAALwAAADcAAAA7AAAAOwAA
+        ADcAAAAtAAAAHwAAAA0AAAAD////Af///wH///8B////AQAAAAUAAAAVLhwNPYpSKLWpZTDts2sz/7Nr
+        M/+pZTDtilIotTAcDj0AAAATAAAAA////wH///8B////Af///wExgPJ/OX/o75ZyZ//Rr5X/wopd/7dw
+        Nv+uazX/flU0/19FMv9EODHvLyws5yknJ2X///8B////Af///wEzfvJJMIfy/4pvZP/NoHr/3t3c/+Dc
+        2f/FjV7/mWU5/0A+Pv8/PDz/ODU1/y4sLPskIiIp////Af///wE6ePMFNnnz106Ht/+kaDX/z7+y/+Df
+        3v/Xzsf/1K+N/717Pv9gVk7/QT4+/z47O/80MjL/JiQk5xwbGyX///8BOnjzXzh48/83mOH/poJg/7aZ
+        gv/DrJn/snpF/8WFQ/+pbDT/hGJF/zo4OP81MzP/OTc3/y4sLP8dGxvLFBMTBTx68384fvP/M4Ly/1eK
+        xf+0knb/l3Va/6ltNf/GiEb/uXw//6uGaP88OTj/Qzs2/y0sLP8zMTH/IyIi/xAQEFE8fvNZPIXz/zOI
+        8/8zgfL/WXG6/zyB4/+jdET/vYNE/8uRTf+2knL/oYl3/7ibhf9YUEn/Liws/ygmJv8REBB/PYLzBT2I
+        9Nc6kvP/L5Tz/zCM8/8wkfP/d4uO/7WASv/ZqGv/wJNk/8q1pf+8n4j/tJmF/0lEQP8mJCT/CgoKZ///
+        /wFAifQtP5P08zug8/8uofP/KqPz/0Wa2//brG3/3a5v/9awgf/s4NL/07if/7iScP92Y1T/Gxsb2wcH
+        Bwn///8B////AUOP9D1CnvT7P670/zSw8/8wmPP/sqaY/+G0cv/n0LL/9PLu//Ls5P+VcE7/Kyoq/yEg
+        H1X///8B////Af///wFFlvRZRZ70/02i6fNzqtb/ocn1/+Ti4P/mxJD/7NWy/+3eyf+beVf/HRkX+wIC
+        ApP///8B////Af///wH///8B////Af///wG+gVIRwYZVi8+aYt/VqXr/06Jt/8+aYt/BhlWLvoFSEf//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////AQAA//8AAP//AAD//wAA//8AAP//AAD//wAA//8AAP//AAD//wAA
+        //8AAP//AAD//wAA//8AAP//AAD//wAA//8oAAAAIAAAAEAAAAABACAAAAAAAIAQAAAAAAAAAAAAAAAA
+        AAAAAAAA////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////AQAAAAUAAAAHAAAACwAA
+        AA8AAAATAAAAFQAAABcAAAAZAAAAGQAAABkAAAAZAAAAGQAAABkAAAAXAAAAEwAAABMAAAANAAAACwAA
+        AAcAAAAD////Af///wH///8B////Af///wH///8B////Af///wH///8B////AQAAAAMAAAAJAAAAEQAA
+        AB0AAAAvAAAAPQAAAEcAAABPAAAAVQAAAFkAAABdAAAAXQAAAF0AAABdAAAAWQAAAFUAAABNAAAARQAA
+        ADsAAAAtAAAAHQAAAA8AAAAHAAAAA////wH///8B////Af///wH///8B////Af///wH///8BAAAAAwAA
+        AAkAAAAXAAAAJwAAADsAAABNAAAAWWA5HJWPVirHqGUx7bNrNP+zazT/s2s0/7NrNP+oZTHtj1Yqx2E6
+        HJUAAABZAAAASwAAADkAAAAlAAAAFQAAAAkAAAAD////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8BAAAABQAAAAkAAAAPAAAAF4RPJlevaDPls2s0/7RsNP+0bDP/tGwz/7RsM/+0bDP/tGwz/7Rs
+        M/+0bDT/s2s0/69oM+WFUCdXAAAAFwAAAA0AAAAJAAAAA////wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wEze/JhNHnyvzV38v9NdM7/pG1M/7VuNf/NoH3/uXVA/7ZuNf+2bjX/tm41/7Zu
+        Nf+2bjX/tm41/7ZuNf+WXzT/fFMz/3JNMf8vLS2/LisrvywpKd8qKCjvKScnIf///wH///8B////Af//
+        /wH///8B////Af///wH///8BMYPynzKB8v8xiPP/SYbP/61wQf+7eEL/4M7A/+Tj4v/k1sz/tm82/7hy
+        N/+4cjf/uHI3/5ZhNf9aRjf/NTIy/zUyMv81MjL/NTIy/zYzM/80MTH/Lisr/ygmJoH///8B////Af//
+        /wH///8B////Af///wH///8B////ATOC8kEvivH/MoXz/0Z/zv+scEH/u3U5/9zBq//f3dz/3dzb/+Df
+        3v/k1sz/w4pb/7p1Of+6dTn/Ykcz/z48PP9BPj7/PTo6/zo3N/85Njb/NzQ0/zQxMf8oJibv////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8BNH7y3y2T8f81ffP/imVR/6xrM/+7djr/5NbL/9/e
+        3f/f3t3/397d/9/e3f/bwKr/vHc7/714O/+OYz3/QkBA/0A+Pv9DQED/Qj8//zw5Of82MzP/MzEx/yso
+        KP8kIiKf////Af///wH///8B////Af///wH///8B////ATd283E0gPP/Kpzx/2pqj/+iYy//o2Uw/9K6
+        p//j4uH/4ODf/+Dg3//b1tP/4ODf/+fm5v/IkV//v3w+/7h5P/9kXVn/Ozk5/0NAQP9CPz//QD09/zw6
+        Ov80MjL/MS8v/yclJf8gHh6f////Af///wH///8B////Af///wE6ePMROHfz7zd28/8po/L/e3Nq/6Rn
+        Mf+qdEf/uJuF/9HFvP/i4eD/39za/7uijv/o49//3cGl/8SHS//Bf0D/vHs9/5V4Xf9OS0v/Pzw8/0E+
+        Pv8/PDz/PTw8/zs5Of8yLy//Liws/yMhIf8cGxuP////Af///wH///8B////ATp48485d/P/N3fz/yyc
+        8/9WmKv/pmky/7WObv+2mYL/tpmC/9LHvv/Mu67/sYVf/8GFSv/Eg0L/xINC/6dqM/+maTL/oGo6/1pY
+        V/85Njb/Pz09/zw6Ov88Ojr/Ozk5/zk2Nv8vLCz/Kigo/x0bG/8YFxdR////Af///wH///8BO3nz7zp5
+        8/82evP/NH/z/yav8/+He2P/uZh+/7aag/+2moP/uZyG/7eTdf+nazT/snU6/8aHRP/Gh0T/snU6/6dr
+        NP+nazT/cV5P/zY0NP88Ojr/Kykp/zQyMv86ODj/ODY2/zY0NP8rKSn/JiQk/xYVFd8UExMR////Af//
+        /wE8efP/O33z/zZ98/81fvP/MIry/zqW2f+ohmr/uJuF/7qeiP+wgFX/qGw1/6hsNf+qbjb/yIpH/8iK
+        R//ChEP/qGw1/6hwQf+ZhXb/PDo7/zAuLv8ZGBj/HBsb/y4sLP83NTX/NTMz/zIvL/8nJSX/HBsb/xIS
+        EnH///8B////ATx78/87gPP/N4Hz/zSC8/81f/P/MoPy/0uK3/+xlYH/rntL/5NxWf90eYj/qW42/6lu
+        Nv++gUL/y41J/8uNSf+xdjv/tYtm/7ibhf9HQ0P/Pjk2/5uEcv8+ODP/JCMj/y0sLP80MjL/MjAw/yoo
+        KP8iICD/EA8Pz////wH///8BPH7z3zyD8/87hvP/M4Xz/zKI8/80gPP/NnPy/0xxz/+jcEP/THjQ/z+H
+        2v+qcDf/qnA3/7N4PP/NkUv/zZFL/8CEQ/+ziWX/uZyG/3prYf+Vf2//uZyG/7GWgP9KRD//LSwr/ywq
+        Kv8xLy//Liws/yMhIf8SERH/////Af///wE9gPOBPYTz/zyK9P83i/T/MYvz/zCO8/80g/P/N3Hy/z5y
+        5/81fvP/MYfy/4x9av+sczv/rHM7/8qRT//RmFT/0ZhU/7SFV/+7noj/up6H/7ueiP+7noj/u56I/6OM
+        ef9HREL/Li0s/y0sLP8uLCz/IyEh/xEQEP////8B////AT2C8xE+hPTvPY30/zyR9P80j/P/MJHz/y+U
+        8/8zhvP/NXvz/y6Y8/80gvP/W5Kx/7B7Rv+we0b/v4tT/9inav/Yp2r/v4tT/7qWdv+8n4n/vJ+J/7yf
+        if+8n4n/vJ+J/5qFdv9MSkn/JSQk/y0rK/8lJCT/DAwM/////wH///8B////AT+F9HE+ifT/PZT0/zyX
+        9P8ylfP/Lpfz/y2a8/8ulvP/LKHz/zKL8/8qoPL/qIBS/7F8R/+0f0r/2qps/9qqbP/SoWX/tYpk/9XF
+        uf/e08v/vqGL/72dg/+9oYr/v6KM/3NkVv9BQD//KCYm/x8eHv8ICAif////Af///wH///8B////AUCJ
+        9J9Aj/T/Ppv0/z2e9P8ynPP/LZ3z/yyg8/8rpPP/LZvz/y+V8/92paf/1KRn/9ytbv/crW7/3K1u/9yt
+        bv/BoYT/6+DT/+bKqP/JnXX/soJT/7mVeP+6lHL/mHBP/3RxcP8eHR3/FBMT7wcHByH///8B////Af//
+        /wH///8BQYv0EUGM9M9Al/T/PqH0/z+l9P82pPT/K6Pz/yqm8/8pqfP/Monz/z+l4f/esHD/3rBw/96w
+        cP/esHD/3rBw/9/Cov/29vb/6+DX//Pv7P/g08n/v6KM/7B9Tf9aPCX/c3Bv/yYlJf8TExOB////Af//
+        /wH///8B////Af///wH///8BQo70EUSP9M9DmPT/QKj0/0Cr9P88rfT/L6vz/yis8/8tmvP/MIzy/56k
+        of/gs3L/4LNy/+Czcv/hxKT/8Obb//b29f/29vX/9vb1//Hq4//KpoH/jV03/xoZGf9QTk3/JSQj3xIS
+        EhH///8B////Af///wH///8B////Af///wH///8BRJH0EUWT9O9Bp/T/Qa70/0Gy9P9BtfT/O7b0/zKz
+        9P8yh/P/a4/Z/9+zd//itnP/4rZz/+jKnP/lzK7/8Ofb//b29v/29vb/7t3F/76KWP9BNCv/ISAg/yQj
+        I/8cGxth////Af///wH///8B////Af///wH///8B////Af///wFFlfRhRJ30/0Gu9P9CrvT/Q630/0aq
+        9P9IpfT/TJ71/2Kl9f+7y+X/7eDS/9+2f//kuXX/5Ll1//Pv7P/z7+z/9/f3/+nPq//BjVv/UUM7/yIh
+        If8EBAT/AwMDv////wH///8B////Af///wH///8B////Af///wH///8BRZf0EUWX9O9HmPT/SJj0/0mZ
+        9M9nk8z/jpys/7C9xv/h6/b/9/f3//Hkz//6+vr/8ujX/+a8eP/mvHj/9vPv//Dgxv/ds33/n3BH/yQY
+        D/8AAAD/AAAA7wAAAIEAAAAR////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Ab6BUkG+gVLfxYxZ/9emav/itXT/6siQ/+7at//ry5j/5715/+K1dP/Xpmr/xYxZ/76B
+        Ut++gVJB////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wG+gVJRvoFSn76BUt++gVL/voFS/76BUv++gVL/voFS376B
+        Up++gVJR////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af///wH///8B////Af//
+        /wH///8B////Af///wH///8B////AQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+</value>
+  </data>
+  <data name="&gt;&gt;ColumnHeader1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Label1.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="Panel3.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="lvwLog.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 40</value>
+  </data>
+  <data name="butClose.TabIndex" type="System.Int32, mscorlib">
+    <value>5</value>
+  </data>
+  <data name="&gt;&gt;butRetryAll.ZOrder" xml:space="preserve">
+    <value>2</value>
+  </data>
+  <data name="&gt;&gt;butRetryAll.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;butRetryAll.Name" xml:space="preserve">
+    <value>butRetryAll</value>
+  </data>
+  <data name="Panel1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="ButHelp.Text" xml:space="preserve">
+    <value>Help</value>
+  </data>
+  <data name="butClose.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="Panel1.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Top</value>
+  </data>
+  <data name="&gt;&gt;Label1.Parent" xml:space="preserve">
+    <value>Panel1</value>
+  </data>
+  <data name="&gt;&gt;butRetrySelected.Parent" xml:space="preserve">
+    <value>Panel3</value>
+  </data>
+  <data name="Panel2.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Bottom</value>
+  </data>
+  <data name="Label1.Text" xml:space="preserve">
+    <value>An error occured during transfer of the following files or folders:</value>
+  </data>
+  <data name="butRetrySelected.Size" type="System.Drawing.Size, System.Drawing">
+    <value>96, 24</value>
+  </data>
+  <data name="&gt;&gt;ColumnHeader2.Name" xml:space="preserve">
+    <value>ColumnHeader2</value>
+  </data>
+  <data name="&gt;&gt;ColumnHeader2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.ColumnHeader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="Panel1.TabIndex" type="System.Int32, mscorlib">
+    <value>8</value>
+  </data>
+  <data name="ButHelp.Location" type="System.Drawing.Point, System.Drawing">
+    <value>312, 8</value>
+  </data>
+  <data name="ButHelp.TabIndex" type="System.Int32, mscorlib">
+    <value>7</value>
+  </data>
+  <data name="&gt;&gt;Panel1.Name" xml:space="preserve">
+    <value>Panel1</value>
+  </data>
+  <data name="ColumnHeader1.Text" xml:space="preserve">
+    <value>Filename</value>
+  </data>
+  <data name="&gt;&gt;ButHelp.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="ColumnHeader1.Width" type="System.Int32, mscorlib">
+    <value>300</value>
+  </data>
+  <data name="&gt;&gt;Panel2.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Panel3.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="Panel3.Size" type="System.Drawing.Size, System.Drawing">
+    <value>388, 36</value>
+  </data>
+  <data name="&gt;&gt;ButHelp.Name" xml:space="preserve">
+    <value>ButHelp</value>
+  </data>
+  <data name="lvwLog.Dock" type="System.Windows.Forms.DockStyle, System.Windows.Forms">
+    <value>Fill</value>
+  </data>
+  <data name="&gt;&gt;Panel3.Parent" xml:space="preserve">
+    <value>Panel2</value>
+  </data>
+  <data name="&gt;&gt;butRetrySelected.ZOrder" xml:space="preserve">
+    <value>3</value>
+  </data>
+  <data name="butRetrySelected.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="Label1.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 0</value>
+  </data>
+  <data name="ColumnHeader2.Width" type="System.Int32, mscorlib">
+    <value>500</value>
+  </data>
+  <data name="&gt;&gt;butClose.Name" xml:space="preserve">
+    <value>butClose</value>
+  </data>
+  <data name="&gt;&gt;lvwLog.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="Panel1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>684, 40</value>
+  </data>
+  <data name="butRetryAll.TabIndex" type="System.Int32, mscorlib">
+    <value>4</value>
+  </data>
+  <data name="&gt;&gt;$this.Name" xml:space="preserve">
+    <value>FormTransferLog</value>
+  </data>
+  <data name="&gt;&gt;Label1.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <data name="$this.Text" xml:space="preserve">
+    <value>Transfer errors</value>
+  </data>
+  <data name="Panel2.Location" type="System.Drawing.Point, System.Drawing">
+    <value>0, 450</value>
+  </data>
+  <data name="butClose.Location" type="System.Drawing.Point, System.Drawing">
+    <value>208, 8</value>
+  </data>
+  <data name="$this.AutoScaleBaseSize" type="System.Drawing.Size, System.Drawing">
+    <value>5, 13</value>
+  </data>
+  <data name="ColumnHeader2.Text" xml:space="preserve">
+    <value>Reason (language may depend on message origin)</value>
+  </data>
+  <data name="butRetryAll.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="Label1.Size" type="System.Drawing.Size, System.Drawing">
+    <value>684, 40</value>
+  </data>
+  <data name="&gt;&gt;butRetrySelected.Name" xml:space="preserve">
+    <value>butRetrySelected</value>
+  </data>
+  <data name="&gt;&gt;Panel3.Name" xml:space="preserve">
+    <value>Panel3</value>
+  </data>
+  <data name="butRetryAll.Text" xml:space="preserve">
+    <value>Retry All</value>
+  </data>
+  <data name="&gt;&gt;lvwLog.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="ButHelp.Size" type="System.Drawing.Size, System.Drawing">
+    <value>72, 24</value>
+  </data>
+  <data name="butRetrySelected.Location" type="System.Drawing.Point, System.Drawing">
+    <value>104, 8</value>
+  </data>
+  <data name="&gt;&gt;butRetrySelected.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Button, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="Panel3.Location" type="System.Drawing.Point, System.Drawing">
+    <value>296, 0</value>
+  </data>
+  <data name="butRetrySelected.TabIndex" type="System.Int32, mscorlib">
+    <value>6</value>
+  </data>
+  <data name="&gt;&gt;ButHelp.Parent" xml:space="preserve">
+    <value>Panel3</value>
+  </data>
+  <data name="ButHelp.ImeMode" type="System.Windows.Forms.ImeMode, System.Windows.Forms">
+    <value>NoControl</value>
+  </data>
+  <data name="&gt;&gt;butRetryAll.Parent" xml:space="preserve">
+    <value>Panel3</value>
+  </data>
+  <data name="&gt;&gt;lvwLog.Name" xml:space="preserve">
+    <value>lvwLog</value>
+  </data>
+  <data name="&gt;&gt;Panel2.Type" xml:space="preserve">
+    <value>System.Windows.Forms.Panel, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="&gt;&gt;Panel1.Parent" xml:space="preserve">
+    <value>$this</value>
+  </data>
+  <data name="&gt;&gt;Panel3.ZOrder" xml:space="preserve">
+    <value>0</value>
+  </data>
+  <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+</root>
