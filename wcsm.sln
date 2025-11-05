@@ -4,6 +4,8 @@ VisualStudioVersion = 17.14.36623.8
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "Old", "Old\Old.vbproj", "{050E8FB3-8506-4523-BCB1-D09C19259FCA}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FTPSM4", "FTPSM4\FTPSM4.csproj", "{1ACEC43F-FE11-461B-9CAF-145642ED9E64}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -20,8 +22,20 @@ Global
 		{050E8FB3-8506-4523-BCB1-D09C19259FCA}.Release|Any CPU.Build.0 = Release|Any CPU
 		{050E8FB3-8506-4523-BCB1-D09C19259FCA}.Release|x86.ActiveCfg = Release|x86
 		{050E8FB3-8506-4523-BCB1-D09C19259FCA}.Release|x86.Build.0 = Release|x86
+		{1ACEC43F-FE11-461B-9CAF-145642ED9E64}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1ACEC43F-FE11-461B-9CAF-145642ED9E64}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1ACEC43F-FE11-461B-9CAF-145642ED9E64}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{1ACEC43F-FE11-461B-9CAF-145642ED9E64}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{1ACEC43F-FE11-461B-9CAF-145642ED9E64}.Debug|x86.Build.0 = Debug|Any CPU
+		{1ACEC43F-FE11-461B-9CAF-145642ED9E64}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1ACEC43F-FE11-461B-9CAF-145642ED9E64}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1ACEC43F-FE11-461B-9CAF-145642ED9E64}.Release|x86.ActiveCfg = Release|Any CPU
+		{1ACEC43F-FE11-461B-9CAF-145642ED9E64}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {71FB6AF4-5903-417E-997B-9DFE5BB33B7D}
 	EndGlobalSection
 EndGlobal
